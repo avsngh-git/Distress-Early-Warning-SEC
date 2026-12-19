@@ -1,0 +1,97 @@
+# Distress Early Warning (SEC)
+
+Which 2% of US public companies should an analyst review each quarter? A 12-month
+corporate-distress model built from point-in-time SEC filings, then stress-tested on the
+SEC's May 2024 ban of the audit firm BF Borgers.
+
+Full plan (source of truth for definitions): https://claude.ai/artifact/GEXygTiWrM7HGgccusyJzS
+It is a Claude Doc: read it with the Claude Docs connector. If this file and the plan
+disagree, say so and ask; don't silently pick one.
+
+## Status
+
+Module 1 (data acquisition) is done. Current module: **2, exploration**. Update this line when a module is done.
+
+Nothing in modules 3-9 starts until modules 1 and 2 are done.
+
+| # | Module | Command | Code |
+|---|---|---|---|
+| 1 | Data acquisition | `make data` | `src/ingest` |
+| 2 | Exploration | `make eda` | `src/eda` |
+| 3 | Brief and `ANALYSIS_PLAN.md` | none | |
+| 4 | Point-in-time panel (dbt + DuckDB) | `make panel` | `dbt/` |
+| 5 | Labels and red flags | `make labels` | `src/labels` |
+| 6 | Models and evaluation | `make models` | `src/models` |
+| 7 | Review policy | `make policy` | `src/policy` |
+| 8 | BF Borgers shock | `make shock` | `src/shock` |
+| 9 | README and Quarto site | `make report` | `site/` |
+
+Only the targets for modules 1 and 2 exist so far. Each module reads the previous module's Parquet
+and has its own tests. Dates, thresholds and dataset versions live in `config.yaml`,
+never in code.
+
+## Commands
+
+- `make setup`: create `.venv` and install dependencies
+- `make data`: download, then stage everything (resumable, safe to re-run)
+- `make eda`: fetch sample filing texts, then re-run the exploration notebook (about 2 minutes)
+- `make test`, `make lint`
+
+## Hard rules
+
+These protect the validity of the results. Don't relax one without asking.
+
+**Analysis order**
+- Until `ANALYSIS_PLAN.md` is committed, never relate a feature to later distress and never
+  look at post-ban outcomes of BF Borgers clients. Distributions, coverage and label counts
+  are fine.
+- The vault (scoring dates in 2023-2024) is opened once, after the deployed model is chosen
+  on the 2015-2022 rolling tests. Never compute model performance on it before then.
+- Report results as they come out. Small or null effects are acceptable.
+
+**No future information**
+- Features use only filings with an EDGAR acceptance timestamp strictly before the scoring date.
+- Original filings only: no values from amendments, `prevrpt`, or later restated comparatives.
+- Never use the SEC `companyfacts` or `frames` APIs: they return restated values.
+- SIC code and name in `submissions_companies` are today's values. For history use
+  `fsds_sub`, which holds them as filed.
+- Acceptance times: `submissions_filings.acceptance_raw` is UTC, `fsds_sub.accepted` is US
+  Eastern. Convert before comparing. 13 companies are mislabelled: see the data dictionary.
+- Time-based splits only. No SMOTE or other class rebalancing.
+
+**Data handling**
+- Never modify files in `data/raw`. Every raw file has a row with its SHA-256 in `manifests/`.
+- 8-K Item 2.04 is not a clean default signal: about 30% are routine redemptions, refinancings
+  or mergers. Never use the raw item as a label; see `src/eda/item204.py`.
+- `submissions_filings` includes SEC test accounts. Only filings whose accession number is in
+  `edgar_index` are real.
+- Read `docs/data_dictionary.md` before querying a staged table; it lists the known traps.
+- `data/` stays out of git; `manifests/` is committed.
+- SEC requests: at most 5 a second, through `src/ingest/http.py`, with the contact from
+  `SEC_USER_AGENT` in `.env`. Never commit or print that value, and never fake a browser
+  User-Agent.
+
+## Key definitions
+
+- **Unit**: company x scoring date. Scoring dates: 7 Apr, 22 May, 21 Aug, 21 Nov.
+- **Distress**: first of 8-K Item 1.03 (bankruptcy), Item 2.04 (default or acceleration), or
+  an exchange-filed Form 25-NSE under Rule 12d2-2(b) for the common stock.
+- **Label**: first distress event within 365 days after the scoring date.
+- **Going dark**: Form 15 with no merger, a Section 12(j) revocation, or no 10-K/10-Q in the
+  12 months after the last one was due. A competing exit, so the label stays 0.
+- **Primary metric**: share of distress events whose company was reviewed in the prior 12
+  months, reviewing 2% of the at-risk set per scoring date.
+- **Universe**: US non-financial operating companies (excludes SIC 6000-6999, shells, ABS
+  issuers, funds, companies with no revenue).
+
+## Experiments
+
+Explorations live in numbered notebooks in `notebooks/`, committed with their outputs as a
+record. Each section asks a question, shows evidence and says what it means; the last section
+logs decisions. Reusable logic goes in `src/` with tests. Findings so far:
+`notebooks/01_data_feasibility.ipynb`.
+
+## Out of scope
+
+A/B testing, forecasting, market prices, extra model families, paid data, APIs, apps and
+cloud deployment.

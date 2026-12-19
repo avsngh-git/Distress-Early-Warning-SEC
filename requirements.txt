@@ -1,0 +1,10 @@
+duckdb==2.0.1
+pyarrow==26.0.1
+PyYAML==6.0.5
+requests==2.34.2
+pytest==9.2.0
+ruff==0.17.8
+pandas==3.1.2
+matplotlib==3.11.2
+jupyterlab==4.7.0
+nbconvert==7.18.0

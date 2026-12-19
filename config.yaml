@@ -1,0 +1,45 @@
+# Dates, thresholds and dataset versions. Code reads these; it never hard-codes them.
+sources:
+  fsds:
+    # Zip links are discovered on this page, so a moved path does not break the download.
+    page: https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets
+    documentation: https://www.sec.gov/files/financial-statement-data-sets.pdf
+    start: 2009q1
+    end: 2026q3
+  submissions:
+    url: https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip
+  edgar_index:
+    url: https://www.sec.gov/Archives/edgar/full-index/{year}/QTR{quarter}/master.gz
+    start: 2009q1
+    end: 2026q3
+  sic_codes:
+    url: https://www.sec.gov/search-filings/standard-industrial-classification-sic-code-list
+  form25nse:
+    url: https://www.sec.gov/Archives/{filename}
+  pcaob:
+    url: https://assets.pcaobus.org/firm-filings/FirmFilings.zip
+
+http:
+  max_requests_per_second: 5
+  timeout_seconds: 60
+  max_attempts: 5
+
+# Forms kept in the staged index and submissions tables. Raw files keep everything.
+# "/A" amendments of each form are kept too.
+forms:
+  - 8-K
+  - 10-K
+  - 10KSB
+  - 10-KT
+  - 10-Q
+  - 10-QT
+  - NT 10-K
+  - NT 10-Q
+  - NTN 10K
+  - NTN 10Q
+  - 15-12B
+  - 15-12G
+  - 15-15D
+  - "25"
+  - 25-NSE
+  - REVOKED
