@@ -1,0 +1,63 @@
+# Where the methods come from
+
+Every formula or data treatment needs a published source, or is marked as having none.
+**Read**: the passage itself was checked. **Abstract**: only the abstract. **Secondary**: only
+someone else's description. Read the original before citing anything not marked "read".
+
+## Agreed
+
+| Choice | Source and what it says |
+|---|---|
+| Total liabilities, when not reported = total - equity (including noncontrolling interest) - temporary equity | XBRL US rule [DQC_0004](https://xbrl.us/data-rule/dqc_0004/) (read). [Regulation S-X 5-02.27](https://www.law.cornell.edu/cfr/text/17/210.5-02) (read): redeemable preferred stock may not be included in stockholders' equity. Summing temporary equity from its two parts, where the total is untagged, is our step |
+| Clip at the 1st and 99th percentiles of the training period | [Xu 2014](https://mpra.ub.uni-muenchen.de/55024/) (read), citing Shumway 2001 and Chava and Jarrow 2004; clipping at the 5th percentile cut out-of-sample AUC from 0.788 to 0.762. [Campbell, Hilscher and Szilagyi](https://www.bundesbank.de/resource/blob/703248/7a1c1d57d354ab30a48094f7d3784770/mL/2005-09-12-dkp-27-data.pdf) ("CHS", read) use 5/95. Bounds from the estimation sample only: [UCLouvain thesis](https://thesis.dial.uclouvain.be/bitstreams/959474d6-21b3-4f46-bd02-48bf7f0bc53a/download) (read in part) |
+| Missing value, step 1: the company's own last filed value | Xu 2014 (read) |
+| Missing value, step 2: median of all companies, plus a flag | [Gu, Kelly and Xiu 2020](https://www.aqr.com/-/media/AQR/Documents/Journal-Articles/Empirical-Asset-Pricing-in-Machine-Learning.pdf) (read) for the median. [Josse et al.](https://arxiv.org/abs/1902.06931) and [Le Morvan and Varoquaux](https://arxiv.org/abs/2407.19804) (read in part) for the flag. [Chen and McCoy 2024](https://arxiv.org/abs/2207.13071) (read in part): complex fills add little. In CHS a flag for missing volatility was not significant |
+| Missing debt = total liabilities x the median debt share | CHS, footnote 12 (read). Their debt is short-term plus half of long-term debt |
+| Leases: keep reported figures, state the 2019 break as a limitation | Published work adds leases to the older years ([Neuenschwander](https://jo.aabri.com/manuscripts/213385.pdf), read in part). That needs future rent, which our data does not contain |
+| Industry groups in the model, not ranks within industry | [Chava and Jarrow 2004](https://ideas.repec.org/a/oup/revfin/v8y2004i4p537-569..html) (abstract): groups change intercept and slopes. [Heba and Chlebus 2020](https://www.wne.uw.edu.pl/files/6515/9964/0611/WNE_WP336.pdf) (read in part): raw ratios did slightly better than industry deciles |
+| Log total assets for size, in both models | Ohlson 1980 ([secondary](https://en.wikipedia.org/wiki/Ohlson_O-score)) divides by a price index first. Leaving the index out shifts every company equally on a given date, so it cannot change who is in the top 2% |
+| Former SPACs: changes over time only from filings after the merger | [Deloitte on reverse recapitalizations](https://dart.deloitte.com/USDART/home/publications/deloitte/additional-deloitte-guidance/roadmap-initial-public-offerings/appendix-d-spac-considerations/d-5-financial-statement-presentation-for) (secondary, search summary): after the merger the statements continue the operating company, not the shell |
+
+## Agreed after the second round of research
+
+| Choice | Source and what it says |
+|---|---|
+| Main label bankruptcy or default; forced delisting added as a second label | CHS (read) use bankruptcy alone, and a broader failure measure of bankruptcy, delisting or default rating. [Duffie, Saita and Wang 2007](https://web.stanford.edu/~duffie/ddkw.pdf) (read in part) count failure to meet listing rules as failure |
+| A company that merges or exits keeps label 0 | CHS (read): the indicator is zero if a firm leaves for another reason, such as acquisition. Duffie, Saita and Wang (read in part): ignoring mergers overstates default risk |
+| Share of events caught in the riskiest names | Xu 2014 (read) reports the share of bankruptcies captured by risk decile. The 2% capacity is our business assumption |
+| Resample whole companies for intervals, same draws for both models | [Cluster bootstrap for AUC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8586066/) (read in part): ignoring repeats makes intervals too narrow. [Petersen 2009](https://academic.oup.com/rfs/article-abstract/22/1/435/1585940) (secondary): cluster by firm |
+| No SMOTE or rebalancing | [van den Goorbergh et al. 2022](https://arxiv.org/abs/2202.09101) (abstract): strongly overestimates risk, no better ranking |
+| Altman and Ohlson: refit, do not use the published zones | UCLouvain thesis (read in part), 104,367 US firm-years: original coefficients no longer work; refitting helps Z'' and O |
+| Red flag, auditor change | [Senteney et al. 2006](https://ideas.repec.org/a/ids/ijaape/v3y2006i4p434-451.html) (abstract): adds to ratios and qualified opinions. One other study found auditor rotation not useful (secondary) |
+| Red flag, late filing | [Bartov and Konchitchki 2017](https://faculty.haas.berkeley.edu/yaniv/files/Papers_Publications/SEC-Filings-Regulatory-Deadlines-Capital-Market-Consequences_Bartov-Konchitchki_AH.pdf) (read in part): late filers go on to perform poorly, and Alford et al. 1994 found most were financially distressed |
+| LLM reads Item 2.04, checked against human labels | [Cheng, Mayya and Sedoc](https://arxiv.org/abs/2412.14461) (read in part): written guidelines and expert human baselines, agreement measured with Cohen's kappa |
+| Last 12 months for flows | [Wall Street Prep](https://wallstreetprep.com/knowledge/last-twelve-months-ltm) (secondary): standard practice; already in the plan |
+| Break-even cost of a review | [Elkan 2001](https://ijcai.org/proceedings/2001/133) (secondary): act when probability exceeds a cost ratio. The plan's 1/(f x p) applies the same logic |
+
+## Changed because of the research (agreed)
+
+| Before | Now | Why |
+|---|---|---|
+| Drop companies with no revenue | Keep them; report a run without them | No source found for the rule. [One dissertation](https://repositorio.ucp.pt/bitstreams/7dee3ffc-4d77-407b-a377-f6c987bd4228/download) (secondary) argues zero sales can itself signal distress |
+| Drop overlapping ratios by hand | Use the ratios of the published models | Xu 2014 (read) uses a VIF threshold of 10; our highest is 8.9. [Alanis, Chava and Shah 2022](https://arxiv.org/abs/2212.12051) (read in part) list the set: net income, liabilities, working capital, retained earnings, EBIT and sales, each over assets |
+| Our own rule for unit errors | [DQC_0192](https://xbrl.us/data-rule/dqc_0192/) (read): a large or accelerated filer with no balance sheet value above $1m has a scale error | Ours stays only to list smaller filers for manual review |
+
+## Ways around the weak spots
+
+| Weak spot | What we do | Evidence |
+|---|---|---|
+| Chava and Jarrow 2004 is paywalled, and its groups put biotech inside manufacturing | Use the [Fama-French 12 industries](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_12_ind_port.html) (read), without Finance. Healthcare, including drugs, is its own group. Agreed | Alanis, Chava and Shah 2022, co-written by Chava and free to read, use them for bankruptcy (read in part). They find industry adds little beyond company ratios |
+| Shumway 2001 is paywalled | Cite the same paper for his method | Alanis, Chava and Shah (read in part): "follow Shumway (2001)" and fill gaps with the last available observation |
+| Ohlson 1980 is paywalled | Cite the formula as secondary until the original is read through a library | [Zhang and Zheng 2026](https://arxiv.org/abs/2606.05623) (read in part) print the full formula |
+| No source for restatements | Keep as a red flag | Palmrose and Scholz 2004: restating core earnings items is linked to later bankruptcy or delisting ([review](https://www.anserpress.org/journal/jea/display/554/jea-00147.pdf), read in part) |
+| No source for amended 10-Ks | Keep it, and report each flag separately so it cannot hide behind the others | None found after two searches |
+| No study of BF Borgers clients | Compare with the closest earlier case, Arthur Andersen's collapse in 2002 | Blouin, Grein and Rountree 2007: reporting quality did not improve after the forced change (secondary) |
+| Too few BF Borgers clients | Stay descriptive. Randomization inference shows how unusual the gap is | Keeping no-revenue companies raises clients from 100 to 114, but detectable effects (11.9 and 10.7 points) still miss the 10-point limit. [MacKinnon and Webb 2018](https://ageconsearch.umn.edu/record/274681/files/qed_wp_1355.pdf) (abstract): with few treated clusters ordinary tests mislead; randomization is promising, though not perfect |
+| Company-invented tags | No mapping needed | Measured on 62,823 10-Ks: they hide operating income in 118 and equity in 97 |
+| Gaps caused by *standard* tags missing from our lists | Add partners' capital and members' equity to the equity list. Where operating income is absent, use pretax income plus interest expense | Partnerships and LLCs account for most of the equity gaps. The EBIT formula is in the UCLouvain thesis (read in part) |
+
+## Still without a source
+
+- The 20-day tolerance when matching Form AP to a 10-K: a matching rule for rounded dates.
+- Amended 10-Ks as a distress signal. The project tests this itself.
+- PSI drift limits of 0.10 and 0.25 are a convention ([review](https://arxiv.org/abs/2303.01227), secondary). Report PSI without treating them as a test.

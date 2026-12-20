@@ -42,6 +42,11 @@ Traps:
 - `accepted` is rounded to the minute.
 - A few filings report thousands as if they were dollars (for example Liberator Medical, 10-K filed
   in 2013). Assets then seem to fall about 1,000 times. See `notebooks/02_data_exploration.ipynb`.
+- 10-Q cash flow is year-to-date (3, 6 or 9 months), not quarterly. Check `qtrs` before comparing.
+- Total minus equity overstates liabilities when redeemable preferred stock or minority stakes sit
+  between the two (`TemporaryEquity*`, `RedeemableNoncontrollingInterest*` tags).
+- Some filed 10-Ks are absent here. Use `edgar_index` to decide whether a company filed. See
+  `notebooks/03_joining_sources.ipynb`.
 - Four filings in 2013 Q1 (1,953 rows of `fsds_num`) have no row in `fsds_sub`; the gap is in
   the SEC's file. An inner join drops them.
 - 2009 Q1 is an empty file at the source, and 2009-2010 hold few filings (XBRL phase-in).
@@ -111,6 +116,11 @@ email addresses.
 | `audit_report_date`, `fiscal_period_end_date` | date | Audit report date and period audited |
 | `filing_date` | timestamp | When the Form AP was filed, which is after the audit report |
 | `latest_form_ap_filing`, `amends_firm_form_id` | text | Amendment tracking |
+
+Traps:
+- `fiscal_period_end_date` is exact but `fsds_sub.period` is rounded to a month-end. Match within
+  20 days: an exact match finds 91% of 10-Ks, the tolerance 98%.
+- A year can have a later report by a second firm. Use only forms filed before the scoring date.
 
 ## sic_codes
 
