@@ -224,3 +224,6 @@ __marimo__/
 
 # Project data (raw and staged files are rebuilt by `make data`)
 /data/
+
+# Personal study notes, kept on this computer only
+notes/
