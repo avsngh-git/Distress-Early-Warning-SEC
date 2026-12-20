@@ -10,7 +10,7 @@ disagree, say so and ask; don't silently pick one.
 
 ## Status
 
-Module 1 (data acquisition) is done. Current module: **2, exploration**. Update this line when a module is done.
+Modules 1 (data acquisition) and 2 (exploration) are done. Current module: **3, brief and analysis plan**. Update this line when a module is done.
 
 Nothing in modules 3-9 starts until modules 1 and 2 are done.
 
@@ -66,6 +66,8 @@ These protect the validity of the results. Don't relax one without asking.
 - `submissions_filings` includes SEC test accounts. Only filings whose accession number is in
   `edgar_index` are real.
 - Read `docs/data_dictionary.md` before querying a staged table; it lists the known traps.
+- Formulas and data treatments come from published sources, listed in `docs/method_sources.md`.
+  Add the source there before using a new one; if none is found, say so.
 - `data/` stays out of git; `manifests/` is committed.
 - SEC requests: at most 5 a second, through `src/ingest/http.py`, with the contact from
   `SEC_USER_AGENT` in `.env`. Never commit or print that value, and never fake a browser
@@ -82,7 +84,7 @@ These protect the validity of the results. Don't relax one without asking.
 - **Primary metric**: share of distress events whose company was reviewed in the prior 12
   months, reviewing 2% of the at-risk set per scoring date.
 - **Universe**: US non-financial operating companies (excludes SIC 6000-6999, shells, ABS
-  issuers, funds, companies with no revenue).
+  issuers, funds). Companies with no revenue stay in; a check reports results without them.
 
 ## Experiments
 
