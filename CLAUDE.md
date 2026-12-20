@@ -10,7 +10,7 @@ disagree, say so and ask; don't silently pick one.
 
 ## Status
 
-Modules 1 (data acquisition) and 2 (exploration) are done. Current module: **3, brief and analysis plan**. Update this line when a module is done.
+Modules 1 (data acquisition), 2 (exploration) and 3 (brief and analysis plan) are done. Current module: **4, point-in-time panel**. Update this line when a module is done.
 
 Nothing in modules 3-9 starts until modules 1 and 2 are done.
 
@@ -18,7 +18,7 @@ Nothing in modules 3-9 starts until modules 1 and 2 are done.
 |---|---|---|---|
 | 1 | Data acquisition | `make data` | `src/ingest` |
 | 2 | Exploration | `make eda` | `src/eda` |
-| 3 | Brief and `ANALYSIS_PLAN.md` | none | |
+| 3 | `docs/brief.md` and `ANALYSIS_PLAN.md` | none | |
 | 4 | Point-in-time panel (dbt + DuckDB) | `make panel` | `dbt/` |
 | 5 | Labels and red flags | `make labels` | `src/labels` |
 | 6 | Models and evaluation | `make models` | `src/models` |

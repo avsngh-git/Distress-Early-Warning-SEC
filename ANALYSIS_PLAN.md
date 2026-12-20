@@ -115,3 +115,17 @@ set beforehand, so no causal claim is made.
 ## Changes after commit
 
 Any change is added here with its date and reason, and the affected result is labelled exploratory.
+
+**2026-12-20: three definitions added.** The project plan asked for them here and they had been left
+out. They were added before any feature was compared with distress and before any post-ban outcome of
+BF Borgers clients was examined. The confirmatory test does not change. The results they affect were
+already secondary or descriptive.
+
+- **Merger:** any of these within 90 days: a Form 25-NSE under Rule 12d2-2(a), the company's own 8-K
+  Item 2.01, 3.03 or 5.01 as the target, or a Form 15 after a deal closes. 50 cases are checked by
+  hand.
+- **Going dark:** a Form 15 with no merger, a Section 12(j) revocation, or no 10-K or 10-Q in the 12
+  months after the last one was due.
+- **BF Borgers comparison group:** the clients of small audit firms described above, matched to the
+  BF Borgers clients on size and industry before the ban. A table shows how similar the two groups
+  are.
