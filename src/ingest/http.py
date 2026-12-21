@@ -59,6 +59,26 @@ class Client:
             timeout=self.timeout,
         )
 
+    def get_json(self, url: str) -> dict:
+        """A small JSON answer, such as an EDGAR full-text search page. Not stored as raw data.
+
+        The search service answers 500 to "Accept-Encoding: identity", so compression is
+        allowed here; nothing is written to disk, so byte counts do not matter.
+        """
+        for attempt in range(1, self.max_attempts + 1):
+            try:
+                r = self._get(url, {"Accept-Encoding": "gzip, deflate"})
+                if r.status_code in RETRY_STATUS:
+                    raise requests.ConnectionError(f"HTTP {r.status_code}")
+                if r.status_code != 200:
+                    raise DownloadError(f"HTTP {r.status_code} for {url}")
+                return r.json()
+            except (requests.ConnectionError, requests.Timeout) as e:
+                if attempt == self.max_attempts:
+                    raise DownloadError(f"{url}: {e}") from e
+                time.sleep(2**attempt)
+        raise AssertionError("unreachable")
+
     def fetch(self, url: str, dest: Path, manifest: Manifest) -> bool:
         """Download url to dest unless the manifest already has it. True if downloaded.
 
