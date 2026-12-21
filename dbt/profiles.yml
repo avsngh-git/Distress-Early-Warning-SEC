@@ -1,0 +1,10 @@
+distress_panel:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('PROJECT_ROOT') }}/data/marts/panel.duckdb"
+      threads: 2
+      settings:
+        memory_limit: "{{ env_var('DUCKDB_MEMORY_LIMIT', '6GB') }}"
+        preserve_insertion_order: false
