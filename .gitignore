@@ -227,3 +227,7 @@ __marimo__/
 
 # Personal study notes, kept on this computer only
 notes/
+
+# dbt
+dbt/target/
+dbt/logs/

@@ -1,4 +1,6 @@
 duckdb==2.0.1
+dbt-core==1.12.8
+dbt-duckdb==1.12.0
 pyarrow==26.0.1
 PyYAML==6.0.5
 requests==2.34.2
@@ -8,3 +10,4 @@ pandas==3.1.2
 matplotlib==3.11.2
 jupyterlab==4.7.0
 nbconvert==7.18.0
+scikit-learn==1.10.0

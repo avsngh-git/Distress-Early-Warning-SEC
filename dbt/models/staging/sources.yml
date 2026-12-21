@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: staged
+    description: Typed Parquet tables built by `make data`. See docs/data_dictionary.md.
+    meta:
+      external_location: "{{ env_var('PROJECT_ROOT') }}/data/staged/{name}.parquet"
+    tables:
+      - name: fsds_sub
+        meta:
+          external_location: "{{ env_var('PROJECT_ROOT') }}/data/staged/fsds_sub/*.parquet"
+      - name: fsds_num
+        meta:
+          external_location: "{{ env_var('PROJECT_ROOT') }}/data/staged/fsds_num/*.parquet"
+      - name: edgar_index
