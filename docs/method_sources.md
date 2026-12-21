@@ -78,3 +78,14 @@ median gap of 24%.
   the error but does not say what to do next.
 - Amended 10-Ks as a distress signal. The project tests this itself.
 - PSI drift limits of 0.10 and 0.25 are a convention ([review](https://arxiv.org/abs/2303.01227), secondary). Report PSI without treating them as a test.
+- Exit timing: a company exits when no 10-K or 10-Q arrives within 12 months after the next
+  one was due, the due date being the last report plus 92 days. The 92 days is our allowance
+  for a quarter; the 12 months follows the plan's going-dark definition.
+- Merger signal: Form 25 under Rule 12d2-2(a) or an 8-K with Item 2.01 plus 5.01 or 3.01,
+  within 90 days of the due date. Our rule; checked by hand on 50 cases (45 right, see
+  `docs/labels.md`).
+- Going-concern language in the latest 10-K as a red flag. A literature on going-concern
+  opinions before bankruptcy exists, but no paper has been read yet. Find one before module 6.
+- Late-filing runs reset after a 120-day gap. Our choice, so that one notice a year is not a run.
+- Claude reading going-concern excerpts, checked against human labels: same approach as the
+  Item 2.04 row above (Cheng, Mayya and Sedoc).

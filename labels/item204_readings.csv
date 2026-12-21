@@ -1,0 +1,1355 @@
+reading_id,verdict,reason,quote
+845e95a8c6,not_distress,change_of_control,triggered a mandatory repurchase offer
+3ff4ac5921,not_distress,mandatory_prepayment_from_proceeds,triggered a mandatory repayment obligation under the Bridge Loan Agreement equal to 100% of the net proceeds
+9202a6a5c6,not_distress,refinancing,closed its previously announced exchange offer
+556457f09f,distress,notice_of_default,the lenders have accelerated our obligations due thereunder
+b9b265ef61,not_distress,redemption,satisfied and discharged the Notes
+bc90730a14,distress,covenant_breach,the Company failed to meet a financial covenant
+586c09ebf4,not_distress,other_routine,completed the spin-off
+feaa12252e,not_distress,refinancing,privately negotiated agreements ... to exchange
+819f84cc1b,not_distress,redemption,issued a notice of redemption
+d24217c1d0,not_distress,refinancing,use the proceeds ... to redeem 100%
+73ae046268,not_distress,change_of_control,change in control triggers the Company's obligation to repurchase
+d8664c496b,not_distress,redemption,is redeeming all of the $150000000 principal amount
+fc2938d83d,distress,payment_default,declared an Event of Default due to Company's failure to pay
+2940c4cd63,not_distress,merger,entered into an Agreement and Plan of Merger
+f400e34ff3,unclear,other,the Seller's election to accelerate the commencement date of the Valuation Period
+4b8b38baf8,unclear,insufficient_text,excerpt covers a shareholders agreement only
+6aebcc6471,not_distress,refinancing,Credit Agreement ... Satisfaction and Discharge of Indenture
+611ce53f5c,distress,notice_of_default,the Holder has provided notice to the Company ... that an event of default has occurred
+51b4c573ec,not_distress,redemption,issued a redemption notice announcing that it will redeem all of the outstanding Notes
+bc678e20d0,distress,payment_default,failed to make payments on certain of the Notes when they became due
+c189eedb7a,not_distress,redemption,repurchased and cancelled ... in connection with the settlement of its previously announced tender offer
+5af3dde870,not_distress,redemption,issued a redemption notice announcing that it will redeem all of the outstanding Notes
+b5c3df1326,not_distress,refinancing,used approximately $131.0 million of the net proceeds ... to repurchase
+a86ea7310d,distress,payment_default,the Company did not have the ability to satisfy its payment obligations
+58b5352df8,distress,payment_default,failure to make the required payments of interest
+9f2c4d1d92,distress,payment_default,the Company is currently in default pursuant to the terms of the Notes
+8475f33db5,not_distress,merger,completion of the Merger ... a Fundamental Change
+04137ed752,distress,payment_default,The conversion results from our failure to pay the Promissory Note
+0d69d95cf8,distress,payment_default,The Promissory Note was not paid at maturity
+205d1fac12,distress,covenant_breach,we are out of compliance with our collateral coverage ratio restrictive covenant
+7e4f28ecc9,unclear,insufficient_text,excerpt covers a reverse split only
+84f2e17539,not_distress,voluntary_prepayment,we notified EFH of our intent to terminate early the Loan Agreement
+e031be9d04,not_distress,other_routine,recorded the proceeds of the first financing tranche as a liability
+54432a4bbf,distress,covenant_breach,notified us of the default and demanded payment in full ... We do not have the funds required to repay the Notes
+b473cf33db,not_distress,asset_sale,proceeds were used to redeem ... notes
+373f2ec0ee,distress,payment_default,Event of Default has occurred ... due to the Company's failure to make certain payments
+92b5a1fd50,distress,notice_of_default,Notice of Default and Notice of Disposition of Collateral
+3bb03b469d,not_distress,redemption,its election to call for redemption
+8e3b494368,distress,bankruptcy_related,a pre-packaged or pre-negotiated plan of reorganization ... to be filed under Chapter 11
+5f2af2f0fd,distress,notice_of_default,received a default notice ... has demanded payment of all principal
+a47549451d,unclear,other,Waiver ... providing for the extension of the True-Up Date
+11295bbb43,distress,payment_default,Default was triggered by our non-payment of amounts due
+826f0258bf,not_distress,merger,the consummation of the Offer and the Merger constitutes a Fundamental Change
+d7ca727df5,not_distress,merger,The New Credit Facility replaces ... in connection with the Merger
+4e56ce42ca,not_distress,other_routine,in connection with the Company's initial public offering ... became due and payable
+0a68973e64,not_distress,redemption,called for redemption all of the $1.75 billion principal amount
+3c8515c981,not_distress,redemption,a notice of redemption in accordance with the terms of the indenture
+4f3f20463a,not_distress,mandatory_prepayment_from_proceeds,used a portion of the proceeds to redeem 100% of the outstanding shares of the Company's Series A
+42f03e4a3a,not_distress,refinancing,satisfied and discharged the Indenture
+d8a2226e31,distress,payment_default,the Company failed to make dividend payments to the holders of its Series A Preferred Stock
+f7d11f8f7c,unclear,insufficient_text,excerpt covers the cover page only
+0bf35009a4,distress,payment_default,it failed to make full payment of principal and interest on such notes on their respective maturity dates
+113473c81e,not_distress,refinancing,issued a notice of redemption ... conditioned upon ... entry into a term loan
+f9983da1f1,not_distress,refinancing,used approximately $452.8 million of the net proceeds ... to redeem
+2904015237,distress,covenant_breach,the Holder and the Holder Affiliate waive certain covenant violations and defaults
+7921739d39,distress,payment_default,The Company failed to pay interest that was due and payable under the Notes
+ad710237d9,distress,notice_of_default,a demand for payment of amounts past due ... due to the occurrence and continuation of events of default
+ed8edc1a93,not_distress,mandatory_prepayment_from_proceeds,The IPO triggered an acceleration of the payment
+626a150adb,distress,notice_of_default,received from Lender a notice of continuing defaults
+39ca25b1cc,not_distress,other_routine,Fourth Amendment ... increase the revolving line of credit
+b332c008ff,distress,payment_default,judgment ... in favor of the Holders and against the Company
+f9d3f4ee5a,not_distress,merger,in connection with the closing of the transactions contemplated by the Merger Agreement
+d2280335d1,distress,delisting_trigger,technical Event of Default under the Notes solely as a result of the Company's Class A common stock no longer being quoted on a Primary Market
+3e596b2baf,distress,payment_default,did not make the required payment ... This nonpayment by the Company constitutes an event of default
+7177976cfe,not_distress,redemption,We have called for redemption
+606ccc92b4,not_distress,redemption,issued notices to redeem all of the following outstanding private placement notes
+c91e61dd23,unclear,other,received written notice ... of demand for repayment ... Management disputes the claim
+2068a7cad1,unclear,insufficient_text,excerpt describes the covenant but not a breach
+88137e4a3c,distress,covenant_breach,the Company was not in compliance with these ratio covenants
+5c05d58910,not_distress,refinancing,terminated its Credit Agreement ... repaid approximately $875.0 million
+997f3a25b1,distress,payment_default,the Company failed to make a payment of interest
+d71b7bb759,not_distress,voluntary_prepayment,The Transfer resulted in an event of default ... the Company paid in full all of its outstanding obligations
+837d00cedb,not_distress,mandatory_prepayment_from_proceeds,its intent to prepay all of such senior secured notes with a portion of the proceeds of the Offerings
+30fa500611,distress,payment_default,the Company failed to make the payment and accordingly an event of payment default has occurred
+bd5ce50430,distress,price_trigger,fell below $0.25 per share ... the Company is obligated ... to make mandatory monthly cash repayments
+3ed8ef8b70,distress,covenant_breach,the anticipated failure constitutes an event of default
+a1da54ba0d,distress,payment_default,the Company's failure to make the installment payment under the Note
+e99f1bb150,not_distress,merger,The consummation of the Combination constitutes a Fundamental Change
+4a08e88d04,distress,notice_of_default,received a written notice of default and acceleration
+b2f6657201,not_distress,refinancing,consent solicitation ... require ... a redemption
+add8759faa,distress,notice_of_default,accelerated the entire indebtedness
+44f0c2c770,not_distress,mandatory_prepayment_from_proceeds,using a portion of the cash proceeds from the IPO to redeem such Notes
+9f58a655e1,distress,notice_of_default,making demand upon the Company for payment in full ... As a result of the stated events of default
+2fa3fe9662,distress,covenant_breach,failure to maintain compliance with the financial covenant
+b0502e3aba,distress,condition_trigger,As a result of the reported top-line results ... the Company is required to prepay
+ed22a25e5c,distress,covenant_breach,the Company had violated certain covenants ... demanding the immediate repayment
+ec650e93dc,distress,payment_default,failure to make the interest payment
+df3426135b,unclear,other,was past due and payable ... our confidence based on the subordination language ... that no payments are due
+8c2de758fa,distress,delisting_trigger,electing to require the Company to redeem the Warrants in cash ... if the Company's common stock was subsequently delisted
+7112c85df0,not_distress,redemption,will redeem all of its outstanding 6.000% Senior Notes
+c202ba8485,not_distress,other,the transition of the Company's Board of Directors ... constitutes an Event of Default ... as a Change of Control
+2ca3dae21c,distress,payment_default,it was in default owing to a missed interest payment
+9bcc83dcd4,distress,payment_default,did not make a required interest payment
+39ff2a7243,distress,payment_default,The Owed Amount was not paid by the Company
+4b14e68172,unclear,other,received a notice of default ... The Notice claimed that an event of default occurred ... under that certain Exchange Agreement
+64eeb9af71,not_distress,merger,The consummation of the Merger constitutes a Fundamental Change
+61fde844a5,distress,payment_default,requesting the immediate payment of all outstanding principal ... the parties failed to reach agreement on amended terms
+5215adaab8,not_distress,merger,In connection with the consummation of the Merger ... repaid in full
+1351641616,not_distress,conversion,the Notes will become convertible
+c3d0398233,distress,payment_default,the Company did not make the required payment
+6bb709cc08,distress,covenant_breach,an event of default has occurred under the Agreement by virtue of the Company's failure to timely file its quarterly report
+96377b0a7c,not_distress,conversion,the Notes will be convertible ... as a result of the closing sale price ... exceeding
+5bb0fec783,distress,payment_default,we are in default in payment of most if not all of our financial obligations
+a0397c9f86,distress,condition_trigger,Given our decision to terminate operations ... we repaid
+4f74e565b9,distress,payment_default,our inability to keep the monthly payments ... current
+d9cd0f1a88,not_distress,other_routine,the maximum principal balance ... will be increased by $75 million
+61bdbd3989,distress,payment_default,failed to make the full scheduled interest payment
+7e652303f9,distress,payment_default,defaulted under the Note for a failure to pay the balance of the first installment payment
+08460b71fa,not_distress,merger,In connection with the consummation of the Merger ... repaid in full
+a0030d221f,not_distress,redemption,satisfied and discharged its obligations
+8b462cd95e,not_distress,other,is exercising the SNR Put Right
+8f2f2ed53a,distress,covenant_breach,the Registrant's computed Fixed Charge Coverage Ratio was less than the minimum ratio
+772c15c062,distress,notice_of_default,received a Notice of Default and Acceleration ... declaring the entire unpaid principal balance ... immediately due
+0253918732,distress,covenant_breach,several reporting and financial covenants ... were not met
+32779c8fcd,not_distress,voluntary_prepayment,the Company paid in full all of its outstanding obligations
+5ae2490a78,not_distress,merger,In connection with the consummation of the Merger
+7ec0431295,not_distress,asset_sale,The proceeds from sale of the Utah Properties are considered an Extraordinary Receipt
+79821005b2,unclear,other,The Registrant did not honor either conversion request ... JMJ sent the Registrant a Notice of Acceleration
+f012c8ac60,distress,payment_default,the Company was approximately 5 months in arrears on payments
+1926427ab2,distress,payment_default,the Company did not pay the Outstanding Balance resulting in a default
+d278ee3337,distress,notice_of_default,notified ... of an event of default ... creditor derivative action ... seeks appointment of a receiver
+06e5bd2a9c,not_distress,redemption,issued a Notice of Redemption of all of its issued and outstanding 6% Subordinated Debentures
+b809816ded,not_distress,redemption,gave notice of its intention to redeem all of the remaining outstanding
+77aa4e64be,distress,covenant_breach,it was unable to comply with the financial covenant
+ba9e89c85f,distress,payment_default,failed to comply with a requirement to pay all of their outstanding obligations ... on the maturity date
+08f873a312,distress,covenant_breach,the Company admitted that it was in default of several obligations under the Note
+5dc549e114,not_distress,refinancing,The New Credit Facility replaces in its entirety the Company's unsecured $560000000 revolving credit facility
+7a87982479,distress,payment_default,failing to make a $100000 payment ... accelerating all principal and interest
+55198470c6,not_distress,merger,in connection with the completion of the Merger
+d8afd3e182,not_distress,other,By virtue of the election of the New Directors a Change of Control ... occurred ... agreed to waive
+866e98f913,not_distress,redemption,will redeem an aggregate principal amount of $15000000
+778ea4727a,not_distress,change_of_control,constituted a change of control under the Kodiak Indentures
+bd7ad5b1f2,distress,payment_default,failure to make the required payments of interest and principal when due
+a37501b380,distress,payment_default,the Company was unable to make the required principal and interest payments
+ff14351768,not_distress,change_of_control,The Merger resulted in a Change in Control
+207c496f90,distress,notice_of_default,as a result of certain defaults under the Loan Documents
+88b503b68c,distress,notice_of_default,Events of Default had occurred and are continuing ... Covenant Defaults ... Material Adverse Change
+fa09d4dec4,unclear,other,The Pledge Agreements recite that the Company failed to make an interest payment ... The Company disagrees
+339b0d1036,not_distress,refinancing,used to prepay the obligations outstanding under the Existing Credit Agreement
+9992f8b3e2,distress,payment_default,failure of the Company to pay ... interest
+583e0d8453,distress,covenant_breach,it is likely that [COMPANY] will be in breach of its leverage ratio and fixed charge coverage ratio
+1c6a01e0ab,unclear,insufficient_text,excerpt covers only part of a contingent credit amendment
+79c1cc8aa9,distress,payment_default,the Company was forced to take action and request the deferral of all principal and interest payments
+2fc2dc4796,distress,notice_of_default,the Company is in purported payment default and purported covenant default
+6bc48949c9,not_distress,asset_sale,agreed to repay the entire balance outstanding ... upon the sale
+459c1863aa,distress,payment_default,the Registrant was unable to repay the principal and accrued interest
+beb2325318,not_distress,redemption,exercising our right to redeem and fully satisfy all obligations
+67df54046e,not_distress,other_routine,holders of 99.9% of the Notes exercised the option to require [COMPANY] to repurchase
+d993df6723,distress,payment_default,we did not pay outstanding 8% Convertible Debentures ... which became due
+d7fbd45bb1,not_distress,other,unfavorable final judgement in ... tax appeal
+006020036a,not_distress,other_routine,received the second tranche of funding
+15f3cccacf,not_distress,redemption,will ... redeem US $200.0 million aggregate principal amount
+f37cf857cf,distress,covenant_breach,the Company has defaulted ... because the Company failed to timely file
+847511dcea,distress,payment_default,the Company failed to pay an aggregate of $39.7 million of outstanding principal and accrued interest ... when due at maturity
+d467a76a78,distress,payment_default,non-payment of accrued interest ... being unable to pay debts as such debts become due
+40a0952884,not_distress,refinancing,The proceeds from the offering of the Senior Notes will be used to redeem
+a101d2ce66,distress,payment_default,did not make the payment due upon the maturity date
+c02264569e,unclear,nonrecourse_subsidiary,events of default occurred under the non-recourse credit agreement relating to failure to pay interest when due
+60deb67709,distress,covenant_breach,excess cash flow prepayment defaults and financial covenant defaults
+881100ce39,distress,notice_of_default,a default and event of default has occurred due to a material adverse change
+d3c20e1dbb,distress,payment_default,The approximately $1050000 due under the Notes was not paid on the Maturity Date
+99a2475054,not_distress,redemption,will be redeemed by the Issuers
+b476f6a784,distress,payment_default,Judgment by Confession ... unpaid monthly rent
+9662d3e93e,distress,condition_trigger,an event of default occurred ... as a result of the failure of the Company's ... Phase 3 trial ... to meet its primary endpoint
+45e544a8f6,distress,payment_default,the default is due to nonpayment ... of the amounts due and owing
+5fd327b767,not_distress,merger,The consummation of the Offer and the consummation of the Merger each constitute a Fundamental Change
+e0692a3eab,not_distress,merger,following the consummation of the Merger ... required to offer to purchase all the outstanding senior notes
+a150dba390,distress,notice_of_default,due to the Company's failure to deliver shares ... an Event of Default under the Notes had occurred
+bebff0362b,not_distress,other_routine,notice ... of the Company's intention to exercise its option ... to repurchase
+90fd8433f0,not_distress,voluntary_prepayment,may use a portion of the net proceeds of the offering to repay ... if requested
+569ba71f0a,unclear,other,Khan demanded payment on the Notes ... we elected to return the Assets to Khan in lieu of payment
+a5e585f84f,distress,covenant_breach,not in compliance with the Tangible Net Worth covenant ... These failures and noncompliances constitute and result in defaults
+7a7e3f1423,distress,notice_of_default,is in default of its Senior Secured Notes and subsequently has triggered cross defaults
+6a56d91124,distress,payment_default,request for additional time was not accepted ... entry of consent judgment
+744c5ad692,not_distress,redemption,calling for redemption ... of all of the $600000000
+7f84df2cb4,distress,payment_default,The Company will not pay the quarterly interest payment
+9e08e8b941,distress,price_trigger,failure to maintain an Average Market Capitalization ... at least 200%
+a9e20db959,distress,payment_default,waive the events of default ... due to failure ... to pay interest
+fb708d0ed8,distress,notice_of_default,Events of Default resulting from the Company's failure to comply with certain financial covenants ... and the impaired financial condition
+ee6f640a9a,not_distress,merger,The consummation of the Transactions constitutes a Fundamental Change
+8583f13749,not_distress,redemption,instructed the Trustee to issue a notice of redemption
+0137021bff,distress,payment_default,it has failed to pay the monthly rent due under the Sublease
+0369b5d484,unclear,other,alleging that the Company's guarantee ... was in violation of certain restrictions
+669d42315e,not_distress,refinancing,to refinance existing credit facilities
+7aad0e87b3,distress,notice_of_default,alleged material adverse changes in the Company's cash runway ... BOC declared all outstanding obligations ... immediately due
+9fb9cb6f81,distress,covenant_breach,its outstanding borrowings under the Credit Facility exceeded the borrowing base
+661fe3d16e,distress,covenant_breach,notice of a non-monetary Event of Default ... concerning the Company's violation of the ... covenant
+07cda164ba,unclear,other,Sixth Modification ... extending the maturity date of the term loans
+e444283f9b,not_distress,other_routine,holders ... exercised their contractual rights to require [COMPANY] to repurchase
+9d49477ca7,not_distress,refinancing,The [YEAR] Notes were issued under an Indenture
+dc29e95408,not_distress,redemption,intended to redeem an aggregate principal amount of $400.0 million
+1babff39cd,not_distress,other,Rent-A-Center purported to terminate the Merger Agreement ... Termination Fee
+4013ce0c74,unclear,other,Lenders have agreed to waive any Default ... in connection with the Demand
+114b209845,distress,payment_default,The PPM#1 notes are presently in default due to the Company suspending interest payments
+d7379a8c74,distress,covenant_breach,was not in compliance with the debt service coverage ratio covenant
+9430fb7d23,distress,payment_default,The $400000 note matured ... and remains unpaid
+9b7844b3fb,not_distress,other_routine,entered into definitive securities purchase agreements
+021f880bf7,not_distress,voluntary_prepayment,net proceeds will be used to fund ... debt repayment
+260904d631,not_distress,other_routine,exercised a committed $50000000 increased facility amount
+03e2485025,not_distress,other,contingent rent obligations associated with ... stores ... sold
+3e6c8777b8,not_distress,merger,In connection with the consummation of the Merger ... terminated the Credit Agreement
+cb4d851c64,not_distress,refinancing,cash tender offer ... and related consent solicitation
+5109efd452,distress,price_trigger,Floor Price Trigger shall mean the daily VWAP is less than the $0.25
+923a160301,not_distress,refinancing,In connection with the establishment of the senior secured credit facility ... satisfy and discharge
+70938b5b1e,distress,delisting_trigger,As a result of the delisting ... the covenant has been breached
+10975170b2,distress,payment_default,failure to pay the amortization payment due
+a06f9f4123,not_distress,merger,In connection with the consummation of each of the Offer and the Merger
+0b4251f436,distress,condition_trigger,The amount of the borrowing base has been redetermined ... the Deficiency
+06f8577208,not_distress,change_of_control,Change of Control Event ... as result of the election of ... Board of Directors
+918d2215f1,not_distress,refinancing,conditioned upon the completion ... of the offering of the Notes
+a65a3e67da,not_distress,merger,consummation of the Merger constituted a Change in Control
+0997492451,distress,bankruptcy_related,the filing of the voluntary petition for relief under Chapter 7 ... by Fenco constituted an Event of Default
+73c6f637eb,distress,payment_default,did not make interest and amortization payments totaling $28.0 million
+1c71c52c22,not_distress,voluntary_prepayment,the lenders consented to our consummation of the transactions ... and we irrevocably agreed to prepay
+33609e859c,not_distress,redemption,redeemed all of the $400000000 ... with cash on hand
+658999bf06,distress,payment_default,The credit facility matured ... all indebtedness under the agreement is due and payable ... engages a financial restructuring consultant
+f0ba6fca60,distress,notice_of_default,the failure to make an interest payment ... Although the [DATE] interest payment was late
+ade991130c,unclear,other,The Notice alleges continuing uncured defaults ... alleged diversion of funds
+9ddbf85da7,unclear,other,notice of default ... for purported violations of the Notes
+c53cf140f9,not_distress,change_of_control,The execution of the Merger Agreement constitutes a Change of Control
+30c4d4ecdb,distress,payment_default,intended not to pay certain interest payments due on its funded debt ... did not make ... these interest payments
+c3efc2b418,distress,notice_of_default,declared an event of default ... all unpaid principal ... immediately due and payable
+d55adb7fe3,not_distress,merger,The consummation of the Merger constitutes a Fundamental Change
+3a94d2fc2b,not_distress,merger,at the effective time of the Arrangement
+3888f0fdaf,not_distress,other_routine,obligations under its guarantee agreements ... were terminated
+82721255c9,distress,price_trigger,notice of default ... as a result of the Company's common stock volume weighted average price falling below $0.08
+c8afe581c5,distress,covenant_breach,noncompliance with the liquidity covenant requiring the Company to maintain cash ... of at least $4.0 million
+5996087452,unclear,insufficient_text,entered into a Modification Restatement and Amendment agreement
+a7ec9fbb33,distress,payment_default,failed to make the monthly payment of principal and interest ... does not currently have the necessary cash resources
+a871ed98ea,not_distress,conversion,the holders ... are entitled to convert their notes if ... the last reported sale price ... is greater than or equal to 130%
+6a49612854,distress,payment_default,failure to ... pay principal and interest when due ... foreclosed on approximately $4.8 million of the Company's cash
+3a61d50538,not_distress,other,to fully satisfy and discharge the Company's $150.0 million deferred rent obligation
+8880507628,not_distress,refinancing,refinanced certain of the Company's existing indebtedness
+26594c8b53,unclear,other,The letter purports to be a Notice of Default ... the Company does not believe that a triggering event has occurred
+c69b13475d,not_distress,change_of_control,have sufficient funds to repay the Amended Note. Nonpayment is due solely to disagreement over the amount owed
+04a4511d93,not_distress,other_routine,entered into a Note Purchase and Security Agreement
+eb833e92f1,distress,payment_default,the Company not paying principal totaling $1750400 owing on its subordinated debt
+c62d0de28e,distress,condition_trigger,reduced the Company's Credit Borrowing Base ... Borrowing Base Deficiency
+3ca4f4033f,not_distress,other_routine,because the Company's pending acquisition ... was not completed ... required to redeem
+ef339f8c8b,unclear,other,the UMB Letter does not give rise to a default ... UMB ... filed a lawsuit
+152bc7656b,unclear,insufficient_text,should have consolidated the financial results of the trust
+197a21e35b,not_distress,change_of_control,The Mergers ... resulted in a Change of Control Repurchase Event
+8fc01e8c79,distress,covenant_breach,the Company's Liquidity was less than the minimums required ... did not make such prepayment
+6f51020eab,not_distress,merger,The merger constitutes a Change of Control
+48c18d1803,not_distress,voluntary_prepayment,the Company prepaid the principal amount ... with the consent
+abc6aa7f0d,distress,covenant_breach,because the Company has not delivered audited financial statements ... an event of default has occurred
+d7ab6f8ce1,distress,covenant_breach,acknowledged the existence of certain Events of Default including ... to satisfy the Net Cash Balance Test
+39ed8d3337,not_distress,refinancing,The Credit Agreement replaces the Borrower's existing Credit Agreement
+772d28f5aa,distress,payment_default,the Company is unable to payoff its entire loan balance ... or meet its reserve share obligations
+1e2fb1f646,not_distress,other,To the extent that the taxes are insufficient our letter of credit will be drawn
+5b4a727928,distress,payment_default,the Company was unable to make the required payments
+c801809950,distress,payment_default,the Company's failure to make a recent payment under the change order agreements
+25df6387be,distress,notice_of_default,non-reliance on and restatement of ... demonstrates a breach of certain representations
+a47d2d1c73,distress,condition_trigger,The Borrowing Base ... was reduced from $475 million to $200 million ... Borrowing Base Deficiency of $88 million
+5a1af0b112,unclear,insufficient_text,In connection with the maturity of the $200000 aggregate principal amount of notes
+59f89ea36b,distress,payment_default,The Company failed to make payment of any portion of the Outstanding Balance on or before the Maturity Date
+e4681e5740,not_distress,voluntary_prepayment,repaid all of its outstanding SBA-guaranteed debentures ... intention to surrender its license
+3a67fc200f,not_distress,other_routine,entered into a Securities Purchase Agreement ... registered direct offering
+8d0dd564ce,not_distress,other,redeemed all of the issued and outstanding shares of its Series A Preferred Stock ... through an increase in the principal balance of a promissory note
+681fcb6dcf,not_distress,merger,in connection with the Merger ... terminated the Credit Agreement
+47f98e98e1,unclear,other,tender offer consideration of $400 per $1000 principal amount
+3f446f62e5,unclear,insufficient_text,excerpt holds only forward-looking boilerplate
+405e660235,not_distress,other_routine,exercised their right to require the Company to repurchase
+c060278d8b,distress,price_trigger,A Dollar Failure has occurred and the Company is now in default under the Notes
+976e67ed84,not_distress,redemption,called for redemption all of the outstanding ... Legacy Notes
+ea58f548bc,distress,payment_default,failure to meet the payment obligations ... including the ... principal payments and interest payments due
+dd1f361e5a,not_distress,other_routine,triggers the Company's obligation to pay a non-refundable $250000 fee
+d542306eb8,distress,notice_of_default,BMO has elected ... to impose the default rate of interest ... formal notice of default from ... mezzanine lenders
+8c845b2ebb,not_distress,other,the long-term obligation rating of [PARTY] was downgraded ... the issuer of the Letter of Credit
+bbe03cfb84,unclear,other,Notice of Termination ... alleges that early termination penalties have been incurred
+bb831e2019,distress,payment_default,in default ... due to the Company failing to make payments as due
+9a993a01f7,distress,payment_default,existing Events of Default arising from the Company's inability to pay its debts
+dd8cd51703,not_distress,other,CBA publicly announced its intention to withdraw the receivable finance product from the market
+8fd201aa8f,unclear,insufficient_text,debt exchange agreements ... exchanged ... Series B convertible preferred stock for this debt
+3d241430d2,distress,covenant_breach,breach of the covenant requiring delivery of the Company's unaudited financial statements ... pending restatement
+0e6fb53457,distress,covenant_breach,entered into a variable rate convertible debt financing ... This financing constituted an event of default
+52f98ddd48,not_distress,redemption,will redeem in full the outstanding Notes ... with cash on hand
+e9d09b73e5,not_distress,other_routine,if the Acquisition is not consummated ... required to redeem all of the outstanding Notes
+4bccbf1e59,distress,payment_default,failed to make its required dividend payment on its Series D 8% Convertible Preferred Stock
+53a518c0e3,not_distress,asset_sale,permitted the Company to make a partial prepayment ... upon consummation of the transactions contemplated by the Purchase Agreement
+a9b56d2890,distress,covenant_breach,was not in compliance with the fixed charge coverage ratio covenant ... notification ... that it was in default
+88816532a9,unclear,insufficient_text,excerpt covers only a shareholder consent for a financing
+1192a5ba1a,unclear,insufficient_text,excerpt covers only an equity financing
+603e9d4fe6,not_distress,voluntary_prepayment,the Company voluntarily prepaid SLR approximately $75.7 million
+060e6fdca2,unclear,insufficient_text,excerpt covers only a letter of intent to acquire
+3a32e779d0,distress,notice_of_default,by virtue of defaults ... intend to conduct a public auction of all or substantially all of the assets
+4a1d0419a0,distress,bankruptcy_related,agreement in principle regarding a consensual debt restructuring ... expects to commence ... Chapter 11
+50f8a0209d,not_distress,other,the Company will become liable to the Plaintiffs for the annual payments
+e3ba8fe64d,not_distress,other_routine,In connection with the issuance of the Securities ... notice of a fundamental change
+f7a9899893,distress,payment_default,breached its payment obligations under a settlement agreement
+6a8196d717,unclear,other,the Company will repay ... upon the closing of an equity or debt financing
+baa90638a2,distress,covenant_breach,the Lenders consented to and waived certain events of default ... accelerates the maturity date of the Notes
+70cad4eea1,distress,payment_default,unable to pay interest on the Loan ... would be unable continue to operate as a going concern
+b81198bbc2,unclear,insufficient_text,excerpt covers only a public offering of units
+06f3e234f2,not_distress,refinancing,The redemption will be financed from proceeds of the offering
+61c86ac55d,distress,covenant_breach,did not maintain the necessary consolidated fixed charge coverage ratio ... Additional Debt Service Deposits
+610ef0c88e,not_distress,merger,The consummation of the Merger also constitutes a Fundamental Change
+5e03d90def,distress,payment_default,the Company failed to pay all amounts then due and owing
+9eacb69959,distress,payment_default,failed to make any payment to CAMHZN under the Note
+a3be4a4efd,not_distress,refinancing,paid in full the $5000000 outstanding principal balance of its 12% subordinated notes
+9f92be38f9,not_distress,merger,The consummation of the Merger constitutes a Share Exchange Event
+b0a3dffe33,distress,price_trigger,Because a VWAP Trigger Event has occurred ... accelerating the Valuation Date
+3bf082002e,not_distress,asset_sale,In connection with the consummation of the Transaction ... repaid in full
+44b1d14cd6,not_distress,other_routine,holders ... may require the Company to redeem ... received a notice ... requesting the redemption
+0616f91154,unclear,insufficient_text,information ... incorporated ... by reference to the Company's press release
+9d3c89fbe5,unclear,insufficient_text,excerpt covers only a unit sale
+5d412b0054,distress,payment_default,made the decision to ... surrender possession of the premises ... and ... not pay the rent due
+cf0643102b,unclear,insufficient_text,covenant relating to annual net income ... In connection with the company's evaluation of the impairments
+4d8257b66e,distress,covenant_breach,technical events of default ... not delivering certain reports ... automatic increase in the amount of interest
+d6a8d7a22a,not_distress,merger,The consummation of the Merger constituted a Fundamental Change
+83eb8df57f,not_distress,refinancing,In connection with the termination of the Prior Lease the Company paid approximately $53.4 million
+fbac400ec3,not_distress,other_routine,if the Company completed a Qualified Public Offering ... the Subscriber was entitled to receive ... 115%
+070f9de051,distress,payment_default,Failure to make this payment on the ... maturity date was an event of default
+78bb496c56,not_distress,other,filed suit ... alleging breach of contract ... conversion price
+9c6fcdc8c9,not_distress,redemption,irrevocable notice of redemption
+3a9470829b,distress,covenant_breach,failure to file a Registration Statement ... The Company does not have the funds to repay
+8a07a742ce,not_distress,merger,the consummation of the Merger constitutes a Fundamental Change
+53c7fd3200,unclear,other,The purported notice of default alleges without merit
+f12eb47e27,distress,covenant_breach,was not in compliance with the liquidity ratio covenant ... the Amendment waives any default
+ee1e753011,not_distress,redemption,election to call for redemption ... all of the outstanding ... Notes
+0d56b3089f,not_distress,merger,The consummation of the Merger constitutes a Merger Event
+62c12c12d7,not_distress,other_routine,As a result of the satisfaction of one such milestone ... obligated to issue ... shares
+02b16b8ea8,distress,bankruptcy_related,The Filing ... is an event of default under the terms of the Province Note
+f4403e0419,distress,payment_default,The Company did not satisfy the 180-day amortization payment
+0b2221eb9a,distress,covenant_breach,has failed to maintain monthly Debt Service Coverage Fixed Charge Coverage and Current Assets to Current Liabilities ratios
+ff0e85d734,distress,covenant_breach,waived the Event of Default arising from non-compliance with the requirement to have a minimum EBITDA
+d33256b1be,not_distress,redemption,applied such net cash proceeds ... to the redemption of $400000000
+47dcfc7ee8,distress,covenant_breach,out of compliance ... with certain financial covenants (leverage ratio and debt service ratio)
+893afa3e79,not_distress,other,The Company paid Note 1 and Note 2 ... within the two business day grace period
+e885d29743,not_distress,redemption,elected to call for redemption all of its outstanding 5.5% Senior Notes
+a4625906bc,distress,notice_of_default,received an Event of Default Redemption Notice ... demanding immediate payment
+5f996bf884,not_distress,other,A triggering event occurs when [COMPANY]'s EBITDAR ... exceeds $3.5 billion
+b7eb52e8a3,not_distress,merger,The consummation of the Offer and the Merger ... constituted a Change of Control
+f32a124a11,not_distress,merger,In connection with the consummation of the Merger
+583f500dff,not_distress,merger,each holder of Notes has the right ... to require the Company to repurchase ... Fundamental Change
+b8b584e74c,not_distress,refinancing,completed a private placement of $250 million ... senior unsecured notes
+5713896071,distress,notice_of_default,The occurrence of defaults under certain senior loan agreements ... material adverse change
+ee58fbffd5,not_distress,refinancing,The proceeds from the Offering ... will be used to fund the full redemption
+6332318c19,not_distress,refinancing,remain outstanding following the consummation of the Company's previously announced offer to purchase
+7f963f5782,not_distress,voluntary_prepayment,a portion of the proceeds were used to repay $1150000 in bridge financing
+2a5b221061,not_distress,other,terminating the Solar Wafer Supply Agreement ... will refund ... $21.3 million of the refundable capacity reservation deposit
+ac2f40c788,not_distress,other,Notice and Demand ... under the guaranty agreement ... believes that the indemnification claims are without merit
+24e8a894c2,distress,payment_default,the Company did not pay a dividend on the issued and outstanding shares of its preferred stock
+ae6980e031,not_distress,other_routine,because the pending acquisition ... was not consummated ... to redeem all of the notes
+cd4b3fbdca,distress,covenant_breach,will cease honoring conversion requests ... forcing a voluntary default
+35a28c6d82,distress,payment_default,failed to make the required payment under the Indenture
+2614381c54,distress,covenant_breach,the Cash Requirement was not maintained by the Company
+c3ae68f2a8,not_distress,merger,effected a short-form merger
+3bd94f31ea,distress,payment_default,Event of Default under the Notes with respect to unpaid amounts due
+8c82dd0ac5,not_distress,voluntary_prepayment,The redemption will be financed with net proceeds from the IPO
+05daeebde5,distress,payment_default,requested that its holders ... forgo the right to receive interest payments
+42ce49bf60,not_distress,asset_sale,Amendment to Asset Purchase Agreement ... purchase price to be paid at closing
+3975e1cd55,distress,covenant_breach,a Balancing Default to the Agreement exists ... working to restructure the agreement
+53e59f3dfd,not_distress,redemption,exercised its right to redeem all $28.7 million
+fb43ee789a,distress,payment_default,non-timely payment of November and [DATE] principal amounts ... the Bank has not agreed to an additional extension
+4dc8877a6d,not_distress,asset_sale,upon the completion of the sale of the Facility ... all amounts owed ... accelerated
+102162fbc8,unclear,insufficient_text,failed to timely file our Quarterly Report on Form 10-Q
+7972f0d63f,distress,payment_default,currently negotiating the terms of an extension of the maturity date ... Absent such extension the Purchaser has the right to exercise its remedies
+778bf6e8cd,not_distress,change_of_control,This Change of Control covenant was breached when ... holders ... elected to convert
+448798dd85,not_distress,merger,The consummation of the Merger constitutes a Merger Event
+c7b3b82dde,distress,payment_default,is in default in payment ... of the ... Convertible Note ... which matured
+519059037f,not_distress,voluntary_prepayment,Notice of Optional Prepayment
+97f76139b3,unclear,insufficient_text,excerpt refers only to an attached press release
+b6b47c960e,not_distress,change_of_control,claim ... due and payable ... as the result of a Change of Control ... in connection with the election of directors
+69f7e2356c,not_distress,conversion,the last reported sale price ... is greater than or equal to $25.3032 per share
+f9c3821256,not_distress,change_of_control,alleges that the closing of the transaction ... constituted a Change of Control
+0adf954028,not_distress,other_routine,terminated a severance plan
+36ec31033f,distress,payment_default,We are unable to repay the noteholders at this time
+d7ddc44246,distress,covenant_breach,the Company had failed to maintain compliance with covenants ... declared all obligations ... immediately due
+94b5cebb6a,distress,payment_default,notice of default relates to unpaid royalties
+26161d4caa,distress,condition_trigger,consummate Financial Transaction(s) and permanently repay all of the outstanding balance ... which is an acceleration of the ... maturity date
+088a9042de,distress,payment_default,the [DATE] payment was not made
+52a675f709,not_distress,merger,The consummation of the Merger constitutes a Share Exchange Event
+92b0ed2ad8,distress,covenant_breach,due to financial restraints the Company has been unable to file its periodic reports
+04f9e2f1ef,not_distress,other_routine,increasing the threshold for a Permitted Acquisition
+48a8c98350,not_distress,mandatory_prepayment_from_proceeds,upon the receipt ... of the Parent Termination Fee ... apply thirty-five million dollars ... to repay the term loans
+08bf127bf4,not_distress,refinancing,to repay amounts outstanding under the Credit Facility
+5d795cb41f,not_distress,refinancing,used the proceeds from the Replacement Term Loans to prepay
+0b830ba568,not_distress,merger,redemption being conditioned upon the completion of the ... Acquisition
+32d83cce12,distress,covenant_breach,waiver of the ... financial covenant related to the maximum permitted ratio of funded debt to EBITDA ... going concern qualification
+f44e25ca1e,not_distress,redemption,have issued a redemption notice for the $124080000
+1ab971c405,not_distress,redemption,election to call for redemption ... all of the outstanding Notes
+3666306be4,distress,covenant_breach,the Co-Borrowers are not in compliance with certain financial covenants
+53c3d4571f,not_distress,redemption,satisfied and discharged its obligations ... by depositing with the trustee sufficient funds
+27103eed0f,not_distress,refinancing,calling for the redemption ... previously announced cash tender offer
+6c22117d53,distress,payment_default,were in default by reason of non-payment
+5c49aa55b3,distress,condition_trigger,its borrowing base had been reduced to $300 million from $500 million ... borrowing base deficiency
+ce5a7cd511,not_distress,mandatory_prepayment_from_proceeds,In connection with the completion of the Sale ... prepaid $750 million
+aedd354bbe,distress,covenant_breach,excess availability ... declining below the minimum required excess availability
+1de8026a42,not_distress,change_of_control,The default results from the acquisition by the Company of all of the stock
+069220660b,not_distress,asset_sale,the Redemption was triggered by the closing of the Sale
+8e2452bda5,distress,price_trigger,event of default anytime the Company's market capitalization fell below $7.5 million or the closing trade price ... fell below $0.05
+1a8d91ce44,distress,covenant_breach,failed to maintain the minimum required level of Subordinated Debt
+b4665d5902,distress,payment_default,did not make interest payments ... when due under the SFA
+e31c256e37,distress,payment_default,failed to make a required principal payment
+65ba121722,distress,payment_default,Payment of the current principal balance of $10222000 ... was not made on the maturity date
+f8e3fdea95,unclear,other,asserted that the terms of the Purchase Agreement ... violated the covenants ... reserves the right to dispute
+6cdcb75a37,not_distress,refinancing,private placement ... of $175 million ... senior unsecured notes
+9a551cbc77,distress,delisting_trigger,failure to maintain the minimum listing maintenance requirements ... constitutes a default
+eb0b7ca16e,distress,payment_default,failure of the Company to make certain required repayments under existing debt obligations
+651dfed244,not_distress,voluntary_prepayment,using a portion of the cash proceeds from the IPO to redeem such Notes
+b2fd1e106d,not_distress,merger,the Merger was consummated giving rise to the obligation to pay the FCC 20% of the proceeds
+3b1ea3214c,distress,covenant_breach,it failed to comply with these financial covenants ... declared the outstanding principal ... immediately due
+8a02d5a573,not_distress,merger,completed its business combination
+1e454bf296,not_distress,merger,The consummation of the Merger constitutes a Fundamental Change
+8e59fe27cf,distress,payment_default,did not pay the principal installment of approximately $15.8 million
+7c223619b5,distress,covenant_breach,failure to meet the minimum quick ratio financial covenant
+511f9ed958,not_distress,merger,In connection with the consummation of the Merger
+f68332858f,distress,payment_default,waive ... any failure to timely pay interest ... substantial risk that it may be necessary ... to seek protection under Chapter 11
+74a13d2b94,distress,payment_default,the Company was to pay all outstanding principal and interest ... which did not occur
+8f9216a7a3,not_distress,redemption,The Notes and the Debentures will be redeemed with cash on hand
+46f5dd3823,not_distress,redemption,intends to redeem any and all outstanding notes
+ce7e5c61a8,unclear,other,the Company believes that it is not in default
+cf36a87178,not_distress,other,plan to restructure and further optimize its operations in the U.K.
+54fbdffe85,not_distress,other_routine,provides for ... a new term loan facility
+677488215f,distress,covenant_breach,failure to satisfy the Cost to Complete Test and/or the Time to Complete Test
+0e5dd35d49,distress,covenant_breach,The alleged defaults include (i) a debt service coverage ratio calculation
+5d66f08a2a,unclear,other,The Company strongly disagrees with the assertion that an event of default has occurred
+592ab89f87,not_distress,redemption,called all of the remaining outstanding $57.4 million ... for redemption
+90503dbd8b,distress,payment_default,An additional extension payment of $400000 was due ... and was not made
+fc6ee4a643,not_distress,other_routine,certain Holders exercising ... their Put Rights
+f9f6f994f6,not_distress,merger,The consummation of the Offer and Merger constitutes a Common Stock Change Event
+4bf158afcf,distress,notice_of_default,the forbearance period ... terminated ... can accelerate its $16656250 in outstanding loans
+2c0359b328,not_distress,redemption,will redeem all $431.25 million aggregate principal amount
+48a245a149,distress,covenant_breach,the Minimum Liquidity Tests ... were unsatisfied ... declared all of the unpaid principal ... immediately due
+7a15fd451a,distress,covenant_breach,failure to comply with certain loan covenants ... related to the maintenance of minimum EBITDA
+3fc8c31bdd,not_distress,merger,Agreement and Plan of Merger
+0bb93de351,distress,covenant_breach,was not in compliance with the Maximum Leverage Ratio covenant
+3326a7f1ca,distress,covenant_breach,As a result of the proposed restatement the Company breached certain provisions of its Credit Agreement
+a0eb7336e1,distress,covenant_breach,The Company did not filed Form 10-K ... which is an event of default
+e8a315b74e,not_distress,voluntary_prepayment,notice ... of the optional prepayment of such Series ... Notes in full
+10d60229e8,not_distress,merger,court approval of the plan of arrangement transaction
+34ba61485d,not_distress,merger,The Merger constitutes a Change of Control
+3419a9bfe9,distress,payment_default,the Company failed to make the interest payment due
+dbb34379b4,distress,payment_default,the default occurred because of non-payment of the Note balance on its due date
+088400f3e8,distress,condition_trigger,constituted a Material Adverse Effect ... and an Event of Default ... termination of all of the Company's employees
+c194e56556,not_distress,refinancing,offering ... of $187.5 million ... Senior Subordinated Notes
+89f75f45f3,unclear,insufficient_text,excerpt shows only an Item 8.01 letter of intent
+e9205e8e1f,unclear,other,involuntary bankruptcy petition against [a joint venture] ... potentially became responsible ... under a limited several guaranty
+15d6a127ee,not_distress,merger,the acquisition by GlaxoSmithKline ... of more than 50% of the Company's common stock
+e06ff6c643,not_distress,merger,the Merger triggered the requirement to repay the Convertible Notes
+a071f8a5ef,not_distress,refinancing,used approximately $13.2 million of the net proceeds from the offering to repay
+cead8c7a04,distress,payment_default,failure to make payment of $163333.30 ... attempted to negotiate a revised agreement to avoid default
+acfafb94ee,distress,payment_default,numerous failures to make the required Minimum Monthly Installment Payments ... staff determination of delisting
+a2f058c752,not_distress,other_routine,sold ... certain of our real property ... leased back
+83d594e6e8,distress,payment_default,failure to repay the indebtedness under the Credit Agreement by the repayment date
+8c114d1d1c,distress,payment_default,The Company failed to make the payments due
+c9a8de2154,not_distress,redemption,notice of optional full redemption
+bc8581446e,unclear,other,Agel has not satisfied all fees ... due to Agel's understanding that the fee provisions are invalid
+cc9a9d47a3,distress,covenant_breach,failure to comply with the minimum operating performance covenant
+82a418bacd,not_distress,merger,The consummation of the Merger also constitutes a Fundamental Change
+74157f2cc3,distress,covenant_breach,out of compliance with one of its financial covenants ... minimum fixed charge coverage ratio
+647704c3ce,distress,covenant_breach,failure to deliver the required Borrowing Base Certificates
+4affdf8d1a,not_distress,other_routine,the Company shall prepay the term loan ... in connection with the Acquisition amendment
+5886963835,distress,covenant_breach,non-compliance with the Consolidated Lease-Adjusted Leverage Ratio
+525758df94,not_distress,other,withdrawal of the listing application gives rise to a redemption right ... sufficient funds
+b48bcab4bf,distress,payment_default,We did not make such payment at the time it was due
+e4ad82fc85,not_distress,refinancing,The proceeds from the Offering ... will be used to fund the full redemption
+1bb14b3295,distress,notice_of_default,demand letter ... requesting payment of all principal ... would make no further advances
+fb322af458,distress,other,Events of Default ... as a result of the Borrower's misrepresentations ... financial statements ... not prepared in conformity with GAAP
+1a0f4c7421,distress,covenant_breach,failure ... to timely file its Form 10-Q ... and the occurrence of the restatement
+e6ccd00f66,not_distress,redemption,elected to redeem all $7670000
+0d232b5d9f,distress,payment_default,The Company does not have the available cash to repay the line of credit
+a4d33c7fcc,not_distress,refinancing,voluntarily called for redemption ... use the net proceeds of the offering
+00526aad46,distress,covenant_breach,failed to timely file with the Trustee the reports required
+5d3e96e6bf,distress,payment_default,the Debentures became due and payable and the Company failed to pay the principal amount
+34a119c6de,not_distress,other_routine,closing of the second half of the first tranche
+4a0ce745f6,distress,covenant_breach,covenant requiring the Company to maintain a tangible net worth ... it was not
+5cd62e8bc3,distress,payment_default,did not make timely payment of the principal amount under its Series A Senior Convertible Debentures
+6c64b63398,not_distress,refinancing,use the net proceeds from the offering ... to fund the redemption in full
+86faafde28,not_distress,refinancing,redeem all of the ... Notes that remain outstanding following the expiration of the Tender Offer
+be20e7697f,unclear,other,stop gap measure for financing ... interests ... will temporarily terminate for the purpose of being utilized as collateral
+7209aca2b9,not_distress,other,Note Satisfaction Agreements ... terminate their convertible notes
+4007729d8c,distress,payment_default,senior notes have fully matured ... notice of default ... intent to exercise its rights ... including possibly foreclosing
+97246a862d,not_distress,merger,The consummation of the Transaction constitutes a Share Exchange Event
+4085c46410,not_distress,merger,In connection with the consummation of the Merger
+a82ec42823,not_distress,merger,The consummation of the Merger constitutes a Fundamental Change
+b4e8428938,distress,condition_trigger,the borrowing base was reduced from $370 million to $200 million ... exceed the new borrowing base by $162.4 million
+b75a80100d,unclear,nonrecourse_subsidiary,The Outstanding Amount ... is non-recourse to the Company ... disagree with the assertions
+f2695a2c2e,distress,notice_of_default,formally notified the Company ... of one or more events of default ... disposition of collateral
+8c34ef0c39,not_distress,other_routine,in connection with the Company's initial public offering
+902f7a6a74,not_distress,asset_sale,funded from a portion of the proceeds from the sale of UBL
+6c78d856f2,not_distress,refinancing,used ... for general corporate purposes including the repayment of ... outstanding indebtedness
+b093ffb4de,not_distress,voluntary_prepayment,notice of redemption was conditioned upon ... the completion of an initial public offering
+c5f731bd96,distress,other,ceased its business operations ... may constitute an event of default
+672d463c87,not_distress,other_routine,Preferred Stock Repurchase and Note Repayment Agreement
+54f79e2113,distress,covenant_breach,failure of the Company to meet an EBITDA financial covenant
+57232c615a,distress,payment_default,All of the principal under the Note was due ... remains in default
+6e9c14df7c,unclear,insufficient_text,within five (5) business days ... the Company will retain a Chief Restructuring Officer
+a8ddb2f264,not_distress,refinancing,Senior Secured Term Loan Agreement ... first lien secured loan of up to $206 Million
+bfeaccfc5d,distress,covenant_breach,advanced $1.5 million without the prior consent ... could cause the Company to become bankrupt or insolvent
+79a83e9448,distress,notice_of_default,the Company was in default ... all obligations ... are hereby accelerated
+2e6c1f1916,not_distress,change_of_control,Purchaser accepted for payment all Shares validly tendered ... a Change of Control ... occurred
+d4330eac78,not_distress,redemption,intend to redeem for cash the entire $600 million
+bc8bed50db,distress,bankruptcy_related,filing of a Bankruptcy Petition ... constitutes an event of default
+49f173bf05,not_distress,refinancing,completed a previously announced refinancing transaction
+f1c5069881,not_distress,other_routine,terminated its aircraft lease
+37dedeea5f,not_distress,refinancing,elected to redeem all of its $150 million ... finance the redemption ... with borrowings under its revolving credit facility
+e67d2196b6,distress,payment_default,The Note was not paid on [DATE] ... Liquidated Damages Charge
+3be19fd0e2,distress,covenant_breach,Registrant was not in compliance with this covenant ... quarterly EBITDA targets
+30038fea5a,not_distress,merger,in connection with the consummation of the Merger ... deposited an amount ... sufficient to satisfy and discharge
+5214632be2,distress,covenant_breach,default under the minimum debt service coverage ratio ... the Company will be insolvent
+818292a08a,distress,payment_default,failure to pay principal thereunder when due
+97983a8e75,not_distress,other_routine,in connection with the previously announced spin-off ... entered into a credit agreement
+03654383cb,distress,payment_default,failure to make required minimum monthly payments ... has not made payment of the amounts demanded
+7aa8c62fce,distress,payment_default,failure to pay the accreted principal amount ... on the maturity date
+b7472d568a,not_distress,refinancing,net proceeds of the term loan were used ... to refinance the 6.5% senior secured notes
+b563c5cf57,distress,payment_default,defers interest payments ... and payment of monthly principal redemptions
+144f73c938,distress,covenant_breach,the Company breached Section 3.00 (i) ... Tangiers declared the Note ... to be in default
+b18934f2c1,not_distress,redemption,used existing cash balances ... to finance the redemption
+44efc286d9,unclear,insufficient_text,excerpt contains only the exhibit list and signature
+e7c450d441,not_distress,merger,Consummation of the Offer resulted in a change of control ... which constituted an Event of Default
+9f2c1f4848,distress,condition_trigger,failure to immediately prepay ... the amount by which the Revolving Exposure exceeds the Borrowing Base
+f9a6f8b88a,not_distress,redemption,election to redeem ... $50 million in face amount of Senior Notes
+908ae51c48,not_distress,other_routine,provided notice ... of its intent to purchase the Facility pursuant to its option
+e75491c6ce,not_distress,merger,Fundamental Change Repurchase Date ... Make-Whole Fundamental Change Period
+9b5ad15a5b,not_distress,merger,The consummation of the Company Securities Transaction ... constituted a Fundamental Change
+b3b847d2a1,distress,other,unable to pay its current operating expenses or its substantial outstanding indebtedness
+92081f697a,not_distress,mandatory_prepayment_from_proceeds,obligated to use the net cash proceeds from the ... Sale to repay borrowings
+b343be1363,distress,covenant_breach,the Bank waived the defaults for failure to comply with the minimum liquidity ratio financial covenant
+3c0fa5bd71,distress,payment_default,Two of these notes have matured ... agreed with the holders thereof to pay off the outstanding amounts ... in two equal installments
+d2ff89525e,not_distress,asset_sale,KMG sold all of the issued share capital
+3f64e290d7,distress,covenant_breach,notice of default and demand ... due to its failure to make a required filings
+0624aa87df,not_distress,merger,In connection with the consummation of the Merger
+801a9183bb,not_distress,other_routine,due to the termination of the Merger Agreement ... to redeem ... each series of Notes
+382b34c3f7,distress,covenant_breach,failure to achieve Minimum EBITDA of $3750000
+4118ca08d4,not_distress,redemption,expects to pay the redemption price for the Notes with cash on hand
+f7a4c4bb56,distress,payment_default,the Promissory Note ... went into default ... anticipates that it will not be able to pay
+8da85d1bf7,not_distress,other_routine,Note and Warrant Purchase Agreement
+207ebc637c,distress,covenant_breach,loss for the quarter ... exceeding the amount allowable in its covenants ... the registrant being insolvent
+610099435c,not_distress,redemption,election to call for redemption ... all of the outstanding Notes
+52e42df11d,not_distress,merger,The consummation of the Offer constitutes a Fundamental Change
+ffa8b60128,distress,covenant_breach,failed to satisfy the financial covenants ... total debt to EBITDA ratio and fixed charge coverage ratio
+19924a7400,not_distress,redemption,called for redemption ... Special Mandatory Redemption
+2f76b8c780,not_distress,other_routine,Loan and Security Agreement ... term loan ... of up to $25.0 million
+169fc40e09,distress,payment_default,failure to pay Basic Rent and Additional Rent ... has not paid the Past Due Rent
+a4fbdaa560,unclear,other,did not file a registration statement ... within the allotted time frame ... we may be in technical default
+e54482e0ea,not_distress,voluntary_prepayment,used approximately $15.2 million of our existing cash resources to fund the repayment in full
+6bb6d7c787,distress,payment_default,failing to repay the remaining principal ... does not have adequate liquidity to repay any outstanding obligations
+3e14b9caba,not_distress,mandatory_prepayment_from_proceeds,The disposition ... triggered the Company's obligation to prepay
+67185058ea,not_distress,merger,in connection with the consummation of the Merger ... terminated and repaid in full
+c0acd91358,distress,payment_default,in violation of covenants in the Note that require the Company make the payment ... when due
+7e8141ea0f,distress,payment_default,failed to maintain the listing ... failure to make such payments ... had accelerated payment
+518d0984d1,not_distress,voluntary_prepayment,terminated two of its existing financing and leasing arrangements ... repaid approximately $119.3 million
+b25ffaf30b,distress,delisting_trigger,Ceasing to be listed ... will constitute a Fundamental Change ... begun to evaluate its options to finance the repurchase
+6ef286de14,not_distress,change_of_control,The Holding Company Reorganization constituted a change in control
+c6a004c133,unclear,other,purportedly in default for failure to timely file registration
+3712e5e5a6,not_distress,refinancing,redemption is conditioned upon ... completion of an offering of new senior unsecured notes
+f0a207b91d,distress,covenant_breach,We were unable to timely file our Annual Report on Form 10-K
+fb89a142ad,distress,payment_default,elected to take advantage of its contractual 30-day grace period and not make the semiannual interest payment
+882bdbf548,distress,payment_default,failure to timely cure the ongoing payment default ... acceleration of the full unpaid balances
+562648365d,distress,payment_default,which was due and payable ... discussions to obtain an extension of the maturity date ... were ultimately unsuccessful
+1e9ab531c6,not_distress,refinancing,This credit facility refinances and replaces a $1.25 billion ... credit facility
+f85c79a679,distress,payment_default,failure to redeem ... by their respective maturity dates
+d1da7cb219,not_distress,asset_sale,The closing of the Transaction ... triggered ... obligation to provide partial repayment
+dbf71afffb,distress,notice_of_default,forbearance by the Collateral Agent and Lenders ... in connection with the events of default
+15802f30bc,distress,bankruptcy_related,placed under the administration process ... has caused the Company to default under all of its outstanding secured debt
+8d5f6330a6,distress,payment_default,We failed to pay the entire principal amount ... on the maturity date
+1fe0c1d357,not_distress,mandatory_prepayment_from_proceeds,prepay ... an amount equal to 50% of the aggregate Excess Cash Flow
+7cd8f57c9e,distress,payment_default,We were unable to make the Installment Payment
+42cd62e278,not_distress,merger,Under the terms of the Arrangement Agreement and the Plan of Arrangement
+50a8421ace,distress,payment_default,The Company did not repay the Notes when due
+1398733644,distress,covenant_breach,maintain the maximum net leverage ratio ... maintain the minimum liquidity
+d6e5cad123,unclear,insufficient_text,excerpt describes note terms but no trigger is visible
+aa4df86492,unclear,other,registration was not declared effective ... the principal amount ... has increased
+36425636e5,distress,notice_of_default,The Company does not have the resources to pay the amount due
+69c090edf7,distress,covenant_breach,waived certain events of default ... including relating to the occurrence of a Funding Failure
+538df06ca4,not_distress,redemption,Notes that are called for Redemption ... expects that holders ... will convert
+8796bb05ea,distress,payment_default,failure to pay the installment amount ... does not intend to pay the redemption amount
+100cd46a57,not_distress,redemption,calling for redemption ... of all of the $57645041.00
+3ceffdc702,not_distress,merger,The consummation of the Merger constitutes a Fundamental Change
+8350b110e5,not_distress,redemption,funded the previously announced redemption of $212 million
+32a4cf764a,distress,payment_default,the Notes matured without payment by the Company
+63f5b7b75a,unclear,other,The Company emphatically disagrees with ... claims that an event of default has occurred
+3023000659,distress,payment_default,failure to make required payments under the Loan Documents
+396c411360,unclear,other,its third party servicer had defaulted ... may be entitled to foreclose upon the Collateral
+777aace482,not_distress,redemption,will redeem all $1150.0 million
+c673322b4f,distress,covenant_breach,noncompliance with certain financial covenants relating to gross profit margins and tangible net worth
+030aa8b67f,distress,covenant_breach,voluntarily suspended the manufacturing and shipment ... may not have been in compliance with one or more of the covenants
+bebc0dfb85,distress,payment_default,was delinquent in payment under the Note ... Deed in Lieu of Foreclosure
+e25f7301f6,distress,payment_default,failure to repay when due ... The Company is currently unable to repay the amount
+adb2a2195a,not_distress,redemption,issued a notice of redemption ... to redeem all of its approximately $59 million
+86a22e10dd,not_distress,refinancing,The redemption will be funded with proceeds raised in the Company's recent issuance
+b682d704cf,distress,payment_default,The Company failed to pay the [DATE] installment ... without the funds necessary to cure the default
+502f80ff5d,not_distress,change_of_control,The consummation of the Arrangement ... constituted a change of control
+8a508c90f9,not_distress,refinancing,subsequent to the settlement of the Tender Offer ... called for redemption
+56b8c515cd,unclear,insufficient_text,excerpt contains only forward-looking statement boilerplate
+642a8d6e35,unclear,other,did not intend to renew the Note ... entire sum ... is payable
+e9e4b14d28,not_distress,conversion,the Note has automatically converted ... into Series B Convertible Preferred Stock
+afc13a9111,not_distress,change_of_control,Put Event ... as a result of the change of control resulting from the Acquisition
+817b76889b,not_distress,refinancing,redeem all ... with the gross proceeds of the Notes Offering
+62a576fb41,not_distress,other_routine,Loan and Security Agreement ... term loan ... of $25000000
+fde7749927,not_distress,other_routine,completed its registered underwritten public offering of $100000000 ... Convertible Senior Notes
+14fc8e35b2,not_distress,voluntary_prepayment,irrevocable notice ... of intent to prepay all amounts outstanding
+ffd1e02d25,not_distress,merger,The consummation of the Merger constituted a Change of Control Transaction
+356746e8db,not_distress,redemption,notified the holders ... of its intention to redeem the PIK Notes in full
+83c10ab586,not_distress,redemption,will be paid ... using cash on hand
+bb58aed762,not_distress,merger,The consummation of the Merger ... constituted a Fundamental Change
+82865efe35,not_distress,refinancing,finance the redemption using available cash and borrowings under its revolving credit facility
+14c50f81fc,unclear,other,entered into a Consent ... extension ... for delivery ... of the Second Quarter Financials ... internal investigation
+d13eb96172,not_distress,redemption,all of the $300000000 outstanding aggregate principal amount ... will be redeemed
+6da6d2ad2f,not_distress,other_routine,Lease Termination Agreement ... aggregate fee of $14300000
+5b6b4823c9,distress,covenant_breach,we have not filed timely our Annual Report on Form 10-K
+eee6a8de60,distress,payment_default,insufficient amounts deposited in the Collection Accounts ... do not currently have amounts on hand to pay such principal and interest
+02f04e570a,not_distress,merger,In connection with the consummation of the Offer ... terminated the Amended and Restated Credit Agreement
+609638f323,not_distress,merger,The consummation of the NYLD Securities Transaction ... constituted a Fundamental Change
+eda611bef6,distress,payment_default,unable to raise any significant amount to make the payment ... proposal to discuss ... transferring some or all of the Company's assets
+68858f8fb1,not_distress,redemption,provisional redemption ... if the closing price of our common stock exceeded $63.47
+9484fcd126,unclear,other,does not believe that a triggering event has occurred
+760b0235be,distress,payment_default,we have been unable to pay our lender ... the lender has initiated steps to foreclose
+829e629951,not_distress,refinancing,in connection with the refinancing of its capital structure
+dba3bc027e,distress,payment_default,elected to miss the [DATE] due date to pay the outstanding principal and interest
+6b2438337c,not_distress,merger,a change of control ... has occurred as a result of the Merger
+8aa6cf26f3,not_distress,merger,Redemption of the Notes is conditional on the consummation of the transactions set forth in ... Agreement and Plan of Merger
+d59e1961bc,distress,covenant_breach,covenants with which the Company was not in compliance ... substantial doubt about the Company's ability to continue as a going concern
+08fd64e101,not_distress,merger,In connection with the consummation of the Offer and the Merger
+e32c41f929,distress,price_trigger,average Volume Weighted Average Price ... is less than $0.01 per share
+b7318702b6,distress,payment_default,failure by the Borrowers to pay certain amounts under the Loans ... breach of certain financial covenants related to the loan-to-value ratio
+48ddf7ae29,distress,covenant_breach,failed to satisfy the terms of the Available Cash Covenant ... immediate acceleration
+8c4baa7415,not_distress,merger,As a result of the Merger ... require the Company to repurchase
+c095ab60c7,not_distress,refinancing,notice of its election to redeem all ... does not change ... the previously disclosed tender offer
+939e177d8c,not_distress,merger,The closing of the Offer triggered a right ... to require the Company to repurchase the Notes
+fe3bc05515,distress,covenant_breach,failure to furnish to the Trustee ... Quarterly Reports ... each of which failures constitutes a Default
+ffe0e6a2a6,not_distress,merger,completed its business combination
+d8397d89da,not_distress,refinancing,issued $400000000 aggregate principal amount of 6.875% Senior Secured Notes
+e3c070d382,not_distress,mandatory_prepayment_from_proceeds,mandatory prepayment of principal to the Lenders equal to 62.5% of the cash proceeds
+3cfc421e1d,distress,payment_default,The registrant failed to timely pay interest ... currently is delinquent in payment of interest
+65087147c6,not_distress,voluntary_prepayment,paid off all obligations owing under ... the Term Loan Agreement
+af47439ec5,distress,covenant_breach,short-term loan ... exceeded the allowable $1.0 million ... non-compliance has since been cured
+233b6da475,not_distress,redemption,The Company will fund the redemption with available cash
+052469d55d,not_distress,voluntary_prepayment,The redemption will be financed with a portion of the net proceeds from IPO
+fc9acdb252,not_distress,redemption,called for redemption all of the $550 million
+392b95c769,distress,payment_default,The Registrant did not make the required [DATE] payment
+740c29fbd6,distress,payment_default,the Notes matured ... and the Partnership did not make the required principal payment
+5fb2670180,not_distress,other_routine,drew $195 million on its existing $400 million revolving credit facility to facilitate the closing of the acquisition
+fca1e8fa5e,not_distress,other_routine,amendments to the Company's Certificate of Designations of Series A Convertible Preferred Stock
+5fc9ffaccc,not_distress,other_routine,entered into Note Purchase Agreement ... non-interest bearing advances
+1303d9cf79,not_distress,voluntary_prepayment,paid in full all of its outstanding obligations ... and the Loan Agreement was terminated
+19c5f259f8,unclear,other,The Company strongly disagrees with the assertion that events of default have occurred
+2c0a9f3b59,not_distress,asset_sale,As a result of the transaction ... made principal prepayments
+a3d2b320f3,distress,condition_trigger,a Material Adverse Effect ... had occurred ... the Borrowers were generally unable to pay their debts when due ... retained a financial advisor
+274bab2e5a,distress,notice_of_default,failing to make certain payments when due with respect to certain of the Company's material agreements
+698d871c4f,not_distress,refinancing,plans to use borrowings under the Credit Agreement to finance the redemption
+af79475bed,distress,payment_default,did not make all of these payments ... exercised its right to terminate the Supply Agreement
+32ec089f49,not_distress,merger,The consummation of the Merger constitutes a Share Exchange Event
+bd18d9b1e8,unclear,other,the UMB Letter does not give rise to a default ... The Company believes that the lawsuit is without merit
+971055f8e2,distress,payment_default,has not made the scheduled payments specified in the Waiver Agreement
+09ec13867d,not_distress,merger,In connection with the closing of the Merger ... was repaid in full
+c554b6c583,not_distress,redemption,intent to redeem 100% of its 10.5% senior notes
+e193e44f51,distress,payment_default,the Company did not make any payment ... the Debenture holder has enforced its rights under the Security Agreements
+72a596a308,not_distress,refinancing,expects to pay the redemption price with a portion of the proceeds of its recently completed public offering
+1ae9e4e338,not_distress,merger,The Merger constitutes a Change of Control
+a0d96e2496,distress,payment_default,failed to make three (3) monthly payments ... The Company ... was made a party ... as a Guarantor
+2ecad47138,distress,covenant_breach,in default of the financial covenant ... Net Income ... of not less than $1000000
+c8ecc6c297,not_distress,refinancing,used a portion of the net proceeds from the Private Placement to pay off all of its obligations
+87a0f1ffec,not_distress,merger,In connection with the closing of the Merger
+dd64ce053c,not_distress,merger,The consummation of the Offer and Merger constitutes a Merger Event
+9efd0e803c,not_distress,other_routine,terminating the previously announced Agreement and Plan of Merger ... required to redeem such SMR Notes
+5615914735,distress,covenant_breach,failure to immediately repay a loan overadvance ... failure to maintain a minimum liquidity
+c5b9242b7a,unclear,other,This asserted Default is technical not financial ... failing to provide a Deposit Account Control Agreement
+84f65786ae,not_distress,other_routine,borrowed $145000 from ... a Director of the Company
+62ba40baec,distress,covenant_breach,we were not in compliance with the percentage of general and administrative expense to revenues ratio
+a8abfa6af9,distress,payment_default,in default under the terms of the Debenture for failure to repay the principal amount
+33ed7a4adc,not_distress,redemption,voluntarily called for redemption all of its outstanding 6 5/8% Senior Notes
+7c9500e373,not_distress,voluntary_prepayment,the Company voluntarily paid $4820963.70 ... in satisfaction of all obligations
+7dce6246c7,not_distress,merger,PDC plans to make a change of control offer
+85ccf71e99,not_distress,other_routine,due to the termination of the Merger Agreement to redeem
+2c32901169,not_distress,other_routine,mutually agreed to terminate the Agreement and Plan of Merger ... required to redeem such Notes
+99ffb81f8a,unclear,other,The Landlord terminated the Zabala Road Lease ... claiming damages of more than $36 million
+296a44754f,distress,covenant_breach,failed to maintain its current ratio and stock market capitalization covenants
+5a7045503f,distress,bankruptcy_related,The entry into the RSA constitutes an event of default ... automatically stayed as a result of the Chapter 11 Cases
+5f047a1f01,not_distress,asset_sale,Immediately following the sale of the hotel ... repaid the entire $28 million
+0e269d3389,not_distress,redemption,intent to redeem all $300 million aggregate principal amount
+2b02238229,distress,covenant_breach,a waiver of default has been provided regarding the Company's conclusion that substantial doubt exists
+0da7d665ce,distress,covenant_breach,Notice of Default ... with respect to various covenant violations ... accelerated and demanded full payment
+b398114752,unclear,other,liquidated damages for failing to timely comply with the terms of a registration rights agreement ... The Company disputes
+52e43bea70,distress,payment_default,in default of its obligations under the Debentures by failing to make any payments
+c47b8d13e0,distress,bankruptcy_related,The Involuntary Proceeding triggered an event of default
+4201ae7e55,distress,covenant_breach,violation of the financial covenant requiring the Company's trailing three-month EBDA
+9a8b8b8297,distress,payment_default,failure to make two scheduled interest payments ... accelerated and declared immediately due and payable
+46305efd7d,not_distress,change_of_control,A Change of Control is expected to occur on the closing of the merger
+3210b4d6d4,not_distress,other_routine,following the closing of the IPO and the Reorganization ... notice of redemption
+dffca5af4b,not_distress,merger,in connection with the consummation of the Merger ... paid in full all outstanding obligations
+c91c37e1e9,unclear,other,An event of default ... occurred ... in relation to the closing of the Company's private placements ... the Investor has not declared
+c3a6f69cc9,distress,payment_default,two Notices of Default for the non-payment of principal and interest
+7d6ec3bf60,unclear,insufficient_text,excerpt contains only a filing header
+1063c8c1b3,not_distress,redemption,exercising its optional right of redemption ... that amount was paid by our Company
+c6f8456af2,not_distress,conversion,the closing price of CSG's common stock exceeded 130% of the conversion price
+4a197ee0d3,distress,payment_default,the Company has not paid rent for the past four months
+a353c47e33,distress,notice_of_default,the declaration of default and acceleration that the Company received from the Investor
+a2e408f8c9,distress,condition_trigger,automatically accelerated as a result of the Company's failure to maintain a certain minimum balance in its Interest Reserve Account
+fb94922bbe,distress,payment_default,On [DATE] the Company had failed to make these payments
+1d613ee39d,distress,price_trigger,the closing share price ... fell below First Mandatory Prepayment Event Price
+0a1ba10583,not_distress,refinancing,increase the aggregate principal amount of revolving commitments ... completed the sale of $350000000 ... Senior Notes
+697faec4e8,distress,payment_default,requesting this Holder not pursue further action until the Company can successfully raise additional proceeds
+2ac9ee0ac6,not_distress,merger,On the Closing Date New [COMPANY] entered into a stockholders agreement
+934c08bb37,distress,condition_trigger,failure to submit receivables calculations and failing to maintain sufficient eligible accounts
+258834b753,distress,payment_default,As of the Maturity Date the balance under the Note was not repaid
+0a1ce2051d,not_distress,redemption,elected to optionally redeem all $339 million
+fbb6ca97ca,not_distress,redemption,issued a notice of redemption for $90000002.95 principal amount
+b0bcbfa4c7,not_distress,voluntary_prepayment,concurrently prepaid in full the $345.0 million ... using cash on hand
+cf406d4a18,distress,covenant_breach,failure to deliver unaudited financial statements as required
+396e8ce3ea,not_distress,other_routine,increase in the maximum facility amount from $350 million to $1.5 billion
+306f69fcc4,distress,payment_default,failed to make the interest payment ... would not make the Interest Payment prior to the expiration of the thirty day grace period
+04e2601feb,distress,payment_default,an Event of Default has occurred ... for failure to make certain payments when due
+0549f27d0f,distress,payment_default,elected to not make the interest payment ... expects to file a voluntary petition under Chapter 11
+2e94ae011f,distress,notice_of_default,filed a Notice of Trustee's Sale ... The Investors initiated the Foreclosure
+460edc87ec,not_distress,voluntary_prepayment,in full satisfaction of [COMPANY]' remaining obligations to the Investor under the Note
+3411b786bd,unclear,other,alleged defaults ... The Company believes it has affirmative defenses
+342cab3467,distress,payment_default,non-compliance with certain financial covenants and failure to make scheduled payments
+e100fa2c44,distress,covenant_breach,was not in compliance with the fixed charge ratio covenant
+d6c874701c,distress,payment_default,did not make the interest payment on the 8.25% Senior Notes within that 30-day grace period
+31698c32b4,not_distress,redemption,issued a notice of redemption ... for the redemption of all
+02b3768051,not_distress,redemption,holders ... exercised their contractual rights to require the Company to repurchase ... used ... available cash on hand
+d022f30812,not_distress,refinancing,redeem all ... that remained outstanding at the expiration of the Company's tender offer
+9301d91f14,distress,covenant_breach,in violation of two profitability-based covenants ... waived
+8bef19058f,distress,payment_default,Subsidiary's failure to pay interest and fees to the Lender
+dbf64df3ba,distress,payment_default,failed to pay certain payments of principal and interest ... cross-default under the terms of secured convertible notes
+41a3a7a79d,unclear,other,as a result of the Company's recent acquisition ... The Company strongly disagrees with the Lenders that any Event of Default has occurred
+cbfb7317cb,unclear,other,the Borrower has made payments in violation of Section 7.6.4 ... denies that there has been a default
+65245f2677,unclear,other,The inability of the Company to issue shares ... may be an event of default
+46dac50192,not_distress,voluntary_prepayment,will use the net proceeds of the initial public offering ... to finance the redemption
+08ffca8c01,not_distress,other_routine,in connection with the closing of the initial public offering
+50464f94a4,not_distress,mandatory_prepayment_from_proceeds,mandatory prepayments ... with the net cash proceeds from any debt and equity issuances
+5aa8ae7fbb,distress,payment_default,planning a complete and immediate cessation of operations ... has not repaid the [YEAR] Notes
+3af9c02f16,distress,payment_default,failed to repay the outstanding balance of the Note by the maturity date
+77991c7d68,not_distress,other_routine,recorded a $68.8 million accrual associated with an investigation
+f557cde88e,distress,payment_default,failure to pay all sums due and owing ... on or before the current extended maturity date
+8248dbcd84,unclear,other,an event of default has occurred as the result of ... reverse merger
+d0d0fabf92,distress,covenant_breach,a waiver of the covenant violation for the quarter
+eefaff0703,not_distress,merger,in connection with the consummation of the transactions contemplated by the Merger Agreement
+69303e4c4b,distress,payment_default,The Line of Credit expired ... received a notice of default and demand for payment
+f564f08c7c,unclear,other,Management has reviewed the claims ... such claims lack a basis in fact
+edce25fad3,distress,payment_default,has not made the latest interest payment and the grace period for such payment has passed
+2b968ecca2,distress,payment_default,the Company has failed to pay the full amount of all Alternate Conversion Floor Amounts
+7bded7cc1c,distress,notice_of_default,received a Notice of Default ... with respect to the Specified Defaults
+6fc921f3ef,distress,payment_default,ASEN 2 did not pay the principal amount due under the Note
+becf77ef9f,distress,payment_default,we failed to make the June payment ... We do not have available cash
+d978b93cef,distress,payment_default,failed to make required payments of $1 million in principal
+a1271f1740,distress,payment_default,the Company had not repaid the October Note
+6a5a80598c,not_distress,redemption,intends to redeem the Noticed A-2 Shares for cash ... from cash on hand and debt
+e8a6fabc93,unclear,nonrecourse_subsidiary,The Company has not guaranteed any of the obligations of Kitchen Collection
+fda5506d86,unclear,other,electing to exercise its rights under the Senior Secured Notes Put Option ... In the absence of an extension
+12a4db43ad,distress,payment_default,a notice of default ... claiming the Company has defaulted on its repayment obligations ... electing to accelerate
+2cbf77f6f4,distress,payment_default,filed a Unlawful Detainer and Eviction Notice ... The amount owed was $37440
+13606675d6,distress,payment_default,the Maturity Date ... passed without payment
+b8403890c0,not_distress,other_routine,entered into a 364-day $200 million accounts receivable securitization facility
+754cae4d3b,not_distress,voluntary_prepayment,termination by a payment of $10000000 ... strengthened the Company's balance sheet
+0c1d783e85,not_distress,voluntary_prepayment,conditioned upon ... the completion of the IPO
+990ff07fba,not_distress,other_routine,increased the maximum cash balance the Company is permitted to maintain in a certain third-party deposit account
+adfc3d57a4,not_distress,other_routine,purchased a 16.84 acre tract of land
+8991936c49,not_distress,redemption,will redeem the outstanding Senior Guaranteed Notes in full
+b4dc2381d0,distress,covenant_breach,minimum cash covenant ... Material Adverse Change ... Insolvency
+e4b668000a,not_distress,merger,In connection with the consummation of the Merger
+a21d95ee95,unclear,other,in settlement of all disputes ... paid to the Mortgage Holder a sum of $21062000
+80a68d7d12,distress,covenant_breach,has failed to provide audited annual and quarterly financial statements ... has accelerated
+c60ef61383,distress,payment_default,failure to pay in full the Term Loan Obligations ... would not have sufficient cash on hand
+7b9e09f38b,distress,notice_of_default,notice of acceleration ... demanded immediate repayment of $66.7 million ... filed a complaint ... to foreclose
+e40561915a,not_distress,refinancing,LLC will redeem such notes with the net proceeds of the Notes
+20930aa633,distress,covenant_breach,failure of the Company to remain in compliance with ... fixed charge coverage ratio
+7b359e8f23,distress,payment_default,came due under the Notes and the Company was unable to make the required payments
+514e436cdc,distress,delisting_trigger,Nasdaq suspended the common stock ... the delisting will constitute an Event of Default
+6d5edb3a8a,not_distress,other_routine,due to the termination of the Merger Agreement to redeem
+56c97618dc,not_distress,redemption,will use existing cash balances to finance the redemption
+f137294709,not_distress,redemption,exercise of its option to redeem the issued and outstanding Notes
+cb9ca5222f,not_distress,asset_sale,As a result of the transaction ... required to make principal prepayments
+d9e94891bb,distress,payment_default,the Company failing to make payments as due ... the guarantor ... filing a Winding Up Petition
+86ae592e7a,distress,payment_default,failure to timely pay amounts due under the Agreement and the Note
+2443b89d26,distress,notice_of_default,issued a notice of default imposed the default interest rate and accelerated
+229183049a,not_distress,other_routine,entered into an Asset Purchase Agreement
+608127d4cb,not_distress,merger,The Redemption is conditioned upon ... the closing of the merger
+a8e54e708f,distress,payment_default,insufficient amounts deposited in the Collection Account ... do not currently have amounts on hand
+16982c98de,not_distress,other_routine,borrowed $42500 under the terms of a convertible promissory note
+b5e63fb78c,distress,covenant_breach,was not in compliance with the purchase order-related financial covenant
+8e019c618b,not_distress,merger,The consummation of the Merger constitutes a Share Exchange Event
+e3eefab515,distress,covenant_breach,failure to deliver to PNC the financial statements ... not in compliance with the minimum EBITDA financial covenant
+d49e3055d8,not_distress,merger,in connection with the consummation of the Merger
+832841e34e,not_distress,merger,entered into an Agreement and Plan of Merger
+f69b6483a6,not_distress,merger,The consummation of the Merger ... constituted a fundamental change
+67a7f6c81a,unclear,other,Motion to Enforce Settlement Agreement ... the Company tendered the early repayment
+d08b437b62,distress,payment_default,As a result of the Company's failure to make the Additional Consideration payment ... are in default
+4b5a1294ba,not_distress,redemption,issued an irrevocable notice of redemption to redeem in full
+c8abb0b75f,not_distress,refinancing,redeem all of the [YEAR] Notes remaining outstanding ... after the expiration of Tender Offer
+6d9de62c71,distress,payment_default,failed to make the interest payment ... would not make the Interest Payment prior to the expiration of the thirty day grace period
+bacaad8e28,distress,covenant_breach,GES has failed to meet the required minimum Debt Service Coverage Ratio ... and has failed to provide ... audited financial statements
+7d039ea383,unclear,insufficient_text,new management became aware of several items ... not previously publicly reported
+ab3bc7c4c4,distress,covenant_breach,without a going concern ... qualification ... required to appoint a Chief Restructuring Officer
+8772071f0c,unclear,insufficient_text,The information set forth in Item 1.01 above is incorporated by reference
+5337dee396,distress,payment_default,The Creditors commenced action against the Company to recover the Settlement Amount under the Notes
+2839ffc85e,unclear,other,alleging the occurrence of an event of default ... for failure to repay such note within five days of the release of funds from escrow
+a92ba9c1d6,distress,condition_trigger,deemed a material adverse change under the Loan Agreement ... sufficient capital to fund our operations into the fourth quarter
+c8342a69e8,distress,payment_default,the initial payment of $50000 was due ... the Investor delivered a notice ... that the First Note is in default
+7ead30d23b,unclear,other,As a result of the Attempted Takeover certain rights ... were triggered
+61906dc3f1,unclear,insufficient_text,all obligations under the Notes became automatically and immediately due ... the maturity date of the Notes was subsequently extended
+27c014e0e9,not_distress,voluntary_prepayment,delivered written notice ... of voluntary prepayment
+6e74bff6d8,unclear,insufficient_text,excerpt contains only an earnings release cover
+ee9bb4d174,unclear,other,in connection with the recent events involving Silimed ... repaid all principal ... remains well funded
+8be590e18c,not_distress,merger,The consummation of the Merger constituted both a Fundamental Change
+306ca461a4,distress,covenant_breach,EBITDA for the 12 months ... was approximately $15015000 ... not in compliance with the leverage ratio covenant
+6707554fc0,distress,notice_of_default,an event of default has occurred ... Pelorus demanded payment in full of $17860174
+2f50bacd2f,not_distress,redemption,the Company has exercised its option to call for redemption all of the remaining Notes
+9622e7eba9,unclear,other,The Company did not file the required registration statement on that date
+9547bb21ac,not_distress,redemption,elected to redeem $27.5 million in aggregate principal amount
+81bba3688f,not_distress,refinancing,plans to fund the redemption using proceeds from its offering
+bb7b71b54a,not_distress,redemption,partially redeemed $800 million aggregate principal amount
+92bc486601,not_distress,redemption,it will redeem all of the Company's outstanding 5.750% Senior Notes
+b0630b5a1f,distress,payment_default,failure to make payment in accordance with the Loan Agreements ... has accelerated
+f968c433aa,not_distress,merger,The consummation of the Merger constituted a Merger Event
+68dd801f12,distress,payment_default,The Company currently does not have the resources to repay the note
+b0e0c93023,not_distress,redemption,will redeem the entirety of its outstanding 10 5/8% Second Lien Senior Secured Notes
+9c7338d7b0,distress,notice_of_default,received a Notice of Default ... the Agent applied $675000 from Borrower's reserve account
+0f74bfa2a3,not_distress,merger,On the Closing Date ... terminated all commitments and repaid all amounts outstanding
+ab9c962d7c,distress,notice_of_default,received a default notice in regard to the Company's subordinated note
+33ae493b9d,distress,condition_trigger,the outstanding amount of loans ... exceeds the borrowing base by $300000
+ce28c78791,not_distress,other_routine,conditioned upon the closing of such acquisition
+7b8f842cbe,distress,payment_default,The Company failed to make payment of principal and interest
+c9efdcbd61,not_distress,merger,the consummation of the Merger ... triggered an acceleration provision under the Income Tax Receivable Agreement
+dd3c58cc43,not_distress,merger,The consummation of the Merger constitutes a Fundamental Change
+486d2e4e34,not_distress,conversion,agreed to repurchase ... up to US$25 million principal amount of the Notes in exchange for common shares
+19e7d26297,distress,payment_default,accelerated due to an uncured default in payment on the Note ... intends to proceed with foreclosure
+9017ecec84,not_distress,voluntary_prepayment,redeemed the Notes in connection with the consummation of its initial public offering
+89a1ea6fbf,not_distress,voluntary_prepayment,gave notice to holders of its Notes of its intent to prepay such Notes in full
+70abd923bf,unclear,insufficient_text,excerpt contains only forward-looking statements mentioning the Amended Standstill Agreement and Chapter 11
+7554b39b10,distress,payment_default,it has failed to make the interest payment due ... the Investor has elected to accelerate
+578de91054,not_distress,merger,As a result of the Merger ... require the Company to repurchase
+16c158e7ef,not_distress,other_routine,entered into that certain Investment Agreement
+9964fb1b73,not_distress,redemption,will call for redemption in cash all of its outstanding 5.875% Senior
+3070de7897,unclear,insufficient_text,The information disclosed by ... an affiliate of the registrant ... is hereby incorporated herein by reference
+b5b9e68445,unclear,other,Loan Amendment ... required immediate repayment of the outstanding balance of the $4.0 million
+ffaf5965d5,not_distress,merger,conditioned upon the substantially concurrent completion of the previously announced merger
+b384acd617,not_distress,asset_sale,intends to fund the Redemption using a portion of the proceeds from the Transaction
+783e2e9469,not_distress,refinancing,expected to be funded with availability under the Company's existing $400 million line of credit
+4e6f0f04a7,not_distress,merger,The consummation of the Merger constitutes a Fundamental Change
+40700a7347,distress,covenant_breach,the Company has received the Notice of Default ... if the Company is not Current in its filing obligations
+8d93e29085,not_distress,conversion,The sales of common stock ... have triggered ... a resulting conversion option
+2a46d06357,not_distress,merger,The consummation of the Merger constitutes a Fundamental Change
+2947c5a1ae,unclear,other,do not believe an Event of Default has occurred ... the subject of litigation
+eebaeae8de,not_distress,refinancing,conditioned upon the prior consummation ... of its offering ... of $500 million ... 3.875% Senior Notes
+cdef67fc86,unclear,insufficient_text,excerpt describes only an Exchange Agreement
+6c44686bf9,distress,payment_default,The Debenture matured ... received an Event of Default Redemption Notice
+77dcd0b412,unclear,insufficient_text,Pursuant to the terms of the Credit Agreement and the preliminary results of operations ... (excerpt cut off)
+b48c7f1918,unclear,insufficient_text,excerpt refers only to the redemption described above
+198ed07b2f,distress,payment_default,neither [COMPANY] Sub nor the Company have the ability to repay ... transfer substantially all of [COMPANY] Sub's assets to the Lender
+b4d2d6aff4,unclear,insufficient_text,excerpt describes only a public offering of units
+c85e85a8d3,distress,payment_default,We currently do not have the funds to pay these Debentures and as such the Debentures are now in default
+3da944935c,distress,condition_trigger,events of default have occurred under ... Material Adverse Change ... and ... Insolvency
+c15b0abbec,distress,payment_default,The Notes matured ... and remain unpaid
+0a72e442dd,not_distress,redemption,issued a notice of redemption ... for the redemption of all $500 million
+569e8ec7e9,distress,covenant_breach,failure ... to timely file its Form 10-K ... constitutes a breach of certain covenants
+1832cf9284,distress,covenant_breach,forbear from seeking any remedies ... with respect to specified existing non-compliance
+e084d2ac19,distress,payment_default,notified us that we are in default due to non-payment of his promissory note
+9c64459563,distress,condition_trigger,forbearance on $3500000 of over advances ... to come into compliance with the borrowing base requirements
+19e6918eec,distress,notice_of_default,the Forbearance Period ended ... occurrence and continuation of defaults
+c1715cd26d,distress,payment_default,the Company has not repaid any principal or accrued but unpaid interest
+3bdde95db5,distress,condition_trigger,borrowing base has been redetermined ... $125 million in excess of the redetermined borrowing base
+4321fba8cb,unclear,insufficient_text,The triggering event permitting acceleration of the Debentures is described in the information provided in response to (excerpt cut off)
+8974ecc08b,not_distress,voluntary_prepayment,used a portion of the proceeds from its recently completed rights offering to repay $5 million
+3846988763,unclear,other,the announcement of the plan to partially spin-off ... constituted a Fundamental Transaction ... does not believe the claims to valid
+0233bd1019,not_distress,change_of_control,resulted in a change of control of the Company which constituted a redemption event
+2e206f940f,not_distress,conversion,election to settle the Daily Share Amounts ... in cash
+8c473e9ac9,distress,condition_trigger,borrowing base had been reduced to $150 million ... borrowings of $191 million in excess
+da67c255d8,not_distress,mandatory_prepayment_from_proceeds,The consummation of the Series B Financing triggers a financial obligation ... to prepay
+206996dbfc,distress,other,Pursuant to the PNC Forbearance all funds in any deposit account ... were transferred to an account controlled by PNC
+8cacac7f4b,distress,bankruptcy_related,a wholly owned subsidiary ... filed a voluntary petition ... constitutes an event of default that automatically accelerated
+7914b5c12c,not_distress,merger,The consummation of the Merger constitutes a Fundamental Change
+7a9128d30a,distress,delisting_trigger,common stock ceasing to be listed on the ... Global Market as a result of the Transfer will constitute a Fundamental Change
+590002653a,not_distress,asset_sale,the Closing described above triggered a requirement ... to repay the term loan
+b451160bf5,unclear,other,a shareholder that had advanced ... $50000 in July and $30000 in August demanded payment of $84000
+842c243dc8,distress,delisting_trigger,inability to timely file its Quarterly Report ... instituted a trading halt ... constituted an Event of Default
+f8f359ff51,not_distress,redemption,has called for redemption all outstanding Notes
+a4060f7d93,distress,payment_default,did not have the ability to satisfy their payment obligations ... requiring all loans and other obligations to be paid immediately
+3f952c99aa,not_distress,redemption,to redeem in full ... the entirety of the remaining $295.0 million
+4bc1b1733b,distress,payment_default,failed to make an interest payment of approximately $69 million ... upon the expiration of such grace period the Interest Payment remained unpaid
+bd7a3dfc09,not_distress,merger,In connection with the completion of the Merger
+a9175866f3,not_distress,refinancing,conditioned upon the completion ... of the Extension and Refinancing
+e67c23d7dc,distress,covenant_breach,likely has fallen out of compliance with a tangible net worth financial covenant
+209ee87f57,distress,payment_default,the Investor accelerating the amounts due under the Original Note in connection with a missed principal payment
+9d578e8bd6,unclear,other,alleging that they breached reporting performance and other obligations ... the Company does not agree with the claims
+433c5d4de3,distress,bankruptcy_related,entered into a proceeding under the Corporate Reorganization Law ... constitutes an event of default causing automatic acceleration
+f4ce501051,unclear,insufficient_text,The information set forth in the Introductory Note ... is incorporated by reference into this Item 2.04
+c7877c0d0e,unclear,insufficient_text,excerpt describes only a new private placement of senior notes
+2fc16da82f,distress,payment_default,elected to have the Company redeem the Series A Preferred Stock ... The Company is not legally able to redeem any shares at this time
+6e26d8a3fd,not_distress,redemption,The redemption will be financed from cash generated from operations
+2bdc79dbb2,distress,payment_default,failure to pay the Installment ... proposed to accept all the Collateral
+cc2d21101f,distress,payment_default,the failure of the Borrower to pay the scheduled principal payments
+670771ad88,not_distress,refinancing,conditioned upon the completion of one or more financing transactions generating net proceeds of at least $800 million
+80dbce0390,distress,payment_default,we have elected not to make an approximately $326 million cash interest payment
+fa9fce1d4f,not_distress,mandatory_prepayment_from_proceeds,option to cause the Company to repay such holder's Note ... after the Company raises at least $5000000
+aa63505312,distress,payment_default,will default in making its interest payment ... will not be in compliance with ... Liquidity
+15c494124e,not_distress,voluntary_prepayment,made the decision to repay the Loan as a result of changes in the Company's operating needs
+d95be886d3,distress,payment_default,The Company failed to pay the Series B Note and the Amended Note on the Maturity Date
+4cf3f829e1,not_distress,merger,expressly conditioned upon the consummation of the closing of the merger
+2985ee0dcc,unclear,insufficient_text,excerpt only states the original repayment terms of the Investment Agreement
+094cbf8553,not_distress,asset_sale,approximately $2.94 million of the sale proceeds was used to repay all outstanding amounts
+2b1b0a4794,distress,payment_default,The Company is not able to pay the Mandatory Default Amount
+a40e4ad9a7,not_distress,mandatory_prepayment_from_proceeds,has made a demand for $250000 which the Company will pay from the proceeds
+267e078929,distress,payment_default,Our existing capital resources are not sufficient to pay the outstanding amounts under the Debenture
+bf5aea8e13,unclear,insufficient_text,working closely with our bank syndicate to timely address any and all compliance matters
+194d199365,distress,price_trigger,the average trading volume ... was under $80000 for the ten prior consecutive trading days which constituted an Event of Default
+e3846aa4c2,distress,payment_default,The Company failed to make the required payment
+388ea1db04,distress,covenant_breach,events of default resulting from our failure to comply with certain covenants ... declares that the entire unpaid principal ... immediately due
+24ffc26f54,unclear,insufficient_text,excerpt describes a settlement repurchase of preferred stock and a share sale
+b5dcc7068e,distress,covenant_breach,determined that it was out of compliance with certain of its financial covenants
+378aa5b985,distress,price_trigger,In connection with the decrease in FET price an event of default has occurred
+86b20beb38,distress,payment_default,Due to the Company's failure to pay timely certain amounts due under the Debt
+9b5341f380,distress,condition_trigger,the Company was over-advanced by approximately $1.38 million
+6ac4c469e1,distress,payment_default,issued a notice of default ... on a $300000 promissory note ... which matured
+0721e0a4f4,unclear,other,The Company vehemently disagrees with the Default Notice in every regard
+36cdbc8f9f,distress,covenant_breach,unable to complete its preparation and review of the Form 10-Q ... would constitute a breach of the VLN Facility
+333023325f,not_distress,refinancing,intends to fund this redemption using a portion of the net proceeds from the sale of the 5% Notes
+aaf7069e05,not_distress,refinancing,condition that it have completed one or more debt financings
+181ef9dcd2,unclear,insufficient_text,excerpt describes only a new term loan used to fund a merger
+aa30efbebc,not_distress,refinancing,The Notes will be redeemed using proceeds drawn from the Company's U.S. revolving credit facility
+2132b80ece,distress,payment_default,the Company ceased making required factoring debt payments
+4365d70871,distress,condition_trigger,a borrowing base deficiency currently exists ... does not have the cash resources or unencumbered assets
+29526fe0af,not_distress,other_routine,make a payment of $6 million ... in full and final satisfaction of ... the Earn-Out Amount
+152a3874b4,unclear,insufficient_text,excerpt describes only a new asset-backed revolving credit facility
+af6ed501d4,unclear,other,failure ... to pay taxes owed ... constituted an event of default ... believe any taxes owed are de minimis
+a5446ff356,not_distress,merger,The consummation of the Merger ... constituted a Make-Whole Fundamental Change
+7da071e2be,distress,payment_default,The Company does not have the cash resources to repay the [PARTY] Note
+8bc0810cba,distress,price_trigger,if the VWAP ... is equal to or less than the Floor Price ... The Company does not believe that it will be able to pay that amount
+72a3da0efa,distress,payment_default,determined it would not make the Interest Payment prior to the expiration of the thirty day grace period
+68f469657c,not_distress,refinancing,entered into a definitive agreement to refinance and replace the Company's unsecured revolving facility
+27142b5879,not_distress,voluntary_prepayment,entered into a payoff letter for a voluntary prepayment
+29760d8a40,not_distress,other_routine,expect to recognize charges ... related to the underfunded pension obligations
+0d08f942c5,distress,covenant_breach,not in compliance with the maximum senior secured leverage ratio and the minimum interest coverage ratio
+b966b66eda,distress,condition_trigger,outstanding borrowings ... exceed the new borrowing base by $13600000
+cbc03f5c10,distress,payment_default,Since we have not yet paid the interest that was due ... we are in default
+5abc94de2a,unclear,other,exercised its right to terminate the factoring agreements for convenience
+98ef9d6e96,distress,condition_trigger,suffering an adverse change in its financial condition ... accelerated and declared immediately due and payable
+0cb03f8cd4,not_distress,merger,in connection with the Merger all outstanding indebtedness ... was repaid in full
+8b40bf7bf3,unclear,other,the acquirer of the former gift business ... filed a voluntary petition under Chapter 7 (company is the creditor)
+85e667be86,unclear,other,made certain statements or omissions in the transaction documents that were incorrect as of the date made
+540485a754,distress,payment_default,events of default relating to non-payment of certain principal and interest amounts
+5b67a64635,distress,condition_trigger,alleging a material adverse change ... the inability of the Company to raise capital
+f1ee50e153,unclear,insufficient_text,excerpt describes only a separation and distribution agreement
+50eb5898a7,unclear,insufficient_text,excerpt describes only a new term loan credit agreement
+ccb878e8d0,distress,payment_default,acknowledges that it is in default under several if not all of its outstanding debt obligations
+7c818eb0fc,unclear,insufficient_text,excerpt describes only an initial public offering of units
+df129fad32,not_distress,merger,The consummation of the Merger constitutes a Fundamental Change
+23126f4159,not_distress,redemption,satisfied and discharged its obligations ... by depositing with the trustee sufficient funds to pay the redemption price
+5bb393e98d,not_distress,redemption,The Company paid the aggregate purchase price using cash on hand
+770ebfee74,distress,payment_default,The Company currently does not have the resources to pay the repurchase price
+1d5e620ac6,not_distress,merger,in connection with the Merger [COMPANY] became a guarantor
+d6e4fa187a,not_distress,merger,The consummation of the Merger constitutes a Fundamental Change
+7da43b04b2,unclear,other,alleging that an event of default has occurred ... All interest payments due ... were sent to all Note holders via certified mail
+31dfdfcbd5,distress,condition_trigger,circumstances that have resulted in a Material Adverse Effect ... declared all the obligations ... immediately due and payable
+00a7c05c72,distress,covenant_breach,not in compliance with the $3500000 minimum liquidity covenant ... assignment for the benefit of creditors
+c13887d0df,distress,payment_default,failed to pay when due some of the installment payments ... a Confession of Judgment had been entered
+3ca850a473,unclear,other,alleges that the Company failed to file a registration statement thus giving rise to an event of default
+f0eb181bbb,not_distress,merger,the consummation of the Merger constitutes a Make-Whole Fundamental Change
+05a953c57b,not_distress,merger,upon the closing of the Merger ... the Term Loan Paydown
+21c77601a3,distress,covenant_breach,not in compliance with the maximum leverage ratio and the minimum fixed charge coverage ratio
+2e470731b4,not_distress,redemption,notified the Trustee of the Company's intent to redeem all of its Notes
+fb07dd2f98,not_distress,change_of_control,triggered a mandatory repurchase offer ... within 30 days following a Change of Control
+bf2537b2ea,unclear,other,received from the lenders a demand for the immediate repayment of [COMPANY]'s share ... disputes the validity and amount
+6bf1001d3d,distress,condition_trigger,resulting in a borrowing base deficiency of $143.7 million
+c9a1612ff8,distress,payment_default,failure to pay the Original Loan amount of $3250000
+dfbdc35d4f,not_distress,refinancing,using a portion of these proceeds to redeem all of its outstanding ... Senior Notes
+2ac88ff4c2,not_distress,voluntary_prepayment,gave Notice of Optional Prepayment
+b46352b573,unclear,insufficient_text,excerpt describes only a merger agreement and tender offer
+1db5b0210e,distress,payment_default,failure to timely make a payment of $3000000
+f65a57dc6b,unclear,other,alleges ... that the Company entered into affiliate transactions in breach ... interest ... having been paid in full
+d52d80995c,not_distress,redemption,the Company redeemed the Existing Senior Notes in accordance with the conditional notice of redemption
+bacd6477ec,not_distress,merger,Concurrently with the completion of the Merger ... repaid all outstanding indebtedness
+1b379249d6,not_distress,asset_sale,net cash proceeds from the Asset Sale were used to fully retire and discharge
+9849bad9ba,not_distress,redemption,may redeem ... up to 35% ... with the net proceeds of one or more equity offerings
+9da89be022,not_distress,change_of_control,The closing of the Merger triggered a mandatory repurchase offer
+52c709f030,unclear,other,granted a waiver of performance ... which extended the number of days that the irrevocable standby letter of credit ... must be replaced
+89f0bdfe1b,not_distress,merger,The consummation of the Merger constitutes a Fundamental Change
+ee38202d91,not_distress,merger,In connection with the completion of the Merger ... repaid in full and terminated
+82a5efa960,unclear,other,dispute ... issued a directive ... to liquidate all assets in the Restricted Account
+961fe9c521,not_distress,other_routine,certain state unemployment taxes ... were not timely paid ... considers the default ... cured
+ea02826760,not_distress,refinancing,The redemption will be financed with the net proceeds from the issuance of ... 6.875% Senior Notes
+cf37e30a46,not_distress,redemption,called for redemption all outstanding securities ... in accordance with the make whole redemption provisions
+f432fcda85,distress,condition_trigger,if ... the Company's unrestricted cash balance ... was less than $18000000 the Company was required to ... prepay
+201af7ac84,distress,payment_default,We did not repay the Note on or prior to the Maturity Date
+0b1d89744a,distress,covenant_breach,is currently in default under certain covenants ... including an obligation to raise bridge financing
+ab869d5bc1,distress,payment_default,failed to make certain payments due under the Note and failed to maintain the required debt service reserve fund
+15a952b11f,distress,payment_default,declined to extend the forbearance agreement with respect to the scheduled principal and interest payment
+ee2062a220,distress,condition_trigger,reduce the Borrowing Base from $1.3 billion to $625 million ... one-time waiver of these Defaults
+ae34abf98f,unclear,insufficient_text,excerpt describes cure period and remedies but not the triggering event
+705eb7a9c1,distress,payment_default,failure to pay the sum of the quarterly payment accrued interest and extension fee
+733ddec013,not_distress,voluntary_prepayment,gave notice ... of voluntary prepayment of such notes
+77ff68e059,not_distress,redemption,elected to exercise its option to redeem ... $200000000
+d6a328719f,distress,condition_trigger,an event of default ... under Section 8.3 (Material Adverse Change) ... all obligations ... immediately due and payable
+9c26f8a01f,not_distress,redemption,election to redeem all of the outstanding 7.25% Debentures
+3a66254431,distress,covenant_breach,has failed to provide to the Trustee the Company's Annual Report on Form 10-K
+bc0b2ff51c,distress,condition_trigger,borrowing base ... was lowered to $35 million from $45 million ... require the Company to engage a financial consultant
+20f8086111,unclear,other,alleging that a Trigger Event ... has occurred because ... common stock switched from trading on the OTCBB ... to OTCQB ... The Company disputes
+bf3c2e5aca,not_distress,redemption,all then-outstanding Notes that are called for Redemption ... will be repurchased for cash
+ddef78be28,unclear,other,claimed that Subsidiary had not made interest payments ... does not believe the claim to valid
+18c0860f13,not_distress,other_routine,sent notices of redemption to all holders ... who did not validly tender such notes in the Exchange Offers
+81a31dfd81,distress,payment_default,The Company did not pay the holders the principal amount of $455000
+5b31d8948e,distress,payment_default,loan facility expired ... with a principal balance remaining unpaid ... is in receivership
+3eedabc3ec,unclear,other,alleges ... the Company materially breached ... by reporting ... that certain financial statements ... should no longer be relied upon ... no event of default has occurred
+730585ff84,not_distress,merger,In connection with the completion of the Merger ... offer to repurchase all of the Company's outstanding Notes
+d4b088089c,not_distress,other_routine,acceptance of a previously-disclosed equity put right
+8e3c42203c,not_distress,refinancing,in connection with the consummation of the Notes offering ... initiated a full redemption
+edeaeb2c33,not_distress,asset_sale,The closing of the Transaction ... triggered the Company's obligation to provide accelerated repayment
+b8362ed4e7,distress,covenant_breach,the Company failed to meet both financial covenants and is in default of the Facilities
+fe31217536,distress,delisting_trigger,the Company's Common Stock no longer being designated for trading on the OTCQB or a higher stock market
+e3b6795697,distress,payment_default,the failure of the Company to repay in full the indebtedness due under the Notes on the maturity date
+d08c1dbfe0,distress,condition_trigger,borrowings and letters of credit outstanding exceed the new borrowing base by $162.4 million
+1484c1877c,not_distress,other_routine,required ... to make this offer because the Company generated excess cash flow
+317492e364,distress,notice_of_default,granted the Company a limited forbearance for certain specified defaults
+cff07bb265,not_distress,other_routine,in resolution of previously disclosed litigation and arbitration ... agreed to pay a total of $18250000
+80202012b8,not_distress,redemption,issued a notice of redemption ... the remaining $8052000 of Senior Subordinated Notes will be redeemed
+6b98ee55e2,not_distress,asset_sale,used the net proceeds of the Transaction to fully repay the Company's outstanding term loan
+52649b8b1a,not_distress,redemption,elected to call for the partial redemption of $15 million
+ea67704104,not_distress,redemption,satisfied and discharged its obligations ... by depositing with the trustee sufficient funds
+d722a79214,unclear,insufficient_text,excerpt describes only new term loan and revolving credit agreements
+fda75ad8e9,unclear,other,failure ... to file with the SEC a registration statement ... to mitigate their own risk in light of the volatile financial markets
+4b7899a158,not_distress,merger,The consummation of the Merger constitutes a Share Exchange Event
+36fdd2f5a0,distress,notice_of_default,received a Notice of Intention to Enforce Security ... NBC has demanded payment in full
+57c8bfe9e3,distress,payment_default,On the Maturity Date the then outstanding aggregate amount ... became due ... attempting to negotiate a resolution
+d91332b075,not_distress,conversion,the First Tranche Notes converted into an aggregate of 300000000 shares of Common Stock
+79d58b4e39,distress,covenant_breach,the Company shall be in default if it fails to comply with the reporting requirements of the Exchange Act
+61c531b202,distress,covenant_breach,not in compliance with certain covenants ... tangible net worth ... EBITDA coverage ratio
+0d01ea234a,not_distress,merger,The consummation of the Transaction constitutes a Share Exchange Event a Fundamental Change
+3da691f9cc,not_distress,refinancing,amended and restated our existing Third Amended and Restated Credit Agreement
+b89453c396,unclear,other,Due to [PARTY]'s failure to meet its obligations ... had drawn the full amount available under the Letter of Credit (third-party guarantee)
+96f21a988a,distress,covenant_breach,the Company was in default of certain financial revenue covenants
+6285ff6759,distress,covenant_breach,failure to maintain a Fixed Charge Coverage Ratio ... Total Debt to EBITDA Ratio ... greater than 5.00:1.00
+c5686f7a3c,not_distress,merger,In connection with the closing of the Merger ... repaid in full and terminated its Credit Agreement
+4a14055333,not_distress,conversion,the last reported sale price ... is greater than or equal to $25.3032 per share. This condition was satisfied
+6143f1a1e2,not_distress,other_routine,terminating the Project and Expenditure Authorization ... would release the letters of credit in connection with the payment ... of costs
+3258c8e4ac,not_distress,redemption,the Company issued an irrevocable notice of redemption to holders of its 4.350% Senior Notes
+f523895103,not_distress,refinancing,receipt of proceeds from the sale of the Notes ... triggered a mandatory repayment obligation
+e5e3894c9c,distress,payment_default,Borrower was required to repay all remaining outstanding indebtedness ... Borrower's failure to make payment of such amounts constitutes an Event of Default
+6040370c51,not_distress,change_of_control,The consummation of the Merger constitutes a Fundamental Change and a Non-Stock Change of Control under each Indenture
+f89fc6c242,unclear,other,The Default Notice does not allege that the Company ... have failed to make any payment ... the Company disputes
+f1e4d5073e,not_distress,asset_sale,in connection with the closing of the Color Sale
+00120d8d1a,not_distress,merger,In connection with the closing of the Transaction ... Great Western terminated all commitments and repaid all amounts outstanding
+07d013f34f,not_distress,voluntary_prepayment,provided Notice of Optional Prepayment ... of the Company's intent to prepay a portion
+6551b47833,not_distress,redemption,have issued a redemption notice for the redemption in cash of all of their $222750000 outstanding
+358d813518,not_distress,redemption,announced that it is exercising its option to redeem its 4.75% Convertible Notes
+02b953753a,not_distress,redemption,elected to call for partial redemption $500 million of its $600 million outstanding 6.5% Senior Notes
+f0cff524c6,not_distress,redemption,the Company has exercised its option to call for redemption all of the outstanding 8.25% Notes
+a0e409941e,not_distress,redemption,sent a redemption notice to the registered holders of its ... convertible senior notes
+c3857de19a,not_distress,redemption,called for redemption all of the approximately $344.6 million ... expects to pay the redemption price for the Notes with cash on hand
+31fd0f1c35,not_distress,redemption,completed an early redemption of $150 million ... funded with available cash
+c439f011f1,not_distress,mandatory_prepayment_from_proceeds,shall have the right to require the Company to apply up to 50% of any future proceeds
+2f1ae5d78b,distress,notice_of_default,failure to comply with the minimum payment amounts ... has declared its inability to meet its debts as such debts become due
+6a9a81da0a,unclear,insufficient_text,information disclosed by an affiliate ... is hereby incorporated herein by reference
+603ef0282d,not_distress,other_routine,we issued a senior secured promissory note in the amount of $100000 to a third party lender
+d6a0cc0432,distress,covenant_breach,covenants to deliver its quarterly financial statements within 45 days ... an extension until [DATE] for delivery
+378d30d9bf,unclear,other,alleged constituted a variable security which therefore resulted in a breach ... the Company vehemently disagreed
+541116bbbd,unclear,insufficient_text,excerpt describes a new revolving credit facility with no visible trigger
+75b2d5bde5,not_distress,asset_sale,As a result of the transaction described in Item 1.01 above ... made principal prepayments of $1.9 million on its Tranche A Term Loan
+62a5724fb9,not_distress,redemption,in compliance with its obligations under the Escrow Agreement the Company called for redemption all of the outstanding Legacy Notes
+bd6273289b,not_distress,redemption,issued a notice of redemption to redeem $125.0 million ... expects to pay the redemption price ... with cash on hand
+d25e578d8f,distress,payment_default,received a notice of default ... as a result of the Company's failure to make certain payments under the Notes
+1b73909bd0,distress,payment_default,grant to the Company a grace period ... with respect to payment of the principal amount of Convertible Notes
+a2e8a88ea0,not_distress,redemption,intends to use the incremental net proceeds from the Additional Sale first to redeem its outstanding 10.75% Senior Subordinated Notes
+3e338e0397,not_distress,redemption,We have called for redemption our $57.3 million aggregate principal amount of remaining Notes
+6cb4f12826,distress,notice_of_default,received a notice of default and acceleration ... demand ... for the immediate payment in full ... of the $250 million term loan
+8b1a1a6623,not_distress,refinancing,completed a previously announced refinancing transaction by issuing $1.9 billion aggregate principal amount
+38b8407b9e,distress,payment_default,is in default with respect to eleven senior secured convertible promissory notes ... has not paid the amount due on maturity
+d6978b502a,not_distress,redemption,will pursuant to the optional redemption provisions ... redeem all of the Notes ... at 103.563% of par
+fa1b5f3026,distress,covenant_breach,failure to maintain a Consolidated EBITDA ... of $50 million or greater ... not required to honor ... further extensions of credit
+33c6c871bd,not_distress,refinancing,The redemption will be funded with proceeds raised in the Company's recent issuance of $450 million
+32daf26c62,not_distress,merger,In connection with the closing of the Merger the Company paid ... $350000 in satisfaction of its obligation to pay the success fee
+6f1e35c55c,distress,payment_default,failure to deliver ... an audited financial statement without a going concern qualification ... failure to pay ... accrued interest
+69ca7f387f,distress,notice_of_default,made demand for the aggregated amount ... The Company is currently investigating funding options ... to repay the amount due
+b18cae102e,not_distress,merger,Entering into the PNMR Revolver Amendment resulted in the acceleration of the maturity date ... waives the Change of Control
+24af41bb07,not_distress,refinancing,The New Credit Facilities are intended to repay existing indebtedness
+bfd259ecc8,not_distress,change_of_control,The Change of Control Tender Offer was made because a Change of Control ... was expected to occur in connection with the Merger
+378c44d462,not_distress,redemption,called for the conditional redemption of all of its outstanding 6.375% Senior Notes
+30c5cb119f,distress,payment_default,The Company did not pay the outstanding principal interest and other applicable fees ... entered into a Forbearance Agreement
+e1c3531435,not_distress,mandatory_prepayment_from_proceeds,to repay in full the $19.0 million secured loan ... as required by the documents as a result of the Offering
+5e2c1d8e00,distress,payment_default,failed to pay an interest payment due on its Senior Secured Second-Priority Notes
+a824e87833,not_distress,redemption,announced that they intend to redeem for cash the entire $750 million aggregate principal amount
+78baf4a4a9,not_distress,refinancing,The proceeds of the Term Loan A Facility and Term Loan B Facility ... were used to repurchase the 11.5% Second Lien Senior Secured Notes
+27f9047b66,not_distress,redemption,the Company's election to redeem ... all of the Company's outstanding 3 7/8% Convertible Senior Notes
+7a09600d52,not_distress,redemption,completed the previously announced redemption ... with available cash and borrowings under its revolving credit facility
+9637dfe422,distress,other,electing to exercise their rights under the Senior Secured Notes Put Option ... to extend ... the date of prepayment ... lower the exercise price
+86acd5b67a,not_distress,refinancing,terminated and repaid all outstanding obligations under our credit agreement ... using proceeds from the Credit Agreement
+45d3fc44af,not_distress,redemption,completed the previously announced redemption of all of its outstanding $137681000 ... 7.875% Senior Secured Notes
+bce353ec73,not_distress,redemption,redeemed all of the $947211000 outstanding aggregate principal amount of its 5.125% Notes
+9c456b146a,unclear,insufficient_text,excerpt describes IPO-related agreements with no visible trigger
+addc7e59f5,not_distress,conversion,last reported sale price ... exceeds 130% of the conversion price ... the Notes will continue to be convertible
+fba91ac2bb,unclear,insufficient_text,excerpt describes a new COFACE facility with no visible trigger
+9a03c77f2a,not_distress,redemption,issued an irrevocable notice of partial redemption ... using a portion of the net proceeds it received from its recent issuance
+d13bdecd14,not_distress,other_routine,the parties have agreed to terminate the Solar Wafer Supply Agreement ... will repay ... the Deposit over time
+f61d8570e3,unclear,other,demanding payment by KID of specified amounts claimed to be owed to such landlord by the former subsidiary
+dd5bcc4b92,unclear,other,The Company disagrees with claims that an event of default has occurred ... the demand for payment is invalid
+3e76b737cd,not_distress,redemption,called for redemption a portion of their outstanding 12.535% Senior Subordinated Exchange Notes
+e39b9e75c7,unclear,other,repurchased the Notes for an aggregate cash payment of approximately $39.7 million as the holders ... forgave ... $28.0 million of principal
+8e6a25b64a,not_distress,voluntary_prepayment,terminated one of its existing synthetic leasing arrangements ... by exercising its option ... to purchase the Property
+aa26849b19,not_distress,refinancing,used $14.8 million of the net proceeds from the Private Placement to repay all amounts owed under ... the Terminated Credit Agreement
+cfb25a517b,not_distress,redemption,issued a conditional notice of redemption ... conditioned upon the funding of an incremental term loan
+9b00ca4a06,not_distress,change_of_control,The Merger constitutes a Change of Control ... the Company currently intends to commence and complete the optional redemption
+716c94af21,not_distress,refinancing,used $170 million of the net proceeds of the new term loan to prepay the outstanding principal balance
+1202963deb,distress,notice_of_default,received various notices of default on a number of loans with seven lenders ... secured by gold assets ... under dispute
+b43d282c62,not_distress,asset_sale,Pursuant to the Amendment the closing of the Asset Sale
+6c11f0ea8e,not_distress,merger,The consummation of the Merger constitutes a Common Stock Change Event a Fundamental Change
+a0c8671c5c,not_distress,redemption,in compliance with its obligations under the Escrow Agreement the Company called for redemption all of the outstanding Legacy Notes
+557b39bed9,not_distress,other_routine,The closing of this real estate transaction triggers the following process under the Real Estate CVR Agreement
+71896910fa,distress,payment_default,asserted that the Company's nonpayment of the two notes on their maturity date constitutes an event of default
+27faf7304d,not_distress,refinancing,used the proceeds from the sale of those notes together with available cash to redeem the outstanding Senior Notes
+8cce087788,not_distress,asset_sale,The closing of the Transaction ... triggered ... obligation to provide partial mandatory repayment
+6bebe1db6a,not_distress,refinancing,intends to use the net proceeds from the sale of the Notes for the repayment of existing indebtedness
+2ed5f14054,not_distress,redemption,completed the redemption of $100 million of its 7.875% senior subordinated notes ... utilized the senior credit facility
+ccd6ec63c5,not_distress,redemption,notice of redemption ... pursuant to an early redemption right ... using proceeds drawn from the Company's U.S. revolving credit facility
+86bc3b2e5f,not_distress,refinancing,issued a notice of redemption ... using proceeds of the issuance of the new Senior Notes
+faa8c7296f,distress,delisting_trigger,not in compliance with the $1.00 minimum bid price requirement ... constituted an event of default under its convertible notes
+f2a193db36,not_distress,refinancing,will use the net proceeds from the newly issued tax-exempt IRBs to redeem its existing variable-rate tax exempt IRBs
+f034a8d853,not_distress,redemption,will redeem all of its outstanding 5.875% Senior Notes ... expects to pay the redemption price ... with cash on hand
+264882bc77,distress,covenant_breach,non-compliant with its Fixed Cost Coverage Ratio covenant ... primarily due to reduced revenues
+8d544e8251,not_distress,voluntary_prepayment,received approximately $39.7 million in net proceeds all of which the Company used to partially repay indebtedness
+87efadb955,unclear,insufficient_text,filing text has only the exhibit list and signature
+c3162157a7,not_distress,refinancing,a total of $374 million was used to pay the obligations outstanding under the Existing Credit Agreement in full
+969e4902ec,distress,bankruptcy_related,filed a petition with the United States Bankruptcy Court ... to seek approval of the Prepackaged Joint Plan of Reorganization
+f8f3cf2c89,not_distress,other_routine,intends to utilize ... net proceeds ... to repay the Standard Merchant Advance Agreement ... and ... 8% Debenture
+7ed0af020e,not_distress,merger,acquired ... As a result of such acquisition ... entered into the Supplemental Indentures
+33e110579d,not_distress,redemption,called for full redemption ... upon the termination of the Purchase Agreement ... became subject to mandatory redemption
+c1aec4fcf5,unclear,other,the Investor shall waive its rights ... relating to the Company's reservation of authorized and unissued capital stock
+5d99babe31,not_distress,mandatory_prepayment_from_proceeds,required ... to direct at least 20% of the gross proceeds of the offering to repay a portion of the Convertible Note
+ad24a50a33,not_distress,redemption,issued a notice of partial redemption for $101.5 million principal amount of our outstanding 7.625% senior notes
+72a7695bdb,not_distress,conversion,the closing price of CSG's common stock exceed 130% of the conversion price for the required period
+c6ac05caf3,not_distress,redemption,it has elected to redeem $10000000 in aggregate principal amount outstanding
+9aaec35f2f,distress,covenant_breach,the Company anticipates additional Events of Default ... until ... a recapitalization transaction that addresses the Company's financial liquidity and operating needs
+5ecc740885,not_distress,change_of_control,The closing of the Merger triggered a mandatory repurchase offer
+3cfb0c3e84,not_distress,redemption,completed its previously announced redemption of all of its $150 million 6.25% Senior Subordinated Notes
+d6491c86c5,unclear,insufficient_text,excerpt describes a new term loan with no visible trigger
+8e0bed2d88,not_distress,refinancing,Redemptions will be conditioned upon ... the consummation of the Company's previously announced private offering of $950.0 million
+3629160bd9,not_distress,asset_sale,Immediately following the sale of the hotels ... repaid $15.3 million ... as required by the terms of that agreement
+5a4388e06c,not_distress,redemption,issued a notice of redemption ... using cash flow from operations and borrowings under its credit facility
+63a011e1b9,not_distress,refinancing,deposited in trust ... funds from the Term B Loan proceeds equal to the sum of the redemption price
+66d4df424f,not_distress,other_routine,borrowed $125000 from ... a Director of the Company ... payable on demand
+280073de8a,unclear,insufficient_text,excerpt describes spin-off agreements with no visible trigger
+74933ca833,not_distress,refinancing,completed a private offering of $400.0 million aggregate principal amount of 5.875% senior secured notes
+b0a9349a54,not_distress,redemption,the Company is required due to the termination of the Merger Agreement to redeem all outstanding Notes ... with cash on hand
+9cc534417f,unclear,other,the Company guarantees the repayment of any private education loans that are charged off above a certain percentage
+2daf6dbedf,not_distress,merger,The consummation of the Merger ... constitutes a Fundamental Change
+b77db39135,not_distress,mandatory_prepayment_from_proceeds,require mandatory prepayments ... with the net cash proceeds from any debt and equity issuances ... completed the Offering
+3ce20acf86,not_distress,redemption,completed the redemption of the Redeemed Notes ... $520 million ... remaining outstanding
+1d13566087,not_distress,refinancing,conditional notice of redemption ... conditioned upon ... the funding of an incremental term loan facility
+e115cac8e7,not_distress,change_of_control,following the consummation of a Change of Control ... holders ... have the right to require ... to purchase
+8a8da617b1,not_distress,asset_sale,sale of revenues from ... royalty and milestone interests ... a portion will be used to prepay $42.5 million
+2d43dd21f3,not_distress,redemption,will pursuant to the optional redemption provisions ... redeem all $15.0 million ... at 104.118% of par
+b9925a5f61,unclear,insufficient_text,excerpt is a fragment about a unit sale with no visible trigger
+b4eccccf14,not_distress,redemption,delivered notices of redemption to holders of the remaining Existing Notes
+e41a58d30b,distress,notice_of_default,Notice of Default purports that certain events of default ... have occurred ... due to the Company's current liquidity situation
+565ddcb8ab,not_distress,asset_sale,as a result of the sale of the Company's entertainment division ... made principal prepayments of approximately $152 million
+0239e08c2f,not_distress,redemption,the Company has elected to redeem all of the notes
+af143282be,unclear,insufficient_text,excerpt describes a credit agreement amendment and preliminary results with no visible trigger
+b26f83b643,not_distress,refinancing,use a portion of the remaining net proceeds from the Notes Offering to fund its obligations under its previously announced tender offers
+ce6cd9c03f,not_distress,refinancing,The Credit Agreement refinanced and replaced in its entirety the Credit Agreement
+b8605356f7,unclear,insufficient_text,excerpt describes only the accounting for a royalty financing liability
+e46743c82b,not_distress,voluntary_prepayment,voluntarily prepaid the $32.3 million aggregate principal interest fees and expenses due under its term loan
+74e0b0dfc5,not_distress,merger,became subject to repayment at the election of the holders thereof as a result of the closing of the Merger
+b35fca12db,distress,payment_default,we failed to make a required $266000 payment of principal ... accrued interest at the default rate
+97ed01ec7b,not_distress,refinancing,expects to fund the redemption amount ... by drawing the full $250.0 million term loan
+8e4a093d68,unclear,other,issued three letters of credit ... to support the obligations ... in order to create additional undrawn availability
+26ac37a328,unclear,other,tender offer consideration of $400 per $1000 principal amount of the Notes as well as the premium consideration of $100
+dc4d95084e,not_distress,refinancing,will deliver $775000000 ... of 7.375% Senior Notes ... in full satisfaction of the Term Loan
+84ae92a9eb,not_distress,refinancing,the Increased Term Loan was funded and the Company ... repaid in full the outstanding balance of the Class B Revolving Loans
+c213120bc2,not_distress,redemption,issued notices of redemption with respect to all of its 4.000% senior notes ... at the applicable make-whole redemption price
+bb41fccfeb,not_distress,asset_sale,completed the previously announced sale leaseback transactions ... gross proceeds from the sale of the Property totaled $300 million
+40d90d3743,not_distress,redemption,elected to redeem $27.5 million in aggregate principal amount outstanding of its 7 5/8% Senior Notes
+fa5bfb8da0,unclear,insufficient_text,excerpt is a fragment about milestone share issuance with no visible trigger
+7707159b8d,not_distress,merger,The Redemption continues to be conditioned upon ... the closing of the merger
+746dbd11f4,not_distress,redemption,election to redeem ... all of the Company's 7.35% Senior Notes ... that remain outstanding following ... the Tender Offer
+c4f577b73a,distress,payment_default,asserted that the Company failed to make a quarterly interest rate payment
+6b016a2379,unclear,insufficient_text,filing body only announces regulatory approval of an acquisition
+62c395ae3a,not_distress,merger,The consummation of the Merger triggered the change of control provision under the Restated Facility Agreement
+b2384bc905,unclear,other,modified that certain waiver of performance ... the irrevocable standby letter of credit ... must be replaced or renewed
+b7f9941e68,not_distress,refinancing,The redemption will be financed with a portion of the net proceeds from the issuance of $300000000 ... 7% Senior Notes
+ea508177f1,not_distress,refinancing,conditioned upon the completion of the refinancing of the Company's existing senior secured credit facilities
+11c2788b62,distress,covenant_breach,defaults ... the interest coverage ratio covenant ... current ratio covenant ... leverage ratio covenant ... entered into a Forbearance Agreement
+046b6a24c3,unclear,other,Defendants claim that the Company purportedly breached ... failing to maintain a share reserve ... and failing to make installment payments
+740b0b19f5,distress,payment_default,failed to pay $257858000 million principal due on its 3.00% Convertible Notes
+37086c4a82,not_distress,merger,The redemption is subject to and expressly conditioned upon the consummation of the merger
+e32853bcc8,not_distress,redemption,issued a notice of redemption for any and all outstanding of its 7.000% senior notes
+444ea58f0d,distress,payment_default,received a default notice ... for the failure to pay outstanding principal and interest due on the Mercadante Note on the maturity date
+b33248d478,unclear,other,recorded a $2245000 ... long-term liability ... related to our guarantee of these bonds not covered by applicable taxes
+b22e2a6894,not_distress,redemption,called for redemption of a portion ... funded with proceeds from the initial public offering
+0aea4cac2d,unclear,insufficient_text,excerpt is a fragment describing new notes with no visible trigger
+0c8f399dfa,not_distress,refinancing,will fund the redemption ... using a portion of the proceeds from the sale of the Company's $400.0 million ... 4.875% Senior Notes
+13394a4d30,not_distress,redemption,issued a notice of redemption ... for the redemption of all $450 million outstanding aggregate principal amount
+9e4e238827,unclear,other,The Complaint alleges we believe without merit that the Company has breached its obligations to undertake best efforts
+8760096f81,not_distress,redemption,completed the redemption of its remaining $263 million 7.25% Senior Notes
+36ea7164eb,unclear,insufficient_text,information disclosed by an affiliate ... is hereby incorporated herein by reference
+b5c16b034e,not_distress,redemption,election to redeem ... all of the remaining $82.5 million in face amount of Senior Notes at a redemption price of 101.708%
+95e1776f26,not_distress,refinancing,redemptions are expected to be funded through a combination of term loan and revolving borrowings
+9527278723,not_distress,other_routine,borrowed $25000 from ... a Director of the Company ... payable on demand
+881f5efb76,not_distress,redemption,exercising its option to redeem all of its 10.00% Senior Notes ... at 105% of the principal amount
+5a3ede718f,not_distress,refinancing,proceeds from the Offering together with cash on hand ... to fund repayment in full ... of the existing term loan facilities
+4e54a81357,not_distress,redemption,redeemed $1300000000 of the $1795500000 outstanding ... 2.350% Notes
+3b0dfd8415,unclear,other,modified that certain waiver of performance ... letter of credit ... must be replaced or renewed
+60e2550972,not_distress,redemption,elected to redeem all of the Bonds outstanding ... at a redemption price equal to 100%
+216e127c33,not_distress,redemption,irrevocable notice of redemption ... fund this redemption with revolving loan borrowings ... and cash on hand
+bb986423dd,unclear,other,long-term obligation rating of [PARTY] was downgraded ... accelerated the maturity ... which triggered an unwind
+6e22e51763,not_distress,redemption,will redeem all of its outstanding Notes ... using proceeds from the Additional Sale
+f4c534a433,distress,notice_of_default,received a foreclosure notice ... to satisfy the Company's outstanding secured indebtedness
+2307f610ae,not_distress,redemption,elected to redeem all $215 million ... finance the redemption ... with the proceeds of commercial paper issuances
+f9c65b846a,not_distress,redemption,irrevocable notice of redemption to redeem in full ... expects to pay the redemption price ... with cash on hand
+573b2fd276,not_distress,refinancing,notice of redemption ... using proceeds of the issuance of the new Senior Notes
+75fea6f055,unclear,other,KID remained potentially obligated for rental ... owed but not paid by [PARTY]
+496772440a,not_distress,redemption,intend to redeem for cash in full the $1350 million principal amount outstanding of their 4.625% senior notes
+67ba018a0d,unclear,insufficient_text,excerpt describes an equity investment with no visible trigger
+09abfd9f13,not_distress,conversion,the closing price of CSG's common stock exceeded 130% of the conversion price for the required period
+ed3a2f11e8,not_distress,asset_sale,completed the sale of revenues from ... royalty and milestone interests ... additional prepayment in cash to the Lenders
+44a34091f2,not_distress,redemption,intent to redeem the entire $27.6 million aggregate principal amount of its 8.00% Senior Unsecured Notes
+5fc414cfe6,not_distress,redemption,elected to redeem the full £400000000 aggregate principal amount outstanding of the notes
+b7723d95d4,not_distress,asset_sale,Immediately following the sale of the three hotels ... repaid $22.8 million in principal balance
+e48fd86cd8,distress,payment_default,event of default had occurred ... due to the Company's failure to timely pay interest ... declared all loans due and payable
+d5f00ea53a,not_distress,conversion,last reported sale price ... exceeds 130% of the conversion price of the Notes
+254a45770b,not_distress,voluntary_prepayment,Notice of Optional Prepayment ... intent to prepay a portion of the $475000000
+a78b4e0eec,unclear,other,The Company's position is that the alleged claims do not constitute Events of Default
+4b09fa465b,not_distress,refinancing,agreed to sell $850 million aggregate principal amount of its 4.750% senior notes
+7f84496e23,not_distress,redemption,called for redemption the entire $700 million ... expects to pay the redemption price with cash on hand
+ba631fd04d,not_distress,redemption,called for redemption of $175000000 of its Senior Subordinated Notes
+808325bc39,not_distress,mandatory_prepayment_from_proceeds,required ... to direct at least 20% of the gross proceeds of the offering to repay a portion of the Convertible Note
+66f2b07534,not_distress,redemption,issued a notice of its election to redeem $150000000 of its 6.75% Senior Subordinated Notes
+aa89ca69d2,unclear,other,settlement agreement with the committees ... appointed to represent asbestos claimants in the bankruptcy case of W. R. Grace
+1651f04086,not_distress,redemption,called for redemption a portion of their outstanding 12.535% Senior Subordinated Exchange Notes
+4154ac0d94,not_distress,redemption,election to call for redemption ... all of the remaining outstanding Notes ... at 105.188%
+7cbdd1d0d3,not_distress,refinancing,terminated and repaid all outstanding obligations under our credit agreement ... entered into a Credit Agreement
+7e41cc0db3,not_distress,redemption,intent to redeem the remaining $50 million ... with repatriated funds and from its senior credit facility
+985ec6bde1,not_distress,merger,The consummation of the Merger ... constituted an event of default
+0172fa0b46,not_distress,redemption,Pursuant to the conditional notice of redemption ... redeemed in full its outstanding 5.75% Convertible ... Notes
+a0f848222d,not_distress,redemption,issued a notice of partial redemption with respect to $150000000
+8ec76e5c08,not_distress,refinancing,delivered the Notes to the Investment Banks in full satisfaction of the Term Loan
+4fdf8c363f,unclear,insufficient_text,information disclosed by an affiliate ... is hereby incorporated herein by reference
+dd093717de,not_distress,refinancing,a total of $331.6 million was used to pay the obligations outstanding under the Existing Credit Agreement in full
+927c24d3b9,not_distress,redemption,called for redemption of a portion of its outstanding 9.500% Senior Secured Notes
+8c1ba4227e,not_distress,other_routine,the receipt of this milestone payment from Roche triggers Metabasis' $1500000 payment obligation to the Landlord
+28b9683164,not_distress,mandatory_prepayment_from_proceeds,received cash proceeds in excess of $2000000 in the Offering ... may elect to accelerate payment
+70f810aba3,not_distress,refinancing,completed its previously announced offering of senior notes ... euro 400 million
+b49bb4e92a,distress,condition_trigger,due to this increased risk the ED has determined that the amount of surety ... must be increased
+136ecfbb6d,not_distress,conversion,last reported sale price ... is greater than or equal to $25.3032 per share
+72ef1af810,not_distress,refinancing,conditioned upon the closing and receipt of net proceeds from the Offering and the Term Loan
+a092f374e4,not_distress,redemption,called for redemption all of its outstanding 7.50% Senior Notes ... will use existing cash balances
+a6161b6cfe,unclear,other,exchange of their Senior Notes for new notes having a later maturity date ... issue 118209105 common shares
+bebac26ee6,not_distress,mandatory_prepayment_from_proceeds,up to $1950000 towards outstanding debt obligations that are or will become payable upon completion of the Offering
+468e9bd373,not_distress,other_routine,As a result of the satisfaction of one such milestone the Company became obligated to pay ... $5000000
+49d881a415,not_distress,refinancing,notice of redemption ... using proceeds of the issuance of the new Senior Notes
+14519a8804,unclear,insufficient_text,information disclosed by an affiliate ... is hereby incorporated herein by reference
+f6cdf59f13,not_distress,refinancing,subject to the condition that [COMPANY] receive funds from its secured revolving credit facilities
+f9012eeb6b,not_distress,redemption,notice of redemption ... to redeem and retire all of the outstanding Notes ... pursuant to an early redemption right
+5a5859b352,not_distress,redemption,elected to redeem $14000000 in aggregate principal amount outstanding
+d0fc1ed5eb,not_distress,refinancing,expects to fund the redemption amount ... with the proceeds of the Transaction ... delayed draw term loan
+cd9d389371,distress,notice_of_default,failure of the Company to satisfy vacate or stay first judgment ... constituted an event of default ... discussions ... waiver or forbearance
+e4876805e4,not_distress,refinancing,will fund such redemption using a portion of the proceeds from the Private Offering
+397bd2b3d4,not_distress,redemption,conditioned upon ... the completion of the initial public offering
+39dafe8aa1,not_distress,merger,obtain the required waivers waving the Event of Default under the Company Facilities ... closing of the Merger
+6ad0e45a6a,not_distress,refinancing,issued $400000000 aggregate principal amount of 6.500% Senior Secured Notes
+091168a6cf,not_distress,redemption,called for redemption ... using borrowings under its revolving credit facility
+7da707514c,not_distress,redemption,issued a notice of redemption for any and all outstanding of its 6.625% Senior Notes
+868979e4af,distress,notice_of_default,High Trail declared events of default under the Notes ... accelerated an aggregate of $66.3 million
+889a8a034f,not_distress,conversion,the closing price of CSG's common stock exceed 130% of the conversion price for the required period
+5e4dbfd4b6,not_distress,conversion,last reported sale price ... is greater than or equal to $25.3032 per share
+285289960a,not_distress,redemption,exercising its option to redeem all of its 6.25% Senior Notes
+de0d5b569d,not_distress,redemption,irrevocable notice of redemption ... for the redemption of all $250 million outstanding
+ff57f3219d,not_distress,redemption,notice of its election to redeem in full its outstanding 6.75% Senior Subordinated Notes
+881ac87124,not_distress,redemption,irrevocable notice of redemption ... fund this redemption with revolving loan borrowings ... and cash on hand
+422a411dde,not_distress,merger,As a result of the Merger ... each holder ... has the right ... to require the Company to repurchase
+0c3f68cfd4,not_distress,other_routine,holders of the General CVRs are entitled to receive pro rata $133142
+4cbd4fb1f3,unclear,insufficient_text,excerpt describes a new credit facility with no visible trigger
+d96e6eea92,not_distress,refinancing,fund the redemption price ... with proceeds from the offering of the Notes and its anticipated amended and restated credit facility
+1e9547a85a,not_distress,asset_sale,completed the Sale of the AGM Interest ... for consideration consisting of $12.5 million in cash and the deemed payment in full ... of the Notes
+03eb03d8af,not_distress,mandatory_prepayment_from_proceeds,required ... to direct at least 20% of the gross proceeds of this offering to repay a portion of the Convertible Note
+91c0f3d92c,not_distress,refinancing,net proceeds from the Offering ... will be used to ... fund the redemption in full of $400 million
+0b448ffa69,not_distress,other_routine,As a result of the satisfaction of this NDA acceptance milestone ... obligated to pay TopoTarget $10 million
+46eb57fa39,not_distress,redemption,elected to redeem the full $1250000000 aggregate principal amount outstanding
+49b9b2d803,not_distress,asset_sale,net cash proceeds from the sale of the Hotel ... to repay a portion of the secured notes ... as required by the terms
+5ea942d67e,not_distress,redemption,completed the redemption of the remaining $50 million of its outstanding 7.875% Senior Subordinated Notes
+d3ea2c525a,not_distress,redemption,completed the previously announced redemption of all of its outstanding $50388000
+a9f09dd37c,unclear,insufficient_text,excerpt describes a notes offering with no visible trigger
+60699529c5,unclear,other,CRG commenced exercising its remedies ... The Company is maintaining its position that the alleged claims do not constitute Events of Default
+c8a5b3be6f,not_distress,redemption,Consummation of the redemption is subject to ... the consummation of the initial public offering
+7124aa7366,not_distress,asset_sale,Immediately following the sale of the hotel ... repaid $3.8 million ... as required by the terms of that agreement
+b0ec5806cd,unclear,insufficient_text,excerpt describes monetization of earn-out shares with no visible trigger
+0961e231b5,not_distress,redemption,intends to make a partial redemption of the Notes using net proceeds from the IPO
+5c128d9b99,not_distress,refinancing,proceeds of the Term Loan A Facility and Term Loan B Facility ... were used to ... repurchase ... Senior Notes
+a50214a948,not_distress,refinancing,The Global Revolver ... concurrently refinances and replaces the Company's $125 million North American revolving credit facility
+301626bc68,not_distress,refinancing,Upon the issuance of the Notes ... the condition to the Redemption has been satisfied
+92a6d827fa,not_distress,voluntary_prepayment,provided Notice of Optional Prepayment ... With this prepayment the Notes have been repaid in full
+e353451b75,not_distress,redemption,elected to redeem all $19517000 of the aggregate outstanding principal amount of the Notes
+4f0e29d7cc,not_distress,refinancing,conditioned upon ... one or more financing or refinancing transactions
+a35f3abeb4,unclear,insufficient_text,excerpt is a fragment describing credit facility terms with no visible trigger
+d9f4a54c11,not_distress,redemption,issued a notice of partial redemption with respect to $150000000
+cdfc1de644,unclear,other,completed its previously announced court-approved plan of arrangement ... exchange of all outstanding ... notes ... for ... new senior notes
+ddf8cfbc4e,not_distress,refinancing,The Amended TAA ... replaced in its entirety the Existing TAA
+831013df3a,not_distress,asset_sale,mandatory prepayment ... from the proceeds of the sale of the Company's China API business
+f7289a0af7,unclear,insufficient_text,excerpt describes a notes offering with no visible trigger
+cb0f01963a,distress,covenant_breach,was not in compliance with the financial covenant ... substantial doubt about its ability to continue as a going concern
+14c1a59611,not_distress,merger,waives the Change of Control and any other event of default arising from TXNM's entry into the Merger Agreement
+9edfbc1f7d,not_distress,redemption,issued a notice of its election to redeem the Company's 7.125% Notes ... at 101.188%
+29acf7054c,not_distress,redemption,called for redemption a portion of their outstanding 12.535% Senior Subordinated Exchange Notes
+8d46b01ae5,not_distress,mandatory_prepayment_from_proceeds,required ... to direct at least 20% of the gross proceeds of the offering to repay a portion of the Convertible Note
+cddc1a5f6b,not_distress,merger,Following the consummation of the Merger ... satisfied and discharged its obligations under the 8.625% Notes Indenture
+5755fd6186,not_distress,merger,As a result of the Merger ... each holder ... has the right ... to require the Company to repurchase
+b4007dc880,not_distress,redemption,redeemed $3996600000 in aggregate principal amount of senior notes
+4534cb1722,not_distress,redemption,issued a notice of partial redemption with respect to $200000000
+9e032ddcb0,not_distress,redemption,elected to redeem the full $731407000 aggregate principal amount outstanding
+a94a369efd,not_distress,refinancing,used the proceeds from the refinance of the Hotel ... to satisfy and pay in full the KW Notes
+a5987f5896,not_distress,refinancing,conditioned upon the completion by the Company of one or more debt financings
+043d8584bd,not_distress,redemption,The closing of the IPO satisfied the Financing Condition ... $162 million of the Notes became irrevocably due
+c07f9fff7a,not_distress,other_routine,As a result of the satisfaction of a NDA approval milestone ... obligated to pay TopoTarget $25 million
+fd54d38a73,not_distress,redemption,irrevocable notice of redemption ... fund this redemption with revolving loan borrowings ... and cash on hand
+1ed628f1a5,not_distress,other_routine,obligated to pay to the Shareholders' Account ... 50% of the excess of such upfront fee or milestone payments
+ca8c511264,not_distress,refinancing,initial drawing under the New Senior Secured Credit Facility together with the proceeds from the Notes was used to ... prepay
+afdb03549f,not_distress,redemption,Concurrently with the completion of the Offering ... delivered a notice of full redemption
+2882eed6c7,not_distress,merger,The consummation of the Merger constitutes a Make-Whole Fundamental Change
+b0c9819b1c,not_distress,refinancing,will use the proceeds of the Intercompany Loan to repay the $112.5 million BGC Note ... interest rate savings
+fd4adc6258,unclear,insufficient_text,information disclosed by an affiliate ... is hereby incorporated herein by reference
+d8ca04f6b9,distress,notice_of_default,CRG commenced exercising its remedies ... the court denied the Company's request for temporary injunctive relief
+8f391d84a4,not_distress,asset_sale,Immediately following the sale of the hotel ... repaid $6.7 million ... as required by the terms of that agreement
+b658cb0bb1,not_distress,refinancing,The Credit Agreement replaces in its entirety the Prior Credit Agreement
+f519621468,not_distress,redemption,called for redemption a portion of their outstanding 12.535% Senior Subordinated Exchange Notes
+1d1f70d58a,distress,payment_default,in default under the note ... by virtue of ... its failure to pay all amounts when due ... seeking foreclosure
+7d49283e5a,not_distress,redemption,redeemed $499997000 in aggregate principal amount of senior notes
+7094db28b2,not_distress,other_routine,payment to the holders of the General CVRs ... of any cash proceeds received in connection with licensing
+2a6149f6da,not_distress,refinancing,conditioned upon the funding of an incremental term loan under the NMHI's existing senior secured credit facility
+73a2a74cee,not_distress,redemption,conditionally call for redemption ... all of the 9.125% senior notes ... not accepted for purchase pursuant to ... the tender offer
+5b21f9a9d9,unclear,insufficient_text,excerpt describes monetization of earn-out shares with no visible trigger
+0dbad8994e,not_distress,refinancing,conditioned upon the completion by the Company of one or more debt financings
+072be0ef5a,not_distress,redemption,will issue a notice of redemption with respect to all of its outstanding 6.875% senior notes
+19b35f067e,not_distress,mandatory_prepayment_from_proceeds,required ... to direct at least 20% of the gross proceeds of the offering to repay a portion of the Convertible Note
+80046c104e,not_distress,asset_sale,Immediately following the sale of the hotel ... repaid the remaining outstanding principal balance of $15.6 million
+816c068a52,not_distress,refinancing,The Credit Agreement replaces in its entirety the Prior Credit Agreement
+a4d21e5034,not_distress,refinancing,using the net proceeds from the sale of the 6.125% Notes ... to repay indebtedness owed to or guaranteed by [PARTY]
+a1bd4c404c,not_distress,other_routine,the holders of [COMPANY]'s General contingent value rights ... are entitled to receive pro rata $2187619
+dca7dfa5f6,not_distress,redemption,called for redemption a portion of their outstanding 12.535% Senior Subordinated Exchange Notes
+a69815cee1,not_distress,redemption,redeemed all of the $2850000000 outstanding aggregate principal amount of its 2.900% Notes
+f964f938b7,not_distress,redemption,will issue a notice of partial redemption with respect to $200000000
+e4ddbad785,not_distress,refinancing,conditioned upon the completion by the Company of one or more debt financings
+d170a27d39,not_distress,asset_sale,all net proceeds from the sale of the Hotel ... are required to be maintained ... in a cash collateral account
+7b65a33ddd,not_distress,redemption,The condition to the redemption has been satisfied ... redeemed approximately $36.4 million
+915cf6a194,not_distress,refinancing,net proceeds from the issuance of the Notes ... to redeem the Company's $250.0 million Senior Notes
+5fb84265d8,not_distress,refinancing,payment of the redemption price was funded by borrowings under the Company's senior secured credit agreement
+415a252dfe,not_distress,other_routine,holders of [COMPANY]'s General contingent value rights ... are entitled to receive an aggregate of $158992
+048bc2dc2f,not_distress,voluntary_prepayment,repaid all of the outstanding amounts ... under [PARTY]'s $875.0 million senior secured credit facility
+363ccdfa0b,not_distress,redemption,called for redemption a portion of their outstanding 12.535% Senior Subordinated Exchange Notes
+4632f50e13,distress,payment_default,the parties were unable to reach agreement prior to the maturity date and accordingly the loan is currently in default
+6407a20fc6,not_distress,redemption,will issue a notice of redemption with respect to all of its outstanding 5.750% senior notes
+b959fa76a9,not_distress,other_routine,holders of Glucagon CVRs are entitled to receive pro rata $3841931.12
+192262f169,not_distress,redemption,called for redemption all of their outstanding $42.5 million ... 12.535% Senior Subordinated Exchange Notes
+dca182ad24,not_distress,refinancing,The Third Amended TAA ... replaced in its entirety the Existing TAA
+9145058ecd,not_distress,redemption,will issue a notice of partial redemption with respect to $79000000
+52f4ac3110,not_distress,redemption,called for redemption ... all of their outstanding $325.0 million ... 8.0% senior secured notes
+0fd1036f2a,not_distress,refinancing,The New Credit Agreement replaces in its entirety the Prior Credit Agreement
+d9820b126a,not_distress,refinancing,intends to use the net proceeds from the Offering of the Notes ... to fund the redemption in full
+da5e578a4e,not_distress,refinancing,The New Credit Agreement replaces in its entirety the Prior Credit Agreement
+518d1d409e,not_distress,redemption,called for redemption $541.4 million ... of 8.5% senior notes
+518c366516,not_distress,refinancing,The Fourth Amended TAA replaced in its entirety the Existing TAA
+7815498430,not_distress,redemption,called for redemption all of their outstanding $503.9 million ... of 8.5% senior notes
+3e326ae439,not_distress,redemption,called for redemption all of their outstanding $600.0 million ... 6.0% senior notes
+1d574afcbb,not_distress,refinancing,completed the sale of $600000000 aggregate principal amount of 4.250% senior notes
+36e2e3e3ad,not_distress,redemption,called for redemption all of their outstanding $600 million ... 5.0% senior notes
