@@ -32,9 +32,11 @@ never in code.
 
 ## Commands
 
-- `make setup`: create `.venv` and install dependencies
+- `make setup`: create or update the `distress-ew` conda environment (`environment.yml`;
+  Python packages pinned in `requirements.txt`). Every target runs in it through `conda run`
 - `make data`: download, then stage everything (resumable, safe to re-run)
 - `make eda`: fetch sample filing texts, then re-run the exploration notebook (about 2 minutes)
+- `make panel`: build the point-in-time panel with dbt (about 3 minutes); see `docs/panel.md`
 - `make test`, `make lint`
 
 ## Hard rules

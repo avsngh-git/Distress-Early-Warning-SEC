@@ -1,10 +1,11 @@
-PY := .venv/bin/python
+CONDA ?= $(shell command -v conda || echo $(HOME)/miniconda3/bin/conda)
+ENV := distress-ew
+PY := $(CONDA) run --no-capture-output -n $(ENV) python
 
-.PHONY: setup data download stage eda test lint
+.PHONY: setup data download stage eda panel test lint
 
 setup:
-	python3 -m venv .venv
-	.venv/bin/pip install -q -r requirements.txt
+	$(CONDA) env create -f environment.yml -y || $(CONDA) env update -f environment.yml --prune
 
 data: download stage
 
@@ -16,9 +17,13 @@ stage:
 
 eda:
 	$(PY) -m src.eda.fetch_text
-	.venv/bin/jupyter nbconvert --to notebook --execute --inplace \
+	$(PY) -m jupyter nbconvert --to notebook --execute --inplace \
 		--ExecutePreprocessor.timeout=900 notebooks/0*.ipynb
-	.venv/bin/jupyter nbconvert --to html --output-dir reports/eda notebooks/0*.ipynb
+	$(PY) -m jupyter nbconvert --to html --output-dir reports/eda notebooks/0*.ipynb
+
+panel:
+	$(PY) -m src.panel.run build
+	$(PY) -m src.panel.artefact_check
 
 test:
 	$(PY) -m pytest -q
