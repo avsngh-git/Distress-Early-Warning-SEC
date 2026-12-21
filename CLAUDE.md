@@ -52,6 +52,9 @@ These protect the validity of the results. Don't relax one without asking.
 **No future information**
 - Features use only filings with an EDGAR acceptance timestamp strictly before the scoring date.
 - Original filings only: no values from amendments, `prevrpt`, or later restated comparatives.
+  Exception: if the original prior-year year-to-date figure is missing, the comparative in the
+  10-Q being used may replace it in a trailing-twelve-month sum, with a flag. That 10-Q must be
+  an original filing accepted before the scoring date.
 - Never use the SEC `companyfacts` or `frames` APIs: they return restated values.
 - SIC code and name in `submissions_companies` are today's values. For history use
   `fsds_sub`, which holds them as filed.

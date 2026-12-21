@@ -34,6 +34,19 @@ someone else's description. Read the original before citing anything not marked 
 | Last 12 months for flows | [Wall Street Prep](https://wallstreetprep.com/knowledge/last-twelve-months-ltm) (secondary): standard practice; already in the plan |
 | Break-even cost of a review | [Elkan 2001](https://ijcai.org/proceedings/2001/133) (secondary): act when probability exceeds a cost ratio. The plan's 1/(f x p) applies the same logic |
 
+## Agreed for the panel (module 4)
+
+| Choice | Source and what it says |
+|---|---|
+| Carry a company's last value forward for at most 12 months, then leave it missing | [Chen and McCoy 2024](https://arxiv.org/pdf/2207.13071), p. 21 (read): use "the last observed value within the last 12 months", which avoids "using stale information". They then fill with cross-sectional means; we use the median and flag above, fitted in module 6 |
+| Trailing twelve months: if the original prior-year year-to-date figure is missing, use the comparative in the 10-Q being used, with a flag | [Regulation S-X 10-01(c)](https://www.law.cornell.edu/cfr/text/17/210.10-01) (read in part): a 10-Q must show year-to-date income and cash flows with the same period of the prior year. It does not say which value to use in the sum; see "Still without a source" |
+| If neither figure exists, carry the last valid twelve-month total forward, up to 12 months | Chen and McCoy 2024 (read), as above |
+
+Measured on operating cash flow in 127,916 non-financial 10-Qs for periods in 2014-2024: the
+fallback raises the share with a twelve-month total from 81.3% to 88.4%. Where both figures exist,
+the total changes by at most 1.3% in 95% of cases. Using the last full year instead gives a
+median gap of 24%.
+
 ## Changed because of the research (agreed)
 
 | Before | Now | Why |
@@ -59,5 +72,9 @@ someone else's description. Read the original before citing anything not marked 
 ## Still without a source
 
 - The 20-day tolerance when matching Form AP to a 10-K: a matching rule for rounded dates.
+- Original figure first, comparative second, in the trailing-twelve-month sum. No source found that
+  chooses between them; the order follows our originals-only rule.
+- A filing with a scale error is not used, and the previous filing takes its place. DQC_0192 finds
+  the error but does not say what to do next.
 - Amended 10-Ks as a distress signal. The project tests this itself.
 - PSI drift limits of 0.10 and 0.25 are a convention ([review](https://arxiv.org/abs/2303.01227), secondary). Report PSI without treating them as a test.
