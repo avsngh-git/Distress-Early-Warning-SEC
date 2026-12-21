@@ -1,0 +1,51 @@
+reading_id,verdict,note
+bbfef5cdf1,merger,acquired by Charter
+12791f789a,merger,Form 25 (a) common stock; acquired by Men's Wearhouse
+b18eb3c9fb,merger,cash merger plus CVR
+ee189b5b18,merger,Form 25 (a) common stock; acquired by Tyson
+4c8cb89b7e,merger,Form 25 (a) common stock; take-private
+565fb5fc61,not_merger,Chapter 11 plan cancelled the shares (bankruptcy emergence not a merger)
+ad2d57e5b3,merger,acquired by Amcor
+0cb15bca66,merger,acquired by Chevron
+563432beb9,merger,Form 25 (a) common stock; acquired by Brookdale
+c76641c8a7,merger,acquired by Herman Miller
+0731ffed44,merger,cash merger at 0.13 per share (low price take-private)
+ac3f961cb1,merger,Form 25 (a) Class A common; going-private merger
+2fc75d4a18,merger,arrangement and merger into Primo Brands
+74e0653af2,merger,cash merger
+dc13807188,merger,acquired by BP
+3c041191e2,merger,cash merger at 2.27 per share
+d0bf63f0f0,not_merger,shell share exchange (reverse merger)
+fd7342a583,not_merger,shell share exchange (reverse merger)
+6d518a4c49,merger,acquired by EQT
+fc5e8cebee,merger,Form 25 (a) common stock; merger with TriQuint
+dd6ceffe44,merger,acquired by Zebra
+b276b1c524,merger,acquired by Pfizer
+81b9986552,merger,acquired by BioNTech
+ef8df4b6e5,merger,acquired after de-SPAC
+436f81bf2c,merger,Form 25 (a) common stock; acquired by Cabot Microelectronics
+958e851193,merger,stock merger with Mativ
+bd1b06217b,merger,merged into Monitronics under its Chapter 11 plan (distress-linked)
+d6d9e8b1cf,merger,cash merger
+9854b1f825,merger,tender offer then merger
+37840b40b6,not_merger,change of control through a loan; no acquisition of the company
+ab218ef232,merger,acquired by Freeport-McMoRan
+7441c9d617,merger,Form 25 (a) common stock; take-private
+2f0aead4ae,merger,acquired by Ivanti
+6c233ac685,merger,Form 25 (a) common stock; acquired by EQT
+e6451ea5b8,merger,Form 25 (a) common stock; take-private
+f88852a709,merger,acquired by Chevron
+c5111a8bc8,not_merger,LP reorganized into a successor corporation that keeps filing
+a454536de9,merger,take-private
+5056a2eb9e,merger,Form 25 (a) common stock; acquired by Spectrum
+d766ff9513,merger,acquired by a new owner
+a8b7aaeb2e,merger,acquired by HNA
+48d5b8559e,merger,acquired by Reckitt Benckiser
+0c22120602,merger,acquired by NICE
+228cbc85f9,merger,acquired by Stryker
+6c420e695a,merger,tender offer at 0.43 per share then merger
+88fb123ef1,merger,cash merger
+366c781876,merger,acquired by Ensco
+2361ed875a,merger,split-off and cash merger
+ff386c2df5,merger,Form 25 (a) common stock; acquired by Cynosure
+d7c3b48aff,merger,acquired by Oracle

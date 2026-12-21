@@ -75,7 +75,8 @@ def panel(tmp_path_factory):
         "scale_review_fall": [300, 3000]}}
     env = {**os.environ, "PROJECT_ROOT": str(root), "DBT_SEND_ANONYMOUS_USAGE_STATS": "false"}
     result = subprocess.run(
-        [str(DBT), "build", "--project-dir", str(DBT_DIR), "--profiles-dir", str(DBT_DIR),
+        [str(DBT), "build", "--exclude", "tag:labels+",
+         "--project-dir", str(DBT_DIR), "--profiles-dir", str(DBT_DIR),
          "--target-path", str(root / "target"), "--log-path", str(root / "logs"),
          "--vars", json.dumps(dbt_vars(config))],
         env=env, cwd=DBT_DIR, capture_output=True, text=True)

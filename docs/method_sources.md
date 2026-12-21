@@ -30,6 +30,7 @@ someone else's description. Read the original before citing anything not marked 
 | Altman and Ohlson: refit, do not use the published zones | UCLouvain thesis (read in part), 104,367 US firm-years: original coefficients no longer work; refitting helps Z'' and O |
 | Red flag, auditor change | [Senteney et al. 2006](https://ideas.repec.org/a/ids/ijaape/v3y2006i4p434-451.html) (abstract): adds to ratios and qualified opinions. One other study found auditor rotation not useful (secondary) |
 | Red flag, late filing | [Bartov and Konchitchki 2017](https://faculty.haas.berkeley.edu/yaniv/files/Papers_Publications/SEC-Filings-Regulatory-Deadlines-Capital-Market-Consequences_Bartov-Konchitchki_AH.pdf) (read in part): late filers go on to perform poorly, and Alford et al. 1994 found most were financially distressed |
+| Red flag, going-concern opinion in the latest 10-K | [Gutierrez, Krupa, Minutti-Meza and Vulcheva 2020](https://ideas.repec.org/a/spr/reaccs/v25y2020i4d10.1007_s11142-020-09544-x.html) (abstract), US 1996-2015: alone no better than a ratio model, but it adds predictive power to models with ratios, market variables and ratings. [Hopwood, McKeown and Mutchler 1994](https://ideas.repec.org/a/wly/coacre/v10y1994i2p409-431.html) (abstract): auditors' opinions are not worse than models, though neither predicts well. [Saruyama and Xu 2019](https://www.rieti.go.jp/jp/publications/dp/19e001.pdf) (abstract and introduction read), Japan: management's going-concern notes add significant power in predicting bankruptcy |
 | LLM reads Item 2.04, checked against human labels | [Cheng, Mayya and Sedoc](https://arxiv.org/abs/2412.14461) (read in part): written guidelines and expert human baselines, agreement measured with Cohen's kappa |
 | Last 12 months for flows | [Wall Street Prep](https://wallstreetprep.com/knowledge/last-twelve-months-ltm) (secondary): standard practice; already in the plan |
 | Break-even cost of a review | [Elkan 2001](https://ijcai.org/proceedings/2001/133) (secondary): act when probability exceeds a cost ratio. The plan's 1/(f x p) applies the same logic |
@@ -78,3 +79,12 @@ median gap of 24%.
   the error but does not say what to do next.
 - Amended 10-Ks as a distress signal. The project tests this itself.
 - PSI drift limits of 0.10 and 0.25 are a convention ([review](https://arxiv.org/abs/2303.01227), secondary). Report PSI without treating them as a test.
+- Exit timing: a company exits when no 10-K or 10-Q arrives within 12 months after the next
+  one was due, the due date being the last report plus 92 days. The 92 days is our allowance
+  for a quarter; the 12 months follows the plan's going-dark definition.
+- Merger signal: Form 25 under Rule 12d2-2(a) or an 8-K with Item 2.01 plus 5.01 or 3.01,
+  within 90 days of the due date. Our rule; checked by hand on 50 cases (45 right, see
+  `docs/labels.md`).
+- Late-filing runs reset after a 120-day gap. Our choice, so that one notice a year is not a run.
+- Claude reading going-concern excerpts, checked against human labels: same approach as the
+  Item 2.04 row above (Cheng, Mayya and Sedoc).

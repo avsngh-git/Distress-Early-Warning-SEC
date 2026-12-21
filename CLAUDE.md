@@ -10,7 +10,7 @@ disagree, say so and ask; don't silently pick one.
 
 ## Status
 
-Modules 1 (data acquisition), 2 (exploration) and 3 (brief and analysis plan) are done. Current module: **4, point-in-time panel**. Update this line when a module is done.
+Modules 1 to 4 are done. Current module: **5, labels and red flags** (built on branch `labels`; see `docs/labels.md`). Update this line when a module is done.
 
 Nothing in modules 3-9 starts until modules 1 and 2 are done.
 
@@ -26,7 +26,7 @@ Nothing in modules 3-9 starts until modules 1 and 2 are done.
 | 8 | BF Borgers shock | `make shock` | `src/shock` |
 | 9 | README and Quarto site | `make report` | `site/` |
 
-Only the targets for modules 1 and 2 exist so far. Each module reads the previous module's Parquet
+Only the targets for modules 1, 2, 4 and 5 exist so far. Each module reads the previous module's Parquet
 and has its own tests. Dates, thresholds and dataset versions live in `config.yaml`,
 never in code.
 
@@ -37,6 +37,8 @@ never in code.
 - `make data`: download, then stage everything (resumable, safe to re-run)
 - `make eda`: fetch sample filing texts, then re-run the exploration notebook (about 2 minutes)
 - `make panel`: build the point-in-time panel with dbt (about 3 minutes); see `docs/panel.md`
+- `make labels`: build labels, exits and red flags from the downloaded texts and the readings
+  in `labels/`; see `docs/labels.md`. Download the texts first with `python -m src.labels.fetch`
 - `make test`, `make lint`
 
 ## Hard rules
