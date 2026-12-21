@@ -35,6 +35,28 @@ panel:
   # Smaller filers: a fall in assets by this factor from the previous filing is listed for review.
   scale_review_fall: [300, 3000]
 
+labels:
+  # Filing texts read for labels and red flags, by filing date. Item 2.04 starts with the
+  # data, so earlier defaults remove a company from the at-risk set; the red flags need
+  # 365 days, and going concern the latest 10-K, before the first scoring date.
+  item204_start: 2009-01-01
+  text_start: 2011-01-01
+  # The last day of the last staged EDGAR index quarter (sources.edgar_index.end).
+  text_end: 2026-09-30
+  # Label: first distress event within this many days after the scoring date.
+  window_days: 365
+  # Red flags: filings in this many days before the scoring date.
+  red_flag_days: 365
+  # Merger: a merger signal within this many days of the exit.
+  merger_days: 90
+  # Going dark: no 10-K or 10-Q in this many months after the last one was due.
+  going_dark_months: 12
+  # Late filing: a notice more than this many days after the previous one starts a new run.
+  late_streak_gap_days: 120
+  # EDGAR full-text search pre-screen for going-concern language in 10-Ks.
+  going_concern_query: '"substantial doubt"'
+  going_concern_forms: ["10-K", "10-KT"]
+
 http:
   max_requests_per_second: 5
   timeout_seconds: 60

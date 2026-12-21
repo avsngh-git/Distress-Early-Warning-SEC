@@ -19,7 +19,10 @@ DBT = Path(sys.executable).parent / "dbt"
 
 def dbt_vars(config: dict) -> dict:
     panel = config["panel"]
-    return {**panel, "first_date": str(panel["first_date"]), "last_date": str(panel["last_date"])}
+    labels = {k: str(v) if hasattr(v, "isoformat") else v
+              for k, v in config.get("labels", {}).items()}
+    return {**labels, **panel,
+            "first_date": str(panel["first_date"]), "last_date": str(panel["last_date"])}
 
 
 def main(args: list[str]) -> int:

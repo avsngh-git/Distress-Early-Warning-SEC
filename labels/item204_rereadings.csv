@@ -1,0 +1,50 @@
+reading_id,verdict,reason,quote
+97f76139b3,unclear,insufficient_text,filing body only refers to an attached press release
+4b8b38baf8,not_distress,merger,In connection with the Merger the Company issued ... merger consideration ... PIPE financing
+61906dc3f1,distress,payment_default,all obligations under the Notes became automatically and immediately due and payable ... the maturity date of the Notes was subsequently extended
+f1ee50e153,not_distress,other_routine,The net proceeds from the IPO ... have been used to partially repay the Term Loan
+f4ce501051,not_distress,conversion,the exchange of all the outstanding principal amount ... on the promissory notes ... for shares of Common Stock
+7d6ec3bf60,unclear,insufficient_text,filing text is empty
+b4d2d6aff4,not_distress,mandatory_prepayment_from_proceeds,required ... to direct at least 20% of the gross proceeds of the Offering to repay a portion of the Convertible Note
+3070de7897,unclear,insufficient_text,information disclosed by an affiliate ... is hereby incorporated herein by reference
+44efc286d9,unclear,insufficient_text,filing text has only the exhibit list and signature
+cdef67fc86,unclear,other,there can be no assurance that the Kicksend Lenders will not ... seek to foreclose on the assets of Kicksend
+cf0643102b,distress,covenant_breach,did not expect to be in compliance with the Net Income Covenant ... executed a Third Amendment
+060e6fdca2,unclear,insufficient_text,filing describes only a letter of intent to acquire a company
+1c6a01e0ab,not_distress,asset_sale,in connection with the closing of the divestiture ... the Borrowers repaid approximately $179 million
+4321fba8cb,distress,covenant_breach,The triggering event permitting acceleration ... is described in ... Item 4.02 ... The holders have provided assurance of forbearance
+5a1af0b112,distress,payment_default,the Company is in default ... due to the fact that the Company has not paid the amount due on maturity
+89f75f45f3,unclear,insufficient_text,filing describes only a letter of intent to sell coal
+1192a5ba1a,unclear,insufficient_text,filing describes new equity and loan financing with no visible trigger
+5996087452,unclear,other,entered into a Modification Restatement and Amendment agreement ... requires ... the issuance of 10000000 shares
+77dcd0b412,distress,condition_trigger,Pursuant to the terms of the Credit Agreement and the preliminary results of operations ... the Company started repayment
+102162fbc8,distress,covenant_breach,we did not meet the required Post-Distribution Basic Fixed Charge Coverage Ratio ... failed to timely file our Quarterly Report
+6e74bff6d8,unclear,insufficient_text,filing body is only a results press release
+ae34abf98f,unclear,other,alleged failure to file a resale registration statement on Form S-1 ... failure to file a Form 8-K ... failure to issue transfer agent instructions
+6e9c14df7c,unclear,refinancing,transactions contemplated by the Note ... may allow the [PARTY] to demand the Company immediately repay ... retain a Chief Restructuring Officer
+2068a7cad1,distress,covenant_breach,will not be in compliance with the Consolidated Quarterly Net Revenue Covenant
+c7877c0d0e,not_distress,refinancing,called for redemption all of the notes that were not validly tendered ... closed a private placement of $500 million
+152a3874b4,not_distress,refinancing,In connection with the entry into the Credit Facility ... the Company repaid all amounts outstanding under its prior credit facility
+7e4f28ecc9,unclear,insufficient_text,filing body describes only a reverse stock split
+70abd923bf,distress,other,there were no bids in the Sale Process sufficient to pay all obligations ... an immediate Event of Default ... has occurred
+3f446f62e5,not_distress,asset_sale,in connection with the sale of the ... product line ... exercised its right to terminate the Financing Agreement
+50eb5898a7,not_distress,merger,called for redemption ... any and all of the Notes that remain outstanding after the expiration of the Tender Offers
+b46352b573,distress,notice_of_default,in connection with entering into the Merger Agreement ... a Forbearance Agreement ... and a Forbearance and Sixth Amendment Agreement
+9d3c89fbe5,not_distress,conversion,exercised his option to convert a portion of his note ... upon a qualified financing
+0616f91154,unclear,insufficient_text,information ... is incorporated into this Item 2.04 by reference to the Company's press release
+d6e5cad123,not_distress,conversion,the closing of the Offering and the listing of the common stock ... constituted a Liquidity Event
+b48c7f1918,not_distress,redemption,we issued a press release announcing the redemption described above
+2985ee0dcc,unclear,other,the Arbitration Decision ... ordered to pay ... as repayment in full of the outstanding principal amount under the Investment Agreement
+181ef9dcd2,not_distress,merger,In connection with the completion of the Merger Oak Street Health is required to offer to repurchase
+bf5aea8e13,unclear,other,the management certifications we made to our financial institutions under the credit agreement are no longer valid
+7c818eb0fc,unclear,insufficient_text,filing body describes only a SPAC IPO with no visible trigger
+b81198bbc2,not_distress,mandatory_prepayment_from_proceeds,may be required to use up to 40% of the gross proceeds from the Offering to prepay its outstanding convertible notes
+56b8c515cd,not_distress,refinancing,In connection with the funding of the Credit Facility ... repaid all amounts outstanding under the Credit Agreement
+7d039ea383,distress,payment_default,The Company failed to pay the Note on [DATE] ... demanding payment in full ... which the Company was unable to timely pay
+d722a79214,not_distress,refinancing,In connection with its entry into the Credit Agreements ... terminated its Existing Credit Agreements and repaid a total of $350.5 million
+24ffc26f54,not_distress,mandatory_prepayment_from_proceeds,such sale of equity securities ... triggered an obligation to apply 50% of the net proceeds to repayment
+88816532a9,unclear,insufficient_text,filing body describes only a shareholder consent for a financing tranche
+152bc7656b,unclear,other,The Company guarantees payment of the principal and interest owed on the PEAKS Senior Debt
+8fd201aa8f,not_distress,conversion,entered into debt exchange agreements ... whereby we exchanged 820016 shares of our Series B convertible preferred stock for this debt
+8772071f0c,unclear,insufficient_text,The information set forth in Item 1.01 above is incorporated by reference here
+f7d11f8f7c,distress,payment_default,On [DATE] the Company failed to make its interest payments on the notes
