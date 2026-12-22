@@ -285,3 +285,48 @@ and fewer others, that is a trade-off for Avinash to decide, and is reported as 
 **2026-12-22: extra list adopted.** Avinash chose to add the separate list for companies under $10m of assets.
 It is reported beside the main 2% list and never merged into its results. The main list, the headline capture
 and the confirmatory vault test do not change.
+
+**2026-12-22: tuning the main model, exploratory.** Asked for by Avinash, written before the run. The first
+tuning (old labels, no prices, 25 random settings, log loss) did not beat the fixed settings. This one replaces
+it. The outer test stays the rolling 2015-2022 dates, which the search never uses for a choice.
+
+- **Search inside the past only.** For test year Y, settings are judged on scoring dates whose label windows had
+  closed by the first date of Y, each scored by a model trained on windows closed by that date. The choice is
+  made once a year. A year with fewer than four such dates (2015) keeps the fixed settings.
+- **Bayesian optimisation.** 32 settings that cover the space evenly (the fixed ones included), then 12 more for
+  each test year proposed by a Gaussian process fitted to results known by that year.
+- **Space.** Learning rate 0.01-0.2, depth 2-8, rows per leaf 20-1000, L2 penalty 0.1-100, share of inputs per
+  split 0.2-1, trees 50-600, and how fast old training rows lose weight (none, down to a half-life of one year).
+  Risk directions stay fixed. The model for companies without a price keeps the fixed settings.
+- **Target.** Average precision per date, weighted by events: it rewards putting failures at the top of the
+  list, which is the task, and is less jumpy than capture. Capture is never used to choose.
+- **Choice.** The scores of the five best settings are averaged, because the single best of many is partly luck.
+  The single best is reported beside it.
+- **Rule.** The tuned model replaces the fixed one only if the 95% interval of the difference in capture at 2%
+  (five-setting average minus fixed) lies above zero on 2015-2022. Otherwise the fixed settings stay.
+
+**2026-12-22: tuning restarted with XGBoost.** Avinash asked for XGBoost instead of scikit-learn, on the GPU. The
+scikit-learn run was stopped after test year 2019; only average precision on past validation dates had been
+seen, no outer result. A timing check also printed XGBoost's average precision on 21 November 2021. The plan
+above holds, with these changes, written before the run:
+
+- **Untuned XGBoost** uses the fixed settings' equivalents: learning rate 0.05, depth 3, 200 trees, L2 10, half of
+  the inputs per split, same risk directions, and `min_child_weight` 3, which is about 200 rows at a 1.5% event
+  rate. Companies without a price get an untuned XGBoost without prices.
+- **Space:** `min_child_weight` 0.5-50 replaces rows per leaf, and the share of rows per tree (0.5-1) is added.
+- **Saving time:** after each test year only the 20 best settings go on to the next year's new dates. Quality is
+  average precision minus that of untuned XGBoost on the same dates, so settings seen on different dates compare.
+  The five settings averaged are taken from those judged on every date known by that year.
+- **Rules.** (1) XGBoost takes over as the main model's library unless untuned XGBoost catches clearly fewer events
+  than the current model (interval below zero). (2) Tuned XGBoost replaces untuned XGBoost only if the interval
+  of the difference in capture at 2% lies above zero.
+- The plan's own ladder, the deployed-model rule and the confirmatory test keep the scikit-learn models.
+- Amended before the run, for time only (a small trial was stopped before it gave any result): depth goes up to 6,
+  tree counts stop where learning rate x trees reaches 20 (untuned: 10), and each of the five averaged settings
+  uses three seeds.
+
+**2026-12-22: tuning result.** 2% list, 521 events. Current model (scikit-learn) 48.6%, untuned XGBoost 48.8%
+(+0.2, -0.9 to 1.3), tuned XGBoost 49.9% (+1.2 over untuned, -0.004 to 2.5), single best setting 49.7%. Rule 1:
+XGBoost becomes the main model's library. Rule 2: the lower end is just below zero, so the untuned settings stay.
+The gain was +0.3 in 2015-2018 and +2.7 (0.9 to 4.9) in 2019-2022, and at 5% and 10% capacity tuned caught slightly
+fewer. The split by period was planned for reporting only and does not change the choice.

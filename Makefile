@@ -35,7 +35,7 @@ labels:
 models:
 	$(PY) -m src.models.run
 
-# Exploratory: tuned against fixed gradient boosting, after make models.
+# Exploratory: tuned against fixed XGBoost, after make models (about 75 minutes on a GPU).
 tune:
 	$(PY) -m src.models.tune
 

@@ -5,14 +5,14 @@ All lists use the main model's scores. Differences are in points (95% interval).
 
 | Events | Number | Main list only | Main list plus separate small list | One longer list, same number of reviews | Two lists minus main list | Two lists minus longer list |
 |---|---|---|---|---|---|---|
-| **All events** | 521 | 48.6% | 52.8% | 51.6% | +4.2 (+2.6 to +6.1) | +1.2 (-0.6 to +3.0) |
-| 2015-2018 | 302 | 45.0% | 50.0% | 49.0% | +5.0 (+2.6 to +7.6) | +1.0 (-1.6 to +3.4) |
-| 2019-2022 | 255 | 49.0% | 51.8% | 51.4% | +2.7 (+0.9 to +5.0) | +0.4 (-2.2 to +3.0) |
-| **Assets under $10m** | 117 | 3.4% | 23.1% | 7.7% | +19.7 (+12.8 to +27.3) | +15.4 (+8.8 to +22.1) |
-| Assets of $10m or more | 427 | 58.3% | 58.3% | 60.9% | +0.0 (+0.0 to +0.0) | -2.6 (-4.1 to -1.2) |
+| **All events** | 521 | 48.8% | 52.8% | 52.6% | +4.0 (+2.5 to +5.8) | +0.2 (-1.8 to +2.2) |
+| 2015-2018 | 302 | 45.7% | 50.0% | 50.0% | +4.3 (+2.2 to +6.7) | +0.0 (-2.6 to +2.7) |
+| 2019-2022 | 255 | 48.6% | 51.8% | 52.2% | +3.1 (+1.3 to +5.5) | -0.4 (-3.2 to +2.6) |
+| **Assets under $10m** | 117 | 4.3% | 22.2% | 7.7% | +17.9 (+11.2 to +25.0) | +14.5 (+8.3 to +21.1) |
+| Assets of $10m or more | 427 | 58.3% | 58.3% | 62.1% | +0.0 (+0.0 to +0.0) | -3.7 (-5.8 to -2.2) |
 
 | Lists | Reviews per date | Of them under $10m | Reviews that led to distress | Extra reviews, all dates | Extra reviews that led to distress |
 |---|---|---|---|---|---|
 | Main list only | 84 | 3 | 22.9% | 0 | n/a |
-| Main list plus separate small list | 99 | 18 | 20.9% | 476 | 9.0% |
-| One longer list, same number of reviews | 99 | 5 | 21.0% | 476 | 10.1% |
+| Main list plus separate small list | 99 | 18 | 20.8% | 475 | 8.4% |
+| One longer list, same number of reviews | 99 | 5 | 21.1% | 475 | 10.5% |

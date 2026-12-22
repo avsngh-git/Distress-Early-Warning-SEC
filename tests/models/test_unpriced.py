@@ -38,3 +38,17 @@ def test_main_model_ignores_prices_where_there_are_none(monkeypatch):
     rows = pd.DataFrame({"a": range(2)})
     score = ladder.with_prices(pd.DataFrame({"has_price": [1.0, 0.0]}))
     assert score(rows, rows, None).tolist() == [0.9, 0.1]
+
+
+def test_xgboost_main_model_ignores_prices_where_there_are_none():
+    rng = np.random.default_rng(0)
+    plain = [*ladder.BASELINE, *ladder.RED_FLAGS]
+    rows = pd.DataFrame(rng.random((300, len(plain))), columns=plain)
+    y = (rng.random(300) < 0.3).astype(int)
+    prices = pd.DataFrame({"has_price": [1.0] * 150 + [0.0] * 150, "price": rng.random(300)})
+    moved = prices.assign(price=np.where(prices["has_price"] == 0, 99.0, prices["price"]))
+    train, test = rows[:200], rows[200:]
+    a, b = (ladder.xgb_with_prices(p, seeds=1)(train, test, y[:200]) for p in (prices, moved))
+    np.testing.assert_allclose(a, ladder.xgb_booster(plain, ladder.XGB_FIXED, 0).fit(
+        train.astype("float32"), y[:200]).predict_proba(test.astype("float32"))[:, 1])
+    np.testing.assert_allclose(a, b)
