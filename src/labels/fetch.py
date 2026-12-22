@@ -2,12 +2,13 @@
 
 - item204/: every Item 2.04 8-K of a company in the panel universe (module 2 started this
   folder for 2012-2025; this extends it to the whole staged period).
+- item103/: every Item 1.03 8-K, to check whose bankruptcy it reports.
 - item401/: every Item 4.01 8-K (auditor change), to tell resignations from dismissals.
 - going_concern/: 10-K files that EDGAR full-text search finds for "substantial doubt". The
   search answers are kept in going_concern/search/, one JSON file per month, so the list of
   files read can be rebuilt without searching again.
 
-Usage: python -m src.labels.fetch [item204|item401|search|going_concern ...]   (default: all)
+Usage: python -m src.labels.fetch [item204|item103|item401|search|going_concern ...]
 """
 
 import json
@@ -139,10 +140,13 @@ def main(steps: list[str]) -> None:
     con = duckdb.connect()
     con.execute("SET memory_limit = '2GB'")
     client = Client(config)
-    steps = steps or ["item204", "item401", "search", "going_concern"]
+    steps = steps or ["item204", "item103", "item401", "search", "going_concern"]
     if "item204" in steps:
         rows = eight_ks(con, "2.04", cfg["item204_start"], cfg["text_end"])
         fetch_documents(client, Manifest(MANIFESTS / "item204.csv"), "item204", rows)
+    if "item103" in steps:
+        rows = eight_ks(con, "1.03", cfg["item204_start"], cfg["text_end"])
+        fetch_documents(client, Manifest(MANIFESTS / "item103.csv"), "item103", rows)
     if "item401" in steps:
         rows = eight_ks(con, "4.01", cfg["text_start"], cfg["text_end"])
         fetch_documents(client, Manifest(MANIFESTS / "item401.csv"), "item401", rows)

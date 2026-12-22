@@ -10,7 +10,7 @@ disagree, say so and ask; don't silently pick one.
 
 ## Status
 
-Modules 1 to 4 are done. Current module: **5, labels and red flags** (built on branch `labels`; see `docs/labels.md`). Update this line when a module is done.
+Modules 1 to 5 are done. Current module: **6, models and evaluation** (built on branch `models`; see `docs/models.md`). Update this line when a module is done.
 
 Nothing in modules 3-9 starts until modules 1 and 2 are done.
 
@@ -26,7 +26,7 @@ Nothing in modules 3-9 starts until modules 1 and 2 are done.
 | 8 | BF Borgers shock | `make shock` | `src/shock` |
 | 9 | README and Quarto site | `make report` | `site/` |
 
-Only the targets for modules 1, 2, 4 and 5 exist so far. Each module reads the previous module's Parquet
+Only the targets for modules 1, 2 and 4 to 6 exist so far. Each module reads the previous module's Parquet
 and has its own tests. Dates, thresholds and dataset versions live in `config.yaml`,
 never in code.
 
@@ -39,6 +39,11 @@ never in code.
 - `make panel`: build the point-in-time panel with dbt (about 3 minutes); see `docs/panel.md`
 - `make labels`: build labels, exits and red flags from the downloaded texts and the readings
   in `labels/`; see `docs/labels.md`. Download the texts first with `python -m src.labels.fetch`
+- `make models`: rolling 2015-2022 tests of every model; never reads the vault. See `docs/models.md`
+- `make prices`: share prices from SEC fails-to-deliver files (`src/prices`); run before `make models`
+- `make tune`, `make errors`, `make features`, `make price-test`, `make unpriced`,
+  `make financing`, `make small-list`, `make wording`:
+  exploratory tuning check, missed events, new inputs, prices, companies without one, 10-K wording
 - `make test`, `make lint`
 
 ## Hard rules
@@ -70,6 +75,8 @@ These protect the validity of the results. Don't relax one without asking.
 - Never modify files in `data/raw`. Every raw file has a row with its SHA-256 in `manifests/`.
 - 8-K Item 2.04 is not a clean default signal: about 30% are routine redemptions, refinancings
   or mergers. Never use the raw item as a label; see `src/eda/item204.py`.
+- 8-K Item 1.03 can report a subsidiary's or a parent's bankruptcy. Never use the raw item as a
+  label; use `labels/bankruptcy_readings.csv`.
 - `submissions_filings` includes SEC test accounts. Only filings whose accession number is in
   `edgar_index` are real.
 - Read `docs/data_dictionary.md` before querying a staged table; it lists the known traps.
@@ -83,7 +90,7 @@ These protect the validity of the results. Don't relax one without asking.
 ## Key definitions
 
 - **Unit**: company x scoring date. Scoring dates: 7 Apr, 22 May, 21 Aug, 21 Nov.
-- **Distress**: first of 8-K Item 1.03 (bankruptcy), Item 2.04 (default or acceleration), or
+- **Distress**: first bankruptcy or default (Item 2.04 read as distress); the second label adds
   an exchange-filed Form 25-NSE under Rule 12d2-2(b) for the common stock.
 - **Label**: first distress event within 365 days after the scoring date.
 - **Going dark**: Form 15 with no merger, a Section 12(j) revocation, or no 10-K/10-Q in the
@@ -102,5 +109,5 @@ logs decisions. Reusable logic goes in `src/` with tests. Findings so far:
 
 ## Out of scope
 
-A/B testing, forecasting, market prices, extra model families, paid data, APIs, apps and
+A/B testing, forecasting, market prices beyond the SEC fails-to-deliver files (added at Avinash's request, 2026-12-22), extra model families, paid data, APIs, apps and
 cloud deployment.
