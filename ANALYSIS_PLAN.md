@@ -422,3 +422,35 @@ have (text rule for doubt, remaining gap in the main score) order the pairs righ
 answers to them gains 1.1 points (-4.1 to 6.2), averaged over 20 splits. And the text rule alone separated pairs
 (56.7%) yet added nothing to the 2% list. Hand check of 30 excerpts, read through their key sentences: about nine in
 ten single answers right, `doubt` = 1 often wrong. Asked for the company's name on 100 excerpts, Qwen got 1 right.
+
+**2026-12-22: opening the vault, written before it is opened.** Avinash asked for the final test. No score exists for any
+scoring date after 2022. The code is first rehearsed on 2021-2022 and must give the scores already stored for
+those dates. It then runs once on the vault and refuses to run again. Whatever comes out is reported.
+
+- **The one confirmatory test** is unchanged: red-flag logit minus baseline logit, scoring dates in 2023-2024, main label,
+  2% list, whole companies resampled 2,000 times, seed from `config.yaml`. Labels are the corrected ones of 21 December.
+- **BF Borgers clients:** firm 5041 signed the company's latest audit report among Form APs filed before 3 May 2024. They
+  are taken out of every 2023-2024 date before the lists are made, so they are not in training for 2024 either. A
+  check puts them back.
+- **Training** follows the rolling tests: refitted at each date on windows closed by then, so 2023 dates are trained on
+  2013 to 2021-22 and late 2024 dates also on 2023.
+- **The main model, exploratory but fixed in advance:** XGBoost with prices, unchanged settings. The one question asked of
+  it is whether prices hold up: its capture minus that of gradient boosting without prices, the model the plan's rule
+  deployed. It is said to hold up only if the whole interval is above zero.
+- **Prices** for December 2022 to November 2024 come from the same SEC files. The matching of securities to companies is
+  rerun over all files into a separate table, so the 2015-2022 results stay as they are.
+- **Also reported, without claims of proof:** the other models, capacities, the second label, bankruptcies and defaults apart,
+  companies not already flagged, year, size, industry with healthcare shown, calibration, warning time, the extra list
+  for small companies, and the plan's checks. The check on dates before 2019 cannot apply here.
+- **Left out:** ideas that were tried and not adopted (market value, tuning, wording, 8-K news, quarterly doubt, the
+  language model) are not scored on the vault. The break-even cost of the review policy follows separately.
+
+**2026-12-22: the vault was opened, once.** 198 events, 126 BF Borgers clients left out. Results in
+`reports/validation/vault.md`.
+
+- **Confirmatory test:** red-flag logit 15.2%, baseline logit 1.5%, difference +13.6 points (8.8 to 18.9). The whole
+  interval is above zero, so under the rule above red flags help. The baseline is weak, though: it catches fewer events than
+  a random list (6.6%), and the going-concern opinion alone catches 14.6%.
+- **Main model, exploratory:** XGBoost with prices 38.9%, gradient boosting without prices 25.8%, +13.1 points (6.3 to
+  19.7), so the gain from prices holds up.
+- No model, label or setting changes in response to these numbers. Any later idea needs new data to be tested.
