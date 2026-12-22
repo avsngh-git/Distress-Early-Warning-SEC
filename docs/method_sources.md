@@ -55,6 +55,7 @@ median gap of 24%.
 | Altman Z'' weights 6.56, 3.26, 6.72, 1.05 | [Wikipedia](https://en.wikipedia.org/wiki/Altman_Z-score) (secondary, checked): book equity over total liabilities is the fourth ratio |
 | Ohlson O weights and its nine terms | [Wikipedia](https://en.wikipedia.org/wiki/Ohlson_O-score) (secondary, all nine weights checked against our code). It does not say which logarithm; we use the natural log |
 | Funds from operations = pretax income plus depreciation and amortisation | No source confirmed. Some versions use operating cash flow instead |
+| Survival curves: cumulative incidence with competing exits, not one minus Kaplan-Meier | [Austin, Lee and Fine 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4741409) (abstract seen in a search): Kaplan-Meier incidence is biased upward when there are competing events |
 | Gradient-boosting settings and one-way effects | No source: fixed in advance as conservative values, never tuned |
 
 ## Changed because of the research (agreed)

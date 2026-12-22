@@ -241,6 +241,25 @@ The 82 were looked at one by one:
 The group chosen on 2015-2018 (industry peers, +5.0 there) gained nothing on 2019-2022. No group helps
 reliably in the later years, and at most 4 of the 82 low-ranked misses are caught. Not adopted.
 
+## Survival curves by risk band (descriptive)
+
+`make survival` writes `reports/validation/survival.md` and two charts. The curves are cumulative incidence with
+merging and going dark as competing exits. Follow-up stops on 1 January 2023, before the vault.
+
+| Band on the date | 1 year | 2 years | 5 years |
+|---|---|---|---|
+| Bottom 80% | 0.3% | 0.8% | 2.5% |
+| 80-95% | 2.5% | 5.2% | 10.8% |
+| 95-98% | 7.5% | 12.0% | 20.8% |
+| Top 2%, the review list | 22.8% | 32.0% | 43.7% (38.5 to 48.9) |
+
+- The bands stay in order for five years. On the list, risk is highest in the first year (22.8%) and falls to 4.9% in
+  the fifth among those still at risk.
+- Repeat listings weigh on these numbers. Counting each company once, from its first listing, gives 15.7% after one
+  year and 36.2% after five.
+- Part of the list's false alarms are early rather than wrong: 20.9% of listed company-dates fail in years two to
+  five.
+
 ## Not done yet
 
-Survival curves by risk band, and the vault.
+The vault.

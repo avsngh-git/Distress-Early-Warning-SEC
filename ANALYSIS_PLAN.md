@@ -350,3 +350,18 @@ Szilagyi (2008) finds that debt against market value is among the best signs of 
 **2026-12-22: market value result.** 50.7% of events caught against 48.8% (+1.9, -0.4 to 4.2), so by the rule it is not
 added. The point estimate is positive in both periods, and +3.3 (0.9 to 5.8) for events with a known market value,
 but the subgroups were for reporting only. At 3% and 5% capacity there is no gain.
+
+**2026-12-22: survival curves by risk band, descriptive.** The project plan asks for them; the method was not
+written down, so it is fixed here before the run. They choose nothing.
+
+- **Rows:** the 2015-2022 rolling scores of the main model. Bands by rank on each scoring date: bottom 80%, 80-95%,
+  95-98%, and the top 2% (the review list). Time runs from the scoring date, up to five years.
+- **Event:** first bankruptcy or default, as in the main label. Merging and going dark are competing exits.
+- **Cut-off:** follow-up stops on 1 January 2023, so nothing after the vault starts is read. Later scoring
+  dates are therefore followed for less time and are censored, not dropped.
+- **Estimator:** cumulative incidence with competing exits (Aalen-Johansen). One minus Kaplan-Meier would
+  overstate distress because it treats merged companies as if they could still fail (Austin, Lee and Fine 2016).
+- **Uncertainty:** 95% intervals from resampling companies, because one company appears on many dates.
+- **Also shown:** what became of listed companies; the yearly rate of new distress among those still at risk; each
+  company counted once, from its first listing; the top 2% of the baseline and red-flag logits.
+- **Check:** for dates followed a full year, the one-year curve must equal the share with the main label.

@@ -42,6 +42,7 @@ never in code.
 - `make models`: rolling 2015-2022 tests of every model; never reads the vault. See `docs/models.md`.
   The main model is XGBoost on the GPU (`models.device` in `config.yaml`; set `cpu` without one)
 - `make prices`: share prices from SEC fails-to-deliver files (`src/prices`); run before `make models`
+- `make survival`: distress over five years by risk band, with charts; run after `make models`
 - `make tune`, `make errors`, `make features`, `make price-test`, `make unpriced`,
   `make financing`, `make small-list`, `make wording`, `make market`:
   exploratory tuning check, missed events, new inputs, prices, companies without one, 10-K wording, market value
