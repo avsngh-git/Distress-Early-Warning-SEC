@@ -2,7 +2,7 @@ CONDA ?= $(shell command -v conda || echo $(HOME)/miniconda3/bin/conda)
 ENV := distress-ew
 PY := $(CONDA) run --no-capture-output -n $(ENV) python
 
-.PHONY: setup data download stage eda panel labels test lint
+.PHONY: setup data download stage eda panel labels models tune errors features prices price-test unpriced financing small-list wording test lint
 
 setup:
 	$(CONDA) env create -f environment.yml -y || $(CONDA) env update -f environment.yml --prune
@@ -28,8 +28,49 @@ panel:
 # Label texts are downloaded once (python -m src.labels.fetch, resumable, about 2 hours).
 # This rebuilds the tables from the texts and the readings in labels/, then the dbt models.
 labels:
-	$(PY) -m src.labels.prepare form25 item401 going_concern item204
+	$(PY) -m src.labels.prepare form25 item401 going_concern bankruptcy item204
 	$(PY) -m src.panel.run build --select tag:labels+
+
+# Rolling tests only: the vault (scoring dates from models.vault_start) is never read.
+models:
+	$(PY) -m src.models.run
+
+# Exploratory: tuned against fixed gradient boosting, after make models.
+tune:
+	$(PY) -m src.models.tune
+
+# Exploratory: why the deployed model misses events, after make tune.
+errors:
+	$(PY) -m src.models.errors
+
+# Exploratory: do engineered inputs help gradient boosting?
+features:
+	$(PY) -m src.models.features
+
+# Share prices from the SEC fails-to-deliver files. Run before `models`.
+prices:
+	$(PY) -m src.prices.fetch
+	$(PY) -m src.prices.match
+
+# Do share prices help gradient boosting? Needs `prices` and `models`.
+price-test:
+	$(PY) -m src.models.prices
+
+# Exploratory: companies without a price, and similar-sized companies. Needs `prices`.
+unpriced:
+	$(PY) -m src.models.unpriced
+
+# Exploratory: borrowing and share-sale signals for very small companies. Needs `prices`.
+financing:
+	$(PY) -m src.models.financing
+
+# Exploratory: a separate review list for very small companies. Needs `models`.
+small-list:
+	$(PY) -m src.models.small_list
+
+# Does the wording of the 10-K help? A sample test. Needs `price-test`.
+wording:
+	$(PY) -m src.models.wording
 
 test:
 	$(PY) -m pytest -q

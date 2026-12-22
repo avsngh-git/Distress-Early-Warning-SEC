@@ -129,3 +129,159 @@ already secondary or descriptive.
 - **BF Borgers comparison group:** the clients of small audit firms described above, matched to the
   BF Borgers clients on size and industry before the ban. A table shows how similar the two groups
   are.
+
+**2026-12-21: date of going dark corrected in the code, before any model was fitted.** The definition
+above does not change. The code had dated the exit to the missed due date, which used hindsight. It now
+uses the Form 15 or revocation, or the end of the 12 silent months. This follows the project plan's rule
+that companies are never dropped retroactively. Found by counting labels; no feature had been compared
+with distress.
+
+**2026-12-21: tuned gradient boosting added, exploratory.** Asked for by Avinash after the fixed model's
+rolling result was seen (32.2% of events caught). At each test date, 25 settings and 6 tree counts are
+compared by log loss on earlier dates whose windows had closed; capture is never used to choose. The
+fixed model stays the main one, and its results are kept in `reports/validation/rolling_tests_fixed.md`.
+
+**2026-12-21: error analysis, exploratory.** Made after the rolling results were seen; it changes no
+label, model or list. It found that 43 of the 350 bankruptcy events in the rolling test are not the
+company's own bankruptcy. Any correction will be logged here before it is applied. A discarded first
+version of the false-alarm table set no end date, so its totals included some events after 2022 for
+companies listed earlier. No score was computed for any vault date; the final table ends before 2023.
+
+**2026-12-21: distress labels corrected, asked for by Avinash.** Logged before the tests were rerun, but
+after the first rolling results were seen, so the rerun is exploratory. The definition of the main label
+(first bankruptcy or default) does not change; the reading of the filings does. The confirmatory test,
+its models and its 10-point limit do not change either; it will use the corrected labels. Filings from
+the vault period were read to set labels, but no score was computed for a vault date.
+
+- **Bankruptcy:** an 8-K with Item 1.03 counts only if it was read as the bankruptcy, receivership or
+  assignment for creditors of the company itself, or of the subsidiary that is its main operating
+  business. A smaller subsidiary's, a parent's or an affiliate's does not count, nor does a filing that
+  reports no bankruptcy or only considers one. The company's next Item 1.03 is then read.
+- **Bankruptcies without that tag:** found by EDGAR full-text search and by amended 8-Ks, and read under
+  the same rule. The ones found by search are dated by the petition, because some were first reported
+  months or years later.
+- **Defaults:** Item 2.04 filings that were skipped because of a wrong bankruptcy were read.
+- **Forced delisting (second label):** a Form 25 under rule (b) within 14 days of a merger no longer
+  counts.
+- The verdicts were made without looking at any model's score for the company, except that the 350
+  rolling-test bankruptcies had been listed for the error analysis above.
+
+**2026-12-22: cash and debt-service inputs tried, exploratory.** Asked for by Avinash's question about
+missed events that had a warning sign but ranked low. The idea came from the rolling misses, so a gain
+on the same years is optimistic. Written before the test was run. One set of eight inputs is added to
+gradient boosting at its fixed settings: cash / assets, cash / current liabilities, operating cash flow /
+assets, years of cash left at the current burn, operating income / interest, interest / assets, and the
+one-year changes in assets and in cash. Compared with the fixed model on the same events, 2015-2022.
+The confirmatory test does not change, and nothing is adopted without Avinash's decision.
+
+**2026-12-22: feature engineering, exploratory.** Asked for by Avinash. Written before the test was run.
+Five groups of inputs, defined in `src/models/features.py`, are each added to gradient boosting at its
+fixed settings, and then all together: *cash* (the eight inputs above), *trends* (changes over about six
+months and one year), *flags* (counts, streaks and newly raised flags), *peers* (ratios against the
+company's industry on the date) and *industry* (share of the industry that went into distress in the
+year before, and its sales growth and losses). To limit the optimism of choosing among six, the version
+that catches most events on scoring dates in 2015-2018 is chosen and judged on 2019-2022. The cash
+result was already known when this was written, and the 2019-2022 misses had been looked at, so this is a
+weak check, not a clean test. Nothing is adopted without Avinash's decision.
+
+**2026-12-22: share prices and report wording tried, exploratory.** Asked for by Avinash, who wants proof of
+help before either enters the model. Written before either test was run; a count of matched companies and
+median prices on four dates had been seen.
+
+- **Prices** come from the SEC fails-to-deliver files, which give the previous day's close on days with
+  failed trades. They are matched to companies by name, then by CUSIP. Only prices dated before the scoring
+  date are used. Inputs: log price, days since it, price over its one-year high, returns over three months
+  and one year within one CUSIP, volatility, a changed CUSIP (often a reverse split), and the number of
+  price days. They are added to gradient boosting at its fixed settings and compared with the fixed model on
+  the same events, 2015-2022, with 2015-2018 and 2019-2022 shown apart.
+- **Prices help** if the 95% interval of the difference in capture lies above zero on 2015-2022 and the
+  difference is positive in both halves.
+- **Wording** is tested first on a sample: the latest 10-K of every company-date with an event, and a random
+  sample of the others, weighted back to the full population. Rates of a fixed list of distress phrases are
+  added to the fixed model's score. Only if that improves the ranking out of sample are all 10-Ks fetched.
+- The confirmatory test does not change. The vault is not read.
+
+**2026-12-22: prices enter the main model, exploratory.** The price test met the rule above: +13.4 points on
+2015-2022 (9.0 to 17.5), +11.6 on 2015-2018 and +13.3 on 2019-2022. Checks added afterwards: with only prices
+at least 45 days old the gain is +11.9 (7.7 to 15.8), and knowing only that a price exists adds +1.0
+(-1.1 to 2.9). As Avinash asked, prices are added to gradient boosting, which becomes the main model. The
+fixed model without prices stays in every table, because it is the one the plan's rule chose. The
+confirmatory vault test stays red-flag logit minus baseline logit.
+
+**2026-12-22: report wording not adopted.** On the sample (360 events, test dates 2017-2022) the phrase rates
+move the AUC from 0.845 to 0.850 on the fixed model and from 0.888 to 0.891 on the model with prices. Capture
+changes by +1.4 points (-2.3 to 5.0) and -1.7 (-4.9 to 1.3). The ranking gain is too small to put more events
+on the list, so the full set of 10-Ks was not fetched.
+
+**2026-12-22: companies without a price, and similar-sized companies, exploratory.** Asked for by Avinash.
+Written before the new results were seen. Looking into the 134 events without a price showed that some were
+listed companies the name matching had missed (Quiksilver, Corinthian, Hertz). Securities are now matched by
+ticker first, read from the XBRL file names, which is a correction and is kept whatever the result. The new
+reference is gradient boosting with these prices.
+
+*Companies without a price.* Five changes, each against the reference:
+1. `older`: a price up to one year old counts, instead of 90 days; its age is already an input.
+2. `fallback`: companies without a price get the score of the model without prices.
+3. `own_model`: they get a model trained only on companies without a price.
+4. `peer_prices`: every company also gets the median three-month return, one-year return, volatility and
+   price over high of its two-digit SIC industry on that date (Fama-French 12 if fewer than ten have a price).
+   This follows studies that lend market information to unlisted firms from listed peers.
+5. `own_list`: the 2% list is split, 2% of companies with a price and 2% of those without.
+
+A change is adopted if it catches more events among companies without a price (interval above zero) and its
+overall difference is not below -1 point. If several qualify, the best overall is taken.
+
+*Similar size.* Two changes: `size_rank` adds each company's percentile among companies of its size tenth on
+the same date for liabilities / assets, income / assets, working capital / assets, retained earnings / assets,
+cash / assets, one-year and three-month return, volatility and price over high; `size_model` fits the smallest
+third by assets and the rest as two separate models. Rule as for prices: interval above zero on 2015-2022 and
+a positive difference in both 2015-2018 and 2019-2022.
+
+Seven comparisons raise the chance of a lucky winner, so any gain counts as provisional until the vault.
+
+**2026-12-22: result.** With ticker matching the reference catches 47.4% (46.8% before). Among the 107 events
+without a price, `fallback` gains +14.0 points (7.8 to 21.4), `own_list` +17.8 (10.8 to 25.6) and `own_model`
++3.7 (0.9 to 7.9); overall they change capture by +1.2 (-0.6 to 2.9), +0.4 and +0.2. `older` (+2.8, 0.0 to
+6.5) and `peer_prices` (-0.9) do not qualify. By the rule `fallback` is adopted: the main model scores
+companies without a price with the model that has no price inputs. For similar size, `size_rank` gives +1.9
+(-0.5 to 4.4) overall, +1.7 and +2.7 in the two halves, and `size_model` +1.2 (-1.2 to 3.6). Neither meets
+the rule, so neither is adopted.
+
+**2026-12-22: financing signals for very small companies, exploratory.** Written before the run. Known so far:
+the main model catches 3.8% of events at companies with under $10m of assets, and a raw comparison at those
+companies showed the signals below are more common before an event. Added to the main model:
+- Counts of 8-Ks in the year before the scoring date with Item 1.01 (agreement), 2.03 (new debt) and 3.02
+  (unregistered share sale), and of all 8-Ks. Items 1.03, 2.04 and 3.01 are left out, because labels use them.
+- From the latest 10-K or 10-Q in the 200 days before: convertible notes and derivative liabilities, each over
+  assets, and the change in shares outstanding over a year.
+
+Most defaults are found through 8-Ks, so a company that files many may only look riskier. `filing_count`, the
+main model plus the number of 8-Ks alone, is the control. `financing` is adopted if (a) its interval against
+the main model lies above zero on 2015-2022 with a positive difference in both halves, or (b) it catches more
+events under $10m (interval above zero) with an overall difference not below -1 point; and in either case it
+catches more than `filing_count` on the same events. Also reported, choosing nothing: bankruptcies and defaults
+apart, and capture by a 2% list drawn only from companies under $10m.
+
+**2026-12-22: financing signals, result.** Under $10m the main model catches 3.4%, `filing_count` 7.7% and
+`financing` 8.5% of 117 events (+5.1 against main, 0.8 to 10.2); overall `financing` adds +1.2 (-1.0 to 3.4).
+The letter of rule (b) is met, but by one event over the control (+0.9, -3.6 to 5.5). Decision: not adopted, a
+departure from the rule, for Avinash to overrule. Counting 8-Ks alone gives nearly all of the gain (6 events
+gained and 1 lost, against 7 and 1), so the borrowing and share-sale signals themselves add little. The gain
+under $10m is mostly bankruptcies (6 caught against 1, of 54), so it is not only an effect of finding defaults
+through 8-Ks. A 2% list of companies under $10m does not improve (22.2% against 23.1%).
+
+**2026-12-22: a separate list for very small companies, exploratory.** Asked for by Avinash, written before the
+run. Already known: a 2% list of only companies under $10m of assets catches about 23% of their events, and
+about 8% of its rows lead to one. Scores of the main model are unchanged. `two_lists` is the usual 2% list plus
+the riskiest 2% of companies with assets under $10m on that date. It reviews more companies, so it is compared
+with `longer`, one list of all companies with the same number of reviews on every date. The separate list helps
+if it catches more events in total than `longer` (interval above zero). If it only catches more very small ones
+and fewer others, that is a trade-off for Avinash to decide, and is reported as such.
+
+**2026-12-22: separate small list, result.** `two_lists` catches 52.8% of all events and `longer` 51.6%, both with
+99 reviews a date (+1.2, -0.6 to 3.0), so it does not meet the test. It is a trade-off: under $10m 23.1% against
+7.7%, at $10m or more 58.3% against 60.9%. Avinash decides whether to use it; the main list is unchanged.
+
+**2026-12-22: extra list adopted.** Avinash chose to add the separate list for companies under $10m of assets.
+It is reported beside the main 2% list and never merged into its results. The main list, the headline capture
+and the confirmatory vault test do not change.

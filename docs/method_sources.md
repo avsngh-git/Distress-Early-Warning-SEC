@@ -48,6 +48,15 @@ fallback raises the share with a twelve-month total from 81.3% to 88.4%. Where b
 the total changes by at most 1.3% in 95% of cases. Using the last full year instead gives a
 median gap of 24%.
 
+## Used for the models (module 6)
+
+| Choice | Source and what it says |
+|---|---|
+| Altman Z'' weights 6.56, 3.26, 6.72, 1.05 | [Wikipedia](https://en.wikipedia.org/wiki/Altman_Z-score) (secondary, checked): book equity over total liabilities is the fourth ratio |
+| Ohlson O weights and its nine terms | [Wikipedia](https://en.wikipedia.org/wiki/Ohlson_O-score) (secondary, all nine weights checked against our code). It does not say which logarithm; we use the natural log |
+| Funds from operations = pretax income plus depreciation and amortisation | No source confirmed. Some versions use operating cash flow instead |
+| Gradient-boosting settings and one-way effects | No source: fixed in advance as conservative values, never tuned |
+
 ## Changed because of the research (agreed)
 
 | Before | Now | Why |
