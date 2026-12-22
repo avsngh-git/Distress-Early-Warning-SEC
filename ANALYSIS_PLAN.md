@@ -365,3 +365,60 @@ written down, so it is fixed here before the run. They choose nothing.
 - **Also shown:** what became of listed companies; the yearly rate of new distress among those still at risk; each
   company counted once, from its first listing; the top 2% of the baseline and red-flag logits.
 - **Check:** for dates followed a full year, the one-year curve must equal the share with the main label.
+
+**2026-12-22: quarterly going-concern doubt and 8-K news, exploratory, the last input test.** Asked for by Avinash
+after a wider literature search, written before the run. Whatever it shows, no further inputs are tested on
+2015-2022 before the vault is opened.
+
+- **Quarterly doubt.** The red flag reads only 10-Ks, so it can be a year old. EDGAR full-text search finds original
+  10-Qs with "substantial doubt" (filed to the end of 2022); their text is read by a rule. Two inputs from the latest
+  original 10-K or 10-Q before the scoring date: the report states doubt about going concern (for a 10-K, the
+  existing red flag), and a 10-Q says plans have removed the doubt. The rule is checked by reading a random sample of
+  its verdicts, without looking at labels or scores, and fixed before any model is run.
+- **8-K news.** Number of original 8-Ks in the 365 days before the scoring date with Item 3.01 (listing warning), 5.02
+  (executives and directors leaving or joining), 2.05 (restructuring), 2.06 (write-down), 1.02 (contract ended).
+- **Directions.** Risk may only rise with stated doubt and listing warnings. The other inputs are free.
+- **Test.** Main model (untuned XGBoost with prices) with and without all seven inputs, for companies with and
+  without a price, same settings, 2015-2022, 2% list.
+- **Rule.** Added only if the 95% interval of the difference in capture for both groups together lies above zero.
+  Each group alone, periods, size, type of event and other capacities are reported and decide nothing.
+
+**2026-12-22: quarterly doubt rule fixed.** Before any model run. Two samples of 105 verdicts were read and the rule
+corrected twice: it took descriptions of the accounting standard for removed doubt, and missed doubt stated with
+"unless we raise capital". In a third sample of 105, 35 of 35 `stated`, about 25 of 35 `removed` and about 30 of 35
+`none` were right. Of 47,645 10-Qs, 38,413 state doubt and 1,174 say it was removed. No label was looked at.
+
+**2026-12-22: quarterly doubt and 8-K news result.** Both together catch 48.8% of events, the same as the main model
+(+0.0, -1.9 to 1.9), so by the rule they are not added. Alone: doubt -0.2 (-1.2 to 0.8), news -0.2 (-2.1 to 1.7). On a
+10% list both add +2.3 (0.8 to 3.9), but that was for reporting only and one of many cells. Input tests on 2015-2022
+end here, as planned.
+
+**2026-12-22: pilot, a local language model reads the reports, exploratory.** Asked for by Avinash before the vault, so
+it is an exception to the end of input tests above. Written before any answer was seen. It changes no model.
+
+- **Question.** Do fixed answers from Qwen 3.5 4B (Q4_K_M, on this laptop, temperature 0) separate companies that
+  failed from companies the main model scored the same? Only then can they add something to the model.
+- **Pairs.** 300 random companies with a main event in 2015-2022, one random scoring date each with the label. The
+  other half is, on the same date, the company without an event with the closest rolling score of the main model;
+  no company is used twice as a comparison.
+- **Text.** The latest original 10-K or 10-Q before the scoring date. Up to 12 passages on loan trouble, going-concern
+  doubt, cash and rescue plans are picked by a word list, at most 9,000 characters. Names, dates and years are
+  masked, because the model may know who failed. On 100 excerpts it is asked to name the company.
+- **Answers.** Loan trouble 0-2, talks with lenders 0-1, cash for 12 months 0-2, going-concern doubt 0-2, sale,
+  restructuring or bankruptcy considered 0-1. The model is never asked whether the company will fail. The total
+  divides each by its maximum and adds them, equal weights.
+- **Check.** 30 excerpts are read by hand against the answers, without seeing who failed. The questions may be
+  reworded once after a trial on 10 excerpts, before the full run.
+- **Rule.** Worth a larger run only if the failed company has the higher total in at least 60% of pairs (ties count half)
+  and the 95% interval, resampling pairs, lies above 50%.
+- **Reported only:** each answer alone, the text rule for doubt on the same pairs, weights learned by cross-validation,
+  the gap in the main score left inside pairs, and pairs ranked in the top 2%, 2-10% and below.
+- **After the trial on 10 excerpts** the questions were reworded, once: loans only due soon had been read as defaults,
+  and "if" clauses as facts. The trial answers were thrown away. Who failed was not looked at.
+
+**2026-12-22: language model pilot result.** The failed company has the higher total in 60.2% of 300 pairs (54.8 to
+65.2), so by the rule a larger run is worth it, by a hair. Two cautions, both looked at afterwards. Signals we already
+have (text rule for doubt, remaining gap in the main score) order the pairs right almost as often: adding Qwen's
+answers to them gains 1.1 points (-4.1 to 6.2), averaged over 20 splits. And the text rule alone separated pairs
+(56.7%) yet added nothing to the 2% list. Hand check of 30 excerpts, read through their key sentences: about nine in
+ten single answers right, `doubt` = 1 often wrong. Asked for the company's name on 100 excerpts, Qwen got 1 right.

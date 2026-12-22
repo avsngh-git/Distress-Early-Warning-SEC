@@ -241,6 +241,21 @@ The 82 were looked at one by one:
 The group chosen on 2015-2018 (industry peers, +5.0 there) gained nothing on 2019-2022. No group helps
 reliably in the later years, and at most 4 of the 82 low-ranked misses are caught. Not adopted.
 
+## Quarterly going-concern doubt and 8-K news
+
+`make last-inputs` writes `reports/validation/last_inputs.md`. It reads every 10-Q that mentions "substantial doubt" with
+a text rule and counts five kinds of 8-K news. Neither helps: with both, the 2% list catches 48.8% of events, the same
+as without them (+0.0, -1.9 to 1.9). The signs are real (a listing warning came before 29% of events and 7% of all rows)
+but the main model probably already ranks those companies through prices, losses and the annual going-concern flag. On a 10%
+list both add +2.3 (0.8 to 3.9), which the plan did not use to decide.
+
+## Pilot: a local language model reads the reports
+
+`src/models/llm_pilot.py` writes `reports/validation/llm_pilot.md`. Qwen 3.5 4B answers five fixed questions about masked
+passages of 600 reports: 300 companies that failed, each paired with one the main model scored the same. The failed one
+looks worse in 60.2% of pairs (54.8 to 65.2; chance is 50%). That just meets the rule for a larger run, but over signals
+we already have the gain is 1.1 points (-4.1 to 6.2). It changes no model.
+
 ## Survival curves by risk band (descriptive)
 
 `make survival` writes `reports/validation/survival.md` and two charts. The curves are cumulative incidence with

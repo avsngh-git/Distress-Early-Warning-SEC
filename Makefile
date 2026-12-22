@@ -2,7 +2,7 @@ CONDA ?= $(shell command -v conda || echo $(HOME)/miniconda3/bin/conda)
 ENV := distress-ew
 PY := $(CONDA) run --no-capture-output -n $(ENV) python
 
-.PHONY: setup data download stage eda panel labels models tune errors features prices price-test unpriced financing small-list wording market survival test lint
+.PHONY: setup data download stage eda panel labels models tune errors features prices price-test unpriced financing small-list wording market last-inputs survival test lint
 
 setup:
 	$(CONDA) env create -f environment.yml -y || $(CONDA) env update -f environment.yml --prune
@@ -46,6 +46,12 @@ survival:
 # Exploratory: does the market value of the shares help the main model? Needs `prices`.
 market:
 	$(PY) -m src.models.market
+
+# Exploratory: do going-concern doubt in 10-Qs and 8-K news help? Downloads 48,000 files (hours).
+last-inputs:
+	$(PY) -m src.models.quarterly_fetch
+	$(PY) -m src.models.last_inputs read
+	$(PY) -m src.models.last_inputs
 
 # Exploratory: why the deployed model misses events, after make tune.
 errors:

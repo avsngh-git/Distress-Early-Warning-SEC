@@ -47,11 +47,11 @@ FIXED = {"learning_rate": 0.05, "max_iter": 200, "max_depth": 3, "min_samples_le
          "l2_regularization": 10, "max_features": 0.5}
 
 
-def risk_directions(columns) -> list[int]:
+def risk_directions(columns, also=()) -> list[int]:
     """Risk may only rise with leverage, staleness and red flags, and only fall with profit,
-    liquidity and retained earnings."""
+    liquidity and retained earnings. `also` names further inputs that can only raise it."""
     sign = {"tl_ta": 1, "ni_ta": -1, "wc_ta": -1, "re_ta": -1, "ebit_ta": -1,
-            "days_since_last_filing": 1, **dict.fromkeys(RED_FLAGS, 1)}
+            "days_since_last_filing": 1, **dict.fromkeys([*RED_FLAGS, *also], 1)}
     return [sign.get(c, 0) for c in columns]
 
 
@@ -66,10 +66,10 @@ XGB_FIXED = {"learning_rate": 0.05, "n_estimators": 200, "max_depth": 3, "min_ch
              "reg_lambda": 10, "colsample_bynode": 0.5, "subsample": 1.0}
 
 
-def xgb_booster(columns, settings, seed, device="cpu") -> XGBClassifier:
+def xgb_booster(columns, settings, seed, device="cpu", also=()) -> XGBClassifier:
     return XGBClassifier(**settings, tree_method="hist", device=device, n_jobs=2,
                          random_state=seed,
-                         monotone_constraints=tuple(risk_directions(columns)))
+                         monotone_constraints=tuple(risk_directions(columns, also)))
 
 
 def boosting(columns, seeds=5, settings=None):
@@ -106,19 +106,22 @@ def with_prices(prices: pd.DataFrame, more: pd.DataFrame | None = None):
     return score
 
 
-def xgb_with_prices(prices: pd.DataFrame, seeds=5, device="cpu"):
-    """The main model since 22 December 2026: `with_prices` built on XGBoost."""
-    plain = [*BASELINE, *RED_FLAGS]
+def xgb_with_prices(prices: pd.DataFrame, seeds=5, device="cpu", more=None, raises=()):
+    """The main model since 22 December 2026: `with_prices` built on XGBoost. `more` holds extra
+    inputs for every company; those named in `raises` can only raise the risk."""
+    own = plain = [*BASELINE, *RED_FLAGS]
+    if more is not None:
+        prices, plain = prices.join(more), [*plain, *more.columns]
 
     def average(columns, train, test, y):
-        return sum(xgb_booster(columns, XGB_FIXED, seed, device).fit(train[columns], y)
+        return sum(xgb_booster(columns, XGB_FIXED, seed, device, raises).fit(train[columns], y)
                    .predict_proba(test[columns])[:, 1] for seed in range(seeds)) / seeds
 
     def score(train, test, y):
-        train = train[plain].join(prices).astype("float32")
-        test = test[plain].join(prices).astype("float32")
+        train = train[own].join(prices).astype("float32")
+        test = test[own].join(prices).astype("float32")
         return np.where(test["has_price"] == 0, average(plain, train, test, y),
-                        average([*plain, *prices.columns], train, test, y))
+                        average([*own, *prices.columns], train, test, y))
     return score
 
 
