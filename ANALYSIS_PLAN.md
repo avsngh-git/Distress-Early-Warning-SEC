@@ -330,3 +330,23 @@ above holds, with these changes, written before the run:
 XGBoost becomes the main model's library. Rule 2: the lower end is just below zero, so the untuned settings stay.
 The gain was +0.3 in 2015-2018 and +2.7 (0.9 to 4.9) in 2019-2022, and at 5% and 10% capacity tuned caught slightly
 fewer. The split by period was planned for reporting only and does not change the choice.
+
+**2026-12-22: market value, exploratory.** Asked for by Avinash, written before the run. Prices are in the main model
+but the value of all shares is not. Research since Merton (1974), Shumway (2001) and Campbell, Hilscher and
+Szilagyi (2008) finds that debt against market value is among the best signs of distress.
+
+- **Market value** is the last price before the scoring date times the share count in the latest original 10-K or
+  10-Q accepted before it. Counts off by 1,000 or 1,000,000 times are put right from net income over earnings per
+  share, the average count and the company's earlier filings. A change of CUSIP after the filing is read as a
+  split and taken out. Coverage and scale were checked before this entry without looking at labels: about 97% of
+  company-dates with a price have a value.
+- **Five inputs added together:** log market value, liabilities over market value plus liabilities, net income and
+  cash over the same sum, and the simple distance to default of Bharath and Shumway (2008).
+- **Test.** Main model (untuned XGBoost with prices) with and without them, same settings, 2015-2022, 2% list.
+- **Rule.** Added only if the 95% interval of the difference in capture lies above zero. Results by period, size,
+  type of event and capacity are reported and decide nothing.
+- The 2015-2022 dates have now been used for many tests, so a small gain should be read with care.
+
+**2026-12-22: market value result.** 50.7% of events caught against 48.8% (+1.9, -0.4 to 4.2), so by the rule it is not
+added. The point estimate is positive in both periods, and +3.3 (0.9 to 5.8) for events with a known market value,
+but the subgroups were for reporting only. At 3% and 5% capacity there is no gain.
