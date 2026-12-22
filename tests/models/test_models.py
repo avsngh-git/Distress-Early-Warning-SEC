@@ -88,15 +88,34 @@ def test_published_scores_point_the_right_way():
 def test_tuning_uses_only_closed_validation_windows():
     dates = [pd.Timestamp(d) for d in ("2014-04-07", "2014-05-22", "2015-04-07")]
     assert tune.eligible(dates, pd.Timestamp("2015-04-07"), 365) == dates[:1]
-    losses = pd.DataFrame({"date": [dates[0]] * 2 + [dates[1]] * 2, "candidate": [0, 1, 0, 1],
-                           "trees": 100, "loss": [1.0, 2.0, 9.0, 0.0], "n": 10})
-    assert tune.choose(losses, dates[:1]) == (0, 100)  # the later date would pick candidate 1
+    trials = pd.DataFrame({"date": [dates[0]] * 3 + [dates[1]] * 2, "setting": [0, 1, 2, 0, 1],
+                           "trees": 200, "ap": [0.9, 0.1, 0.8, 0.0, 1.0],
+                           "events": [1, 1, 1, 9, 9]})
+    assert tune.mean_quality(trials, dates[:1])[200].idxmax() == 0  # the later date prefers 1
+    assert tune.mean_quality(trials, dates)[200].idxmax() == 1
+    assert tune.mean_quality(trials, dates)[200][2] == pytest.approx(-0.1)  # same dates only
 
 
-def test_fixed_settings_are_always_a_candidate():
-    options = tune.candidates(25, 1)
-    assert len(options) == 25
-    assert options[0] == {k: ladder.FIXED[k] for k in tune.SPACE}
+def test_settings_survive_the_trip_through_the_unit_cube():
+    assert tune.decode(tune.encode(tune.FIXED)) == pytest.approx(tune.FIXED)
+    for corner in (np.zeros(7), np.ones(7)):
+        assert tune.encode(tune.decode(corner)) == pytest.approx(corner)
+
+
+def test_search_moves_towards_better_settings():
+    seen = np.random.default_rng(3).random((40, 7))
+    quality = -((seen[:, 0] - 0.8) ** 2)
+    picked = tune.propose(seen, quality, 5, 1)
+    assert picked.shape == (5, 7)
+    assert abs(picked[0, 0] - 0.8) < 0.2
+
+
+def test_old_rows_lose_weight():
+    dates = pd.Series(pd.to_datetime(["2013-04-07", "2015-04-07"]))
+    now = pd.Timestamp("2015-04-07")
+    weight = tune.recency_weights(dates, now, 1.0)
+    assert weight.mean() == pytest.approx(1) and weight[1] / weight[0] == pytest.approx(4, rel=0.01)
+    assert (tune.recency_weights(dates, now, 0.0) == 1).all()
 
 
 def test_each_miss_gets_the_first_reason_that_applies():

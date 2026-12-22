@@ -35,9 +35,9 @@ def main() -> None:
     cfg = load_config()["models"]
     r = Rolling(cfg)
     rows = r.rows[r.rows["at_risk"]]
-    saved = pd.read_parquet(SCORES, columns=["scoring_date", "cik", "boosting_prices"])
+    saved = pd.read_parquet(SCORES, columns=["scoring_date", "cik", "xgb_prices"])
     keys = rows[["scoring_date", "cik"]].reset_index().merge(saved, on=["scoring_date", "cik"])
-    score = keys.set_index("index")["boosting_prices"]
+    score = keys.set_index("index")["xgb_prices"]
     lists = review_lists(rows, score, cfg)
 
     small = (rows["assets"] < cfg["small_assets"]).reindex(score.index)

@@ -39,7 +39,8 @@ never in code.
 - `make panel`: build the point-in-time panel with dbt (about 3 minutes); see `docs/panel.md`
 - `make labels`: build labels, exits and red flags from the downloaded texts and the readings
   in `labels/`; see `docs/labels.md`. Download the texts first with `python -m src.labels.fetch`
-- `make models`: rolling 2015-2022 tests of every model; never reads the vault. See `docs/models.md`
+- `make models`: rolling 2015-2022 tests of every model; never reads the vault. See `docs/models.md`.
+  The main model is XGBoost on the GPU (`models.device` in `config.yaml`; set `cpu` without one)
 - `make prices`: share prices from SEC fails-to-deliver files (`src/prices`); run before `make models`
 - `make tune`, `make errors`, `make features`, `make price-test`, `make unpriced`,
   `make financing`, `make small-list`, `make wording`:

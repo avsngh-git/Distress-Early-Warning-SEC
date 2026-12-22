@@ -29,8 +29,8 @@ An event is caught if its company was on a list in the 12 months before it.
 | Baseline logit | the plan's baseline block |
 | Red-flag logit | baseline plus the six red flags, each as yes or no |
 | Gradient boosting | same inputs as the red-flag logit; depth 3, 200 trees, learning rate 0.05, one-way effects, five seeds averaged; settings fixed in advance |
-
-| Gradient boosting with prices | the same model plus nine inputs from share prices; companies without a price keep the score of the model without them; the main model since 22 December 2026 (see below) |
+| Gradient boosting with prices | the same model plus nine inputs from share prices; companies without a price keep the score of the model without them |
+| XGBoost with prices | the same design and settings in XGBoost; the main model since 22 December 2026 (see below) |
 
 The operating lease asset is not used: it exists only from 2019 and marks the year.
 
@@ -66,10 +66,29 @@ reports are kept as `reports/validation/*_old_labels.md`. 2% list, 2015-2022:
 - Deployed model under the plan's rule: gradient boosting, +13.4 points over the red-flag logit
   (9.5 to 17.8). The confirmatory vault test stays red-flag logit minus baseline logit.
 
-## Tuning check (exploratory, not rerun)
+## Tuning and XGBoost (exploratory)
 
-On the old labels tuned gradient boosting caught 31.5% and fixed 32.2% (-0.7 points, -2.4 to +1.1), so the
-fixed settings stay. Avinash asked to leave tuning out until the fixes are done; `make tune` reruns it.
+`make tune` (about 75 minutes on the GPU) writes `reports/validation/tuning.md`. It searches 116 settings by
+Bayesian optimisation. The settings for a test year are chosen by average precision on earlier dates whose
+outcomes were known by then, and the five best are averaged. Companies without a price keep an untuned model.
+
+| 2% list, 2015-2022 | Events caught | Difference |
+|---|---|---|
+| scikit-learn, fixed settings | 48.6% | |
+| XGBoost, fixed settings | 48.8% | +0.2 (-0.9 to 1.3) over scikit-learn |
+| XGBoost, tuned | 49.9% | +1.2 (-0.0 to 2.5) over fixed XGBoost |
+
+- **XGBoost is the main model's library** at Avinash's request; it catches no fewer events.
+- **The fixed settings stay.** The rule needed an interval above zero and it just misses. The gain is +0.3
+  points in 2015-2018 and +2.7 in 2019-2022, and at 5% capacity tuned catches slightly fewer (64.9% against 65.8%).
+- The search preferred slow learning, deeper trees (5) and a random half to two thirds of the rows per tree.
+- The first tuning, on the old labels and without prices, also changed nothing (31.5% tuned, 32.2% fixed;
+  `tuning_old_labels.md`).
+- `models.device` in `config.yaml` is `cuda`. Without an NVIDIA GPU set it to `cpu`; scores shift slightly.
+- The plan's ladder and the experiments below were run with scikit-learn. Only the reports of the main model,
+  its misses and the extra list were rebuilt with XGBoost. It misses 267 events instead of 268. The two lists
+  together still catch 52.8%, but one longer list of 99 now catches 52.6% (51.6% before), so the extra list's
+  value is where it looks: 22.2% of events under $10m against 7.7%.
 
 ## Share prices (exploratory, adopted)
 

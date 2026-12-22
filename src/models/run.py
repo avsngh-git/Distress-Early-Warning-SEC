@@ -18,6 +18,7 @@ from src.models.ladder import (
     fit_logit,
     fit_logit_slopes,
     with_prices,
+    xgb_with_prices,
 )
 from src.prices.features import price_inputs
 
@@ -101,7 +102,9 @@ def main() -> None:
     lines = []
 
     # The ladder.
-    models = {**MODELS, "boosting_prices": with_prices(price_inputs(rows))}
+    prices = price_inputs(rows)
+    models = {**MODELS, "boosting_prices": with_prices(prices),
+              "xgb_prices": xgb_with_prices(prices, device=cfg["device"])}
     scores = r.score(rows, models)
     SCORES.parent.mkdir(parents=True, exist_ok=True)
     pd.concat([rows.loc[scores.index, ["scoring_date", "cik", "label_main"]], scores],
@@ -122,7 +125,7 @@ def main() -> None:
          "Median warning, days", "AUC, mean over dates"], ladder)
 
     # The extra list for very small companies. The main list above does not change.
-    main_model = scores["boosting_prices"]
+    main_model = scores["xgb_prices"]
     listed = ev.review_list(rows, main_model, cfg["capacity"], cfg["seed"])
     extra_list = ev.small_list(rows, main_model, cfg["small_assets"], cfg["small_capacity"],
                                cfg["seed"])
@@ -149,7 +152,8 @@ def main() -> None:
     for new, old in [("baseline", "altman_refit"), ("baseline", "ohlson_refit"),
                      ("red_flag", "altman_refit"), ("red_flag", "ohlson_refit"),
                      ("red_flag", "baseline"), ("boosting", "red_flag"),
-                     ("boosting_prices", "boosting")]:
+                     ("boosting_prices", "boosting"), ("xgb_prices", "boosting"),
+                     ("xgb_prices", "boosting_prices")]:
         diff, span, _ = r.compare(caught, rows, new, old)
         pairs.append([f"{NAMES[new]} minus {NAMES[old]}", points(diff, span)])
     lines += ["## Differences in events caught, in percentage points", ""]
@@ -159,9 +163,9 @@ def main() -> None:
     lines += [f"**Deployed model under the plan's rule: {NAMES[deployed]}.** Gradient boosting "
               "replaces the red-flag logit only if its whole interval is above zero; it is "
               f"{points(diff, span)}.", "",
-              "**Main model since 22 December 2026: gradient boosting with prices.** Prices were "
-              "added after these results had been seen, so this choice is exploratory "
-              "(ANALYSIS_PLAN.md). The confirmatory test does not use it.", ""]
+              "**Main model since 22 December 2026: XGBoost with prices.** Prices, and XGBoost "
+              "in place of scikit-learn, came after these results had been seen, so this choice is "
+              "exploratory (ANALYSIS_PLAN.md). The confirmatory test does not use it.", ""]
 
     # Added after seeing the ladder, so exploratory: do red flags help models that beat a random
     # list without them?
@@ -177,7 +181,7 @@ def main() -> None:
                                ("Gradient boosting", "boosting", "boosting_plain")]])
 
     # Capacity.
-    shown = ["ohlson_refit", "baseline", "red_flag", "boosting", "boosting_prices"]
+    shown = ["ohlson_refit", "baseline", "red_flag", "boosting", "xgb_prices"]
     curve = [[f"{100 * c:g}%", *[pct(v) for v in r.caught(rows, scores[shown], capacity=c).mean()]]
              for c in cfg["capacity_curve"]]
     lines += ["## Events caught at other capacities", ""]
@@ -209,10 +213,10 @@ def main() -> None:
     in_first = rows.loc[scores.index, "scoring_date"].dt.year == r.dates[0].year
     first_year = scores.loc[in_first, "boosting"].to_numpy()
     for year, index in tested.groupby(tested["scoring_date"].dt.year).groups.items():
-        part = r.caught(rows, scores[["baseline", "red_flag", "boosting", "boosting_prices"]],
+        part = r.caught(rows, scores[["baseline", "red_flag", "boosting", "xgb_prices"]],
                         keep=rows["scoring_date"].dt.year == year)
         years.append([year, len(part), pct(part["baseline"].mean()), pct(part["red_flag"].mean()),
-                      pct(part["boosting"].mean()), pct(part["boosting_prices"].mean()),
+                      pct(part["boosting"].mean()), pct(part["xgb_prices"].mean()),
                       pct(rows.loc[index, "label_main"].mean()),
                       pct(scores.loc[index, "boosting"].mean()),
                       f"{ev.psi(first_year, scores.loc[index, 'boosting'].to_numpy()):.3f}"])
@@ -222,7 +226,7 @@ def main() -> None:
                     "Actual rate", "Boosting predicted rate", "PSI"], years)
 
     # Calibration by risk band, for the two candidates.
-    for name in ("red_flag", "boosting", "boosting_prices"):
+    for name in ("red_flag", "boosting", "xgb_prices"):
         band = scores[name].groupby(rows.loc[scores.index, "scoring_date"]).rank(pct=True)
         cut = pd.cut(band, [0, .5, .8, .9, .95, .98, 1],
                      labels=["0-50", "50-80", "80-90", "90-95", "95-98", "98-100"])

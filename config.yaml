@@ -74,10 +74,18 @@ models:
   # Ratios are clipped at these percentiles of the training rows.
   clip: [0.01, 0.99]
   bootstrap_draws: 2000
-  # Exploratory tuning of gradient boosting: settings tried, and tree counts tried for each.
+  # Where XGBoost runs: cuda or cpu. Results differ slightly between the two.
+  device: cuda
+  # Exploratory tuning: settings in the first round, more per test year, how many of the best are
+  # carried to the next year and averaged, fewest validation dates for a choice, and tree counts.
   tuning:
-    candidates: 25
-    trees: [50, 100, 200, 300, 400, 600]
+    first: 32
+    per_year: 12
+    carry: 20
+    average: 5
+    fewest_dates: 4
+    trees: [50, 100, 150, 200, 300, 400, 500, 600]
+    jobs: 3
   seed: 20261221
 
 prices:
