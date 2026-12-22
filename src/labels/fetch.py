@@ -80,11 +80,11 @@ def months(start: date, end: date):
         first = nxt
 
 
-def search(client, cfg) -> None:
+def search(client, cfg, name="going_concern") -> None:
     """Full-text search, month by month (a month stays well under the 10,000-hit cap)."""
-    folder = RAW / "going_concern" / "search"
+    folder = RAW / name / "search"
     folder.mkdir(parents=True, exist_ok=True)
-    manifest = Manifest(MANIFESTS / "going_concern_search.csv")
+    manifest = Manifest(MANIFESTS / f"{name}_search.csv")
     end = min(cfg["text_end"], date.today())
     for first, last in months(cfg["text_start"], end):
         dest = folder / f"{first:%Y-%m}.json"
@@ -114,14 +114,14 @@ def search(client, cfg) -> None:
         print(f"search {first:%Y-%m}: {total} hits", flush=True)
 
 
-def going_concern_files(con, cfg) -> list[tuple]:
-    """Original 10-K files the search found, for universe companies."""
+def going_concern_files(con, cfg, name="going_concern") -> list[tuple]:
+    """Original 10-K files (10-Q in another folder) the search found, for universe companies."""
     rows = []
-    for path in sorted((RAW / "going_concern" / "search").glob("*.json")):
+    for path in sorted((RAW / name / "search").glob("*.json")):
         for hit in json.loads(path.read_text()):
-            accession, _, name = hit["id"].partition(":")
+            accession, _, document = hit["id"].partition(":")
             if hit["form"] in cfg["going_concern_forms"]:
-                rows.append((accession, int(hit["ciks"][0]), name))
+                rows.append((accession, int(hit["ciks"][0]), document))
     if not rows:
         return []
     con.execute("CREATE OR REPLACE TEMP TABLE hits (accession TEXT, cik BIGINT, name TEXT)")

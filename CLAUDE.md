@@ -44,8 +44,9 @@ never in code.
 - `make prices`: share prices from SEC fails-to-deliver files (`src/prices`); run before `make models`
 - `make survival`: distress over five years by risk band, with charts; run after `make models`
 - `make tune`, `make errors`, `make features`, `make price-test`, `make unpriced`,
-  `make financing`, `make small-list`, `make wording`, `make market`:
-  exploratory tuning check, missed events, new inputs, prices, companies without one, 10-K wording, market value
+  `make financing`, `make small-list`, `make wording`, `make market`, `make last-inputs`:
+  exploratory tuning check, missed events, new inputs, prices, companies without one, 10-K wording, market value,
+  quarterly going-concern doubt and 8-K news
 - `make test`, `make lint`
 
 ## Hard rules
