@@ -5,20 +5,22 @@ the issuer name is also alike. Failing that it is matched by issuer name (curren
 both sides abbreviated the same way). Every other security with the same six-character CUSIP issuer
 code follows it. A ticker or name that fits two companies is not used. Preferred shares, warrants,
 rights and notes are dropped.
-Usage: python -m src.prices.match   Output: data/marts/prices/prices.parquet
+Usage: python -m src.prices.match [vault_last]   Output: data/marts/prices/prices[_vault].parquet
 """
 
 import re
+import sys
 import zipfile
 from difflib import SequenceMatcher
 
 import duckdb
 import pandas as pd
 
-from src.ingest.common import RAW, ROOT, STAGED
+from src.ingest.common import RAW, ROOT, STAGED, load_config
 
 PANEL = ROOT / "data" / "marts" / "panel" / "panel.parquet"
 OUT = ROOT / "data" / "marts" / "prices" / "prices.parquet"
+VAULT = OUT.with_name("prices_vault.parquet")  # through 2024, for the final test only
 LONGEST = 30  # descriptions are cut at this length
 NEAR = pd.Timedelta(days=400)  # a ticker counts this long before and after its filings
 MIN_PREFIX = 10  # letters a cut name needs before it may match by its beginning
@@ -92,10 +94,13 @@ def key(name: str) -> str:
     return " ".join(kept or words)
 
 
-def read_files() -> pd.DataFrame:
-    """Every priced fail: settlement date, CUSIP, description and the previous day's close."""
+def read_files(last: str) -> pd.DataFrame:
+    """Every priced fail up to the month `last`: settlement date, CUSIP, description and the
+    previous day's close."""
     parts = []
     for path in sorted((RAW / "fails").glob("*.zip")):
+        if re.search(r"\d{6}", path.name)[0] > last:
+            continue
         with zipfile.ZipFile(path) as z:
             lines = z.read(z.namelist()[0]).decode("latin1").splitlines()
         rows = [x.rsplit("|", 1) for x in lines[1:] if x.count("|") == 5]
@@ -189,9 +194,10 @@ def match(securities: pd.DataFrame, names: pd.DataFrame,
     return known.reindex(whole.index).fillna(whole).dropna().astype(int)
 
 
-def main() -> None:
+def main(last: str = "last") -> None:
     con = duckdb.connect()
-    d = read_files()
+    d = read_files(load_config()["prices"][last])
+    out = OUT if last == "last" else VAULT
     securities = d[["cusip", "description"]].drop_duplicates()
     bad = securities["description"].str.contains(NOT_COMMON)
     securities = securities[~securities["cusip"].isin(securities.loc[bad, "cusip"])]
@@ -205,10 +211,10 @@ def main() -> None:
     # Two share classes on one day: keep the one seen on more days.
     d["days"] = d.groupby("cusip")["date"].transform("size")
     d = d.sort_values(["cik", "date", "days"]).drop_duplicates(["cik", "date"], keep="last")
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    d[["cik", "date", "cusip", "description", "price"]].to_parquet(OUT, index=False)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    d[["cik", "date", "cusip", "description", "price"]].to_parquet(out, index=False)
     print(f"prices: {len(d):,} prices of {d['cik'].nunique():,} companies")
 
 
 if __name__ == "__main__":
-    main()
+    main(*sys.argv[1:])

@@ -65,6 +65,8 @@ models:
   test_last: 2022-11-21
   # Rows from this date on are never loaded until the vault is opened.
   vault_start: 2023-01-01
+  # The final test (src/models/vault.py) scores dates from vault_start up to this date, once.
+  vault_end: 2025-01-01
   # Share of the at-risk set reviewed on each scoring date, and the curve around it.
   capacity: 0.02
   capacity_curve: [0.005, 0.01, 0.02, 0.03, 0.05, 0.1]
@@ -93,6 +95,8 @@ prices:
   page: https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data
   first: "201204"
   last: "202211"
+  # The files the final test needs, matched into a table of their own.
+  vault_last: "202411"
 
 http:
   max_requests_per_second: 5

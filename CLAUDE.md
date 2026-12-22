@@ -10,7 +10,7 @@ disagree, say so and ask; don't silently pick one.
 
 ## Status
 
-Modules 1 to 5 are done. Current module: **6, models and evaluation** (built on branch `models`; see `docs/models.md`). Update this line when a module is done.
+Modules 1 to 6 are done (`docs/models.md`). Next: **7, review policy**. Update this line when a module is done.
 
 Nothing in modules 3-9 starts until modules 1 and 2 are done.
 
@@ -57,8 +57,8 @@ These protect the validity of the results. Don't relax one without asking.
 - Until `ANALYSIS_PLAN.md` is committed, never relate a feature to later distress and never
   look at post-ban outcomes of BF Borgers clients. Distributions, coverage and label counts
   are fine.
-- The vault (scoring dates in 2023-2024) is opened once, after the deployed model is chosen
-  on the 2015-2022 rolling tests. Never compute model performance on it before then.
+- The vault (scoring dates in 2023-2024) was opened once, on 22 December 2026 (`src/models/vault.py`,
+  `reports/validation/vault.md`). Never rerun it, and never choose a model, input or setting by it.
 - Report results as they come out. Small or null effects are acceptable.
 
 **No future information**

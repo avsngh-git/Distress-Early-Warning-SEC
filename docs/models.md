@@ -5,8 +5,8 @@
 `data/marts/models/rolling_scores.parquet` (one score per model, company and date). Settings are
 in the `models` section of `config.yaml`.
 
-**The 2023-2024 vault has not been opened.** `src/models/data.py` filters those rows out in SQL,
-and a test checks it.
+**The 2023-2024 vault was opened once, on 22 December 2026: see the last section.** Everywhere
+else `src/models/data.py` filters those rows out in SQL, and a test checks it.
 
 ## How a test date works
 
@@ -110,7 +110,7 @@ output. `make price-test` compares gradient boosting with and without prices (`r
   Tickers and names that fit two companies are left out. A return is measured within one
   CUSIP, so a forward split that keeps its CUSIP can look like a price fall.
 - The files have no share count. Market value from the filings' share counts was tested separately (below).
-- Prices were tried after the 2015-2022 results had been seen. Only the vault can confirm the gain.
+- Prices were tried after the 2015-2022 results had been seen. The vault confirmed the gain (last section).
 
 With the old model's score for companies without a price (next section), the main model catches **48.6%**
 (44.2 to 52.7), +15.2 points over the model without prices (11.3 to 19.0). 22.9% of listed rows led to
@@ -275,6 +275,17 @@ merging and going dark as competing exits. Follow-up stops on 1 January 2023, be
 - Part of the list's false alarms are early rather than wrong: 20.9% of listed company-dates fail in years two to
   five.
 
-## Not done yet
+## The final test, 2023-2024
 
-The vault.
+Run once on 22 December 2026 with `src/models/vault.py`, which refuses to run again. 198 events; BF Borgers clients left
+out. Full tables: `reports/validation/vault.md`.
+
+- **Confirmatory:** the red-flag logit catches 15.2% of events and the baseline logit 1.5%: +13.6 points (8.8 to 18.9).
+  Red flags help. The baseline does worse than a random list (6.6%), so this shows that red flags add to a weak ratio
+  model, not that the red-flag logit is a good one. The going-concern opinion alone catches 14.6%.
+- **Main model:** XGBoost with prices catches 38.9% (32.2 to 45.5), against 25.8% without prices: +13.1 points (6.3 to
+  19.7). 24.8% of listed rows led to distress, and the median warning is 172 days.
+- It caught 48.8% on 2015-2022, and 34.9% on 2021-2022 alone. A two-year test has more events at its edges, with fewer
+  scoring dates before them, so its rate is not fully comparable with the eight-year one.
+- **Weak spots:** defaults (23.7%) and the smallest third of companies (20.2%).
+- **Calibration:** on the 2% list it predicts 31.5% and 24.7% happen, so its highest scores are too high.
