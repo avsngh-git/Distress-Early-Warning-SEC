@@ -109,12 +109,24 @@ output. `make price-test` compares gradient boosting with and without prices (`r
 - Matching is by ticker (from XBRL file names) with a like name, then by name, then by CUSIP issuer code.
   Tickers and names that fit two companies are left out. A return is measured within one
   CUSIP, so a forward split that keeps its CUSIP can look like a price fall.
-- The files have no share count, so there is no market value.
+- The files have no share count. Market value from the filings' share counts was tested separately (below).
 - Prices were tried after the 2015-2022 results had been seen. Only the vault can confirm the gain.
 
 With the old model's score for companies without a price (next section), the main model catches **48.6%**
 (44.2 to 52.7), +15.2 points over the model without prices (11.3 to 19.0). 22.9% of listed rows led to
 distress. The logged first test, before ticker matching, gave 46.8%.
+
+## Market value (exploratory, not adopted)
+
+`make market` writes `reports/validation/market_value.md`. Price times the share count in the latest filing gives
+five inputs: market value, debt, income and cash relative to it, and a simple distance to default.
+
+- Capture at 2% is 50.7% with them and 48.8% without: +1.9 points (-0.4 to 4.2). The rule needed an interval
+  above zero, so they stay out.
+- Events at companies with a known market value gain +3.3 (0.9 to 5.8); the others lose. At 3% and 5% capacity there is
+  no gain. These splits were not part of the rule.
+- Share counts in the filings are sometimes 1,000 or 1,000,000 times off. `src/models/market.py` corrects most of
+  them; about 0.2% of values still jump more than 100 times between dates.
 
 ## Companies without a price, and similar size (exploratory)
 

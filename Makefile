@@ -2,7 +2,7 @@ CONDA ?= $(shell command -v conda || echo $(HOME)/miniconda3/bin/conda)
 ENV := distress-ew
 PY := $(CONDA) run --no-capture-output -n $(ENV) python
 
-.PHONY: setup data download stage eda panel labels models tune errors features prices price-test unpriced financing small-list wording test lint
+.PHONY: setup data download stage eda panel labels models tune errors features prices price-test unpriced financing small-list wording market test lint
 
 setup:
 	$(CONDA) env create -f environment.yml -y || $(CONDA) env update -f environment.yml --prune
@@ -38,6 +38,10 @@ models:
 # Exploratory: tuned against fixed XGBoost, after make models (about 75 minutes on a GPU).
 tune:
 	$(PY) -m src.models.tune
+
+# Exploratory: does the market value of the shares help the main model? Needs `prices`.
+market:
+	$(PY) -m src.models.market
 
 # Exploratory: why the deployed model misses events, after make tune.
 errors:
