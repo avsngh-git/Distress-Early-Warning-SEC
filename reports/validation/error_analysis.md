@@ -54,50 +54,50 @@ event within 12 months of being listed.
 
 ## The 20 largest misses
 
-| Company | Assets ($m) | Best rank | Type |
+| No. | Assets ($m) | Best rank | Type |
 | --- | ---: | ---: | ---: |
-| PG&E CORP | 71,385 | 28.1% | bankruptcy |
-| HERTZ GLOBAL HOLDINGS, INC | 25,842 | 3.4% | bankruptcy |
-| WINDSTREAM SERVICES, LLC | 12,904 | 21.3% | bankruptcy |
-| IHEARTMEDIA CAPITAL I, LLC | 12,257 | 17.2% | bankruptcy |
-| IHEARTCOMMUNICATIONS, INC. | 12,257 | 10.6% | bankruptcy |
-| RITE AID CORP | 8,367 | 10.1% | bankruptcy |
-| WHITING PETROLEUM CORP | 7,775 | 3.1% | bankruptcy |
-| J C PENNEY CO INC | 7,721 | 8.2% | bankruptcy |
-| TOYS R US INC | 6,924 | 22.7% | bankruptcy |
-| AVAYA INC | 6,462 | 9.5% | bankruptcy |
-| DIAMOND OFFSHORE DRILLING, INC. | 5,834 | 2.0% | bankruptcy |
-| LIBERTY TRIPADVISOR HOLDINGS, INC. | 5,531 | 28.0% | default |
-| GENON ENERGY, INC. | 5,133 | 14.7% | bankruptcy |
-| BERRY PETROLEUM COMPANY, LLC | 4,289 | 29.7% | bankruptcy |
-| REPUBLIC AIRWAYS HOLDINGS INC | 3,454 | 7.2% | bankruptcy |
-| KINGOLD JEWELRY, INC. | 3,320 | 10.0% | default |
-| YELLOW CORP | 2,451 | 4.8% | bankruptcy |
-| SABINE OIL & GAS CORP | 2,438 | 2.4% | bankruptcy |
-| REVLON INC /DE/ | 2,375 | 2.2% | bankruptcy |
-| HEXION INC. | 2,086 | 7.5% | bankruptcy |
+| 1 | 71,385 | 28.1% | bankruptcy |
+| 2 | 25,842 | 3.4% | bankruptcy |
+| 3 | 12,904 | 21.3% | bankruptcy |
+| 4 | 12,257 | 17.2% | bankruptcy |
+| 5 | 12,257 | 10.6% | bankruptcy |
+| 6 | 8,367 | 10.1% | bankruptcy |
+| 7 | 7,775 | 3.1% | bankruptcy |
+| 8 | 7,721 | 8.2% | bankruptcy |
+| 9 | 6,924 | 22.7% | bankruptcy |
+| 10 | 6,462 | 9.5% | bankruptcy |
+| 11 | 5,834 | 2.0% | bankruptcy |
+| 12 | 5,531 | 28.0% | default |
+| 13 | 5,133 | 14.7% | bankruptcy |
+| 14 | 4,289 | 29.7% | bankruptcy |
+| 15 | 3,454 | 7.2% | bankruptcy |
+| 16 | 3,320 | 10.0% | default |
+| 17 | 2,451 | 4.8% | bankruptcy |
+| 18 | 2,438 | 2.4% | bankruptcy |
+| 19 | 2,375 | 2.2% | bankruptcy |
+| 20 | 2,086 | 7.5% | bankruptcy |
 
 ## The 20 highest-scored false alarms
 
-| Company | Date | Within three years |
+| No. | Date | Within three years |
 | --- | ---: | ---: |
-| ERIN ENERGY CORP. | 2016-04-07 | Bankruptcy or default in years 2 to 3 |
-| CLIFFS NATURAL RESOURCES INC. | 2015-11-21 | Still filing |
-| ACCRETIVE HEALTH, INC. | 2015-11-21 | Still filing |
-| GASTAR EXPLORATION INC. | 2016-05-22 | Bankruptcy or default in years 2 to 3 |
-| EXCO RESOURCES INC | 2016-05-22 | Bankruptcy or default in years 2 to 3 |
-| EXELA TECHNOLOGIES, INC. | 2019-11-21 | Still filing |
-| NUVERRA ENVIRONMENTAL SOLUTIONS, INC. | 2016-04-07 | Bankruptcy or default in years 2 to 3 |
-| QUANTUM CORP /DE/ | 2016-05-22 | Forced delisting |
-| NISKA GAS STORAGE PARTNERS LLC | 2015-05-22 | Merged |
-| TRANSATLANTIC PETROLEUM LTD. | 2016-04-07 | Still filing |
-| CINEDIGM CORP. | 2015-11-21 | Still filing |
-| REX ENERGY CORP | 2015-11-21 | Bankruptcy or default in years 2 to 3 |
-| PETROQUEST ENERGY INC | 2016-04-07 | Bankruptcy or default in years 2 to 3 |
-| BIOSCRIP, INC. | 2015-08-21 | Still filing |
-| COMSTOCK RESOURCES INC | 2015-08-21 | Still filing |
-| ROADRUNNER TRANSPORTATION SYSTEMS, INC. | 2018-11-21 | Went dark |
-| FERRELLGAS PARTNERS L P | 2019-08-21 | Bankruptcy or default in years 2 to 3 |
-| RESOLUTE ENERGY CORP | 2016-05-22 | Merged |
-| AAC HOLDINGS, INC. | 2019-05-22 | Bankruptcy or default in years 2 to 3 |
-| THOMPSON CREEK METALS CO INC. | 2015-11-21 | Forced delisting |
+| 1 | 2016-04-07 | Bankruptcy or default in years 2 to 3 |
+| 2 | 2015-11-21 | Still filing |
+| 3 | 2015-11-21 | Still filing |
+| 4 | 2016-05-22 | Bankruptcy or default in years 2 to 3 |
+| 5 | 2016-05-22 | Bankruptcy or default in years 2 to 3 |
+| 6 | 2019-11-21 | Still filing |
+| 7 | 2016-04-07 | Bankruptcy or default in years 2 to 3 |
+| 8 | 2016-05-22 | Forced delisting |
+| 9 | 2015-05-22 | Merged |
+| 10 | 2016-04-07 | Still filing |
+| 11 | 2015-11-21 | Still filing |
+| 12 | 2015-11-21 | Bankruptcy or default in years 2 to 3 |
+| 13 | 2016-04-07 | Bankruptcy or default in years 2 to 3 |
+| 14 | 2015-08-21 | Still filing |
+| 15 | 2015-08-21 | Still filing |
+| 16 | 2018-11-21 | Went dark |
+| 17 | 2019-08-21 | Bankruptcy or default in years 2 to 3 |
+| 18 | 2016-05-22 | Merged |
+| 19 | 2019-05-22 | Bankruptcy or default in years 2 to 3 |
+| 20 | 2015-11-21 | Forced delisting |
