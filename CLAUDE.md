@@ -10,7 +10,7 @@ disagree, say so and ask; don't silently pick one.
 
 ## Status
 
-Modules 1 to 8 are done (`docs/models.md`, `docs/policy.md`, `docs/shock.md`). Next: **9, README and Quarto site**. Update this line when a module is done.
+Modules 1 to 8 are done (`docs/models.md`, `docs/policy.md`, `docs/shock.md`). Module 9 is the README only: Avinash dropped the website on 23 December 2026.
 
 Nothing in modules 3-9 starts until modules 1 and 2 are done.
 
@@ -24,7 +24,7 @@ Nothing in modules 3-9 starts until modules 1 and 2 are done.
 | 6 | Models and evaluation | `make models` | `src/models` |
 | 7 | Review policy | `make policy` | `src/policy` |
 | 8 | BF Borgers shock | `make shock` | `src/shock` |
-| 9 | README and Quarto site | `make report` | `site/` |
+| 9 | README | none | `README.md` |
 
 Only the targets for modules 1, 2 and 4 to 8 exist so far. Each module reads the previous module's Parquet
 and has its own tests. Dates, thresholds and dataset versions live in `config.yaml`,
