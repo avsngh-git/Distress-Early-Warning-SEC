@@ -454,3 +454,101 @@ those dates. It then runs once on the vault and refuses to run again. Whatever c
 - **Main model, exploratory:** XGBoost with prices 38.9%, gradient boosting without prices 25.8%, +13.1 points (6.3 to
   19.7), so the gain from prices holds up.
 - No model, label or setting changes in response to these numbers. Any later idea needs new data to be tested.
+
+**2026-12-22: review policy, written before the run.** The project plan asks for a break-even cost and gives the formula
+1/(f x p). It chooses nothing: the 2% capacity, the model and the lists stay as they are. Already known: events caught at
+each capacity in both periods, and that 22.9% of listed rows led to distress on 2015-2022 and 24.8% on 2023-2024. Not
+known: the same for the last reviews on the list, by band, year or industry.
+
+- **Last reviews.** For a capacity c, the companies ranked between 0.75c and 1.25c on each date. At 2% that is 1.5% to
+  2.5%, as in the project plan. The average over the whole list is shown beside them.
+- **Break-even.** 1/(f x p) reviews. f is the share of a failure's cost that a review avoids: 1 in the base case, and 0.5,
+  0.25 and 0.1, which are examples, not estimates. There is no figure for f or for the cost of a review, so the answer
+  stays in reviews, not dollars.
+- **Two versions of p**, because one failing company can be listed on several dates in the year before:
+  1. *Every review counts:* the share of reviews whose company fails within 12 months. This is the project plan's p.
+  2. *Each failure counts once:* only the first review that catches a failure counts, and in the band only failures that
+     the shorter list misses. This follows the capture rate. It is stricter: a repeat review saves nothing more.
+- **Uncertainty.** 95% intervals resample whole companies with the lists held fixed, 2,000 draws.
+- **Also shown:** warning time by capacity, the break-even by year and industry, the extra list for small companies, and a
+  second policy that ranks by risk times total liabilities, with the share of failed companies' liabilities it reaches.
+- **2023-2024** is read from the scores stored when the vault was opened. Nothing is scored again, and these numbers stand
+  beside the 2015-2022 ones without choosing anything.
+- **Reasons.** For each company on the 2015-2022 lists the main model is refitted as in the rolling test and its score is
+  split into Shapley values, added up over groups of related inputs. The refit must give the stored scores. Four ratios are
+  also placed among companies of the same industry one year earlier. There are no reasons for 2023-2024, which would need
+  the vault model to be fitted again.
+
+**2026-12-22: review policy result.** Last reviews of the 2% list, 2015-2022: a missed failure must cost more than 9.0 reviews
+(7.5 to 11.0) if every review counts and 29.7 (23.0 to 41.1) if each failure counts once. On 2023-2024: 4.8 (3.7 to 6.5) and
+11.2 (8.2 to 16.1). The whole list needs 10.6 (9.6 to 11.8) reviews per failure caught on 2015-2022. The refit for the reasons
+gave the stored scores. Nothing changes in the model, the lists or the 2% capacity. See `docs/policy.md`.
+
+**2026-12-23: two improvements to the review policy, exploratory, written before the run.** Avinash asked for ideas from
+published work. The model, its scores, the 2% capacity and the main list do not change; nothing is adopted without his
+decision. Only 2015-2022 is used, and 2023-2024 is not read, because it may not choose a policy. Already known: 2,703 reviews
+caught 254 failures, and about 620 of those reviews were of a company that failed within a year, so many are repeats.
+
+- **Rest after a review.** Alert systems suppress repeats for a set time after an alert (Sun et al., arXiv 2609.34473). Here
+  a company that was reviewed is left out on the next three scoring dates and the next company takes its place, so each
+  company is reviewed at most about once a year. Three dates follows from the measure: a review counts for 12 months. The
+  number of reviews per date is unchanged. It helps if the 95% interval of the difference in failures caught lies above zero and
+  the difference is positive in 2015-2018 and 2019-2022. Because the measure gives no credit for a second look, a
+  gain is likely by construction. So the price is shown too: how long before a failure the last review was. Resting
+  for one or two dates, and an early return when the risk has doubled, are reported and decide nothing.
+- **Reasons against the rest of the list.** The top reasons now compare a company with the model's average, so they are
+  nearly the same for all. Merrick and Taly (arXiv 1909.08128) advise choosing the comparison group on purpose. A second set
+  subtracts the average of the companies listed on the same date and names what sets a company apart. It is kept beside the first
+  if the most common set of three covers a smaller share of listings. The red flags on file are listed as facts.
+- **Loan size.** Altman, Haldeman and Narayanan (1977, quoted in Weiss 1996) put the cost of a missed failure at 70% of the
+  amount lent. The break-even is also stated as a loan size: reviews / 0.70, in review costs. Their ratio of 35 to 1 is not
+  comparable with ours, because its other side is a loan not made (2%), not a review.
+
+**2026-12-23: result of the two improvements.** With the same 2,703 reviews, resting a reviewed company for three dates catches
+59.7% of failures against 48.8% (+10.9 points, 7.6 to 14.4); +13.6 (9.2 to 17.9) in 2015-2018 and +3.1 (-3.0 to 9.2) in
+2019-2022. By the rule it helps, but the later gain is small and uncertain, and failures with a review in their last 180
+days fall from 228 to 163. Resting for one date, which was for reporting only, gives +6.5 (3.9 to 9.1) with 240 such failures.
+Not adopted: Avinash decides. Reasons against the rest of the list: 297 different sets instead of 45, and the most common
+covers 12.5% of listings instead of 52.3%, so they are kept beside the first. Loan size: 42 review costs (33 to 59), counting
+each failure once.
+
+**2026-12-23: could the 2025 dates confirm the rest of one date?** Avinash asked for that test. Before scoring anything after
+2024, its power was checked on 2015-2022 only (`reports/policy/rest.md`). Of 29 runs of three dates in a row, one gave an
+interval above zero and 16 caught more failures. With seven dates (April 2025 to August 2026) it is 5 of 25 and 20 of 25. A test on
+three dates would almost surely be inconclusive and would use up unseen data, so it was not run. No date after 2024 has been
+scored, and the main list is unchanged.
+
+**2026-12-23: the entry above was wrong about the power.** It judged each stretch with a rest list already under way, so companies
+reviewed just before the stretch counted as missed by the rest list only. When both lists start without earlier reviews, 30%
+of three-date runs and 73% of seven-date runs in 2015-2022 give an interval above zero. `reports/policy/rest.md` is corrected.
+
+**2026-12-23: one test of the rest rule on unseen dates, written before any of them is scored.** Asked for by Avinash.
+
+- **Rule tested:** a company reviewed on one scoring date is left out on the next. It was picked on 2015-2022 after the results
+  were seen, so only new dates can confirm it. The model, its settings, the 2% capacity and the reviews per date do not change.
+- **Dates:** the seven from 7 April 2025 to 21 August 2026. None has been scored before. They are used once: the code refuses a
+  second run, and the scores may not choose anything else later.
+- **Scores:** the main model, refitted at each date on windows closed by then, as in the rolling test. That includes 2023-2024 rows
+  for training, as in the final test. BF Borgers clients are left out from 2023 on. Prices come from the same SEC files, to
+  August 2026. The rehearsal on 2021-2022 gave the stored scores exactly.
+- **Start:** both lists start without earlier reviews, as if the policy began in April 2025. The 2023-2024 lists are not used.
+- **Failures:** first bankruptcies or defaults up to 30 September 2026, the last day the filings were read, within 365 days after a
+  test date. The windows of the last four dates are unfinished. Both lists are judged on the same failures, so this lowers the
+  count but favours neither. Failures within reach of a finished window are also shown apart, deciding nothing.
+- **Pass rule:** the rule works if the 95% interval of the difference in the share of failures caught (rest minus main list; whole
+  companies resampled 2,000 times) lies above zero. If it includes zero, the rule is not confirmed and stays unadopted. If it
+  lies below zero, the rule is rejected.
+- **If it works:** the rest list is recorded as the recommended review policy. The results of module 6 stay those of the main list.
+- **What a pass does not show:** the measure gives no credit for a second look, so the test cannot say what is lost by skipping one.
+- **Known gap in the labels, found while checking coverage:** Item 2.04 filings made after a company's forced delisting were never read,
+  so the main label can miss a default there. It concerns about 10 companies in 2025-2026 and exists in every year. The labels are
+  not changed now; both lists are judged on the same ones.
+
+**2026-12-23: result of the test on unseen dates, run once.** 67 failures, 516 reviews for each list. Rest for one date catches 32
+(47.8%), the main list 28 (41.8%): +6.0 points (1.3 to 12.3). By the pass rule it works, and it is the recommended review policy.
+63 of the 67 failures are within reach of a finished window (29 against 25 caught).
+
+- **The evidence is thin.** The gain is four companies caught only with the rest and none only without it. An exact sign test,
+  not planned and added after the result, gives p = 0.125, so four companies alone would not be convincing. The resampled
+  interval clears zero easily when no company is lost. The size of the gain matches 2015-2022 (+6.5).
+- Failures reviewed in their last 180 days: 30 with the rest, 28 without.
