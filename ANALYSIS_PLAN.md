@@ -552,3 +552,37 @@ of three-date runs and 73% of seven-date runs in 2015-2022 give an interval abov
   not planned and added after the result, gives p = 0.125, so four companies alone would not be convincing. The resampled
   interval clears zero easily when no company is lost. The size of the gain matches 2015-2022 (+6.5).
 - Failures reviewed in their last 180 days: 30 with the rest, 28 without.
+
+**2026-12-23: how module 8 is measured, written before any outcome after the ban is examined.** The code was built and checked on
+2022 and 2023 only, years that end before the ban. This part stays descriptive, as planned.
+
+- **Clients:** the 113 companies in the universe on 7 April 2024 whose latest audit report, among Form APs filed before 3 May 2024,
+  was signed by firm 5041 (114 in the first count; the panel has been rebuilt since). Companies already deregistered or gone are
+  out.
+- **Comparison companies:** smaller filers whose latest audit report came from a firm with at most 300 issuers that signed for no BF
+  Borgers client after the ban, and that never had BF Borgers as auditor. 612 in 2024.
+- **Matching:** each client gets the three closest comparison companies in log assets within its Fama-French industry, reused if
+  needed. 100 clients have assets on file. Clients are far smaller than other companies, so an unmatched gap would mostly show size.
+- **Year:** the 365 days after 3 May. 2022 and 2023 are measured the same way, each with the clients and firms of that day. Nothing
+  filed after a year's end counts for that year, so 2024 is not favoured or harmed by being recent.
+- **Late:** a 10-K or 10-Q that fell due was not filed within 30 days of its due date (45 days after a quarter, 90 after a fiscal
+  year). A report never filed counts as late.
+- **Stopped filing ("going dark" above):** no 10-K or 10-Q in the year, or a Form 15 or revocation, without a merger. The wait of 12
+  months after a missed due date in the labels is not used, because older years would have had longer to resume.
+- **How unusual:** every comparison firm with at least five clients (36 in 2024) is taken in turn as the banned one. The main p-value
+  ranks the gap over its standard error, since a gap from few clients is noisier; the plain gap is shown too. The gaps of the two
+  ordinary years are shown beside it. With 36 firms the smallest possible p is 0.03.
+- **Scores:** the final test left the clients out, so they have no 2023-2024 score. The same model, trained on the same rows without
+  them, now scores them. Every other company must get its stored score. No capture rate is computed and nothing is chosen, so the
+  final test is not repeated. Dates after 2024 are not used.
+- **A warning about the scores:** the ban forced every client to change auditor, which can raise two red flags by itself. A rise in
+  score is therefore not evidence of worse health. The flags are shown.
+- **Also shown, added today:** how many clients had a report from a new auditor within a year, first bankruptcies and defaults, and
+  two checks (five matches; only companies on time the year before).
+
+**2026-12-23: result of module 8, descriptive** (`docs/shock.md`). In the year after the ban 63.2% of matched clients had a report more
+than 30 days late, against 43.7% of matched companies: +19.5 points (8.1 to 30.7), p 0.05 by pretend bans. 25.0% stopped filing,
+against 15.3%: +9.7 (1.7 to 18.7), p 0.05. Neither gap existed in 2022 or 2023. Scores and the review list hardly moved.
+
+- **Two changes after the first run.** A pretend ban with no gap at all was dropped from the scaled ranking; it now counts as not
+  extreme (stopped filing, p from 0.06 to 0.05). The on-time check was repeated for the ordinary years.

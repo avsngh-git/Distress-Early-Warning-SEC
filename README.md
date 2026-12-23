@@ -50,6 +50,19 @@ listing, 36.2% had failed after five years. More in [the survival report](report
 - **Skip a company for one date after its review.** The free places go to other companies. On seven dates from April 2025 to August 2026, never scored
   before, this caught 47.8% of 67 failures instead of 41.8% (+6.0 points, 1.3 to 12.3). Only four companies make that difference.
 
+### When an audit firm is banned
+
+On 3 May 2024 the SEC barred the audit firm BF Borgers. In the year after, its clients filed late and stopped filing more often than
+companies of similar size and industry with other small audit firms. In 2022 and 2023 there was no clear gap.
+
+| Year after 3 May 2024 | Clients | Similar companies | Gap in points (95% interval) |
+|---|---|---|---|
+| A report more than 30 days late | 63.2% | 43.7% | +19.5 (8.1 to 30.7) |
+| Stopped filing | 25.0% | 15.3% | +9.7 (1.7 to 18.7) |
+
+This does not prove that the ban caused the gap: only 113 clients could be studied, and a new auditor had to redo work first. Their risk
+scores hardly moved. More in [`docs/shock.md`](docs/shock.md).
+
 ## How it works
 
 1. **What was known on the day.** Each company is described using only filings the SEC had accepted before the scoring date: 7 April, 22 May,
@@ -85,7 +98,7 @@ make survival                 # the two charts above
 make test
 ```
 
-Run the `python` line inside the `distress-ew` environment. `make policy` also needs the stored final-test scores, which are not in the repository.
+Run the `python` line inside the `distress-ew` environment. `make policy` and `make shock` also need the stored final-test scores, which are not in the repository.
 
 ## Find your way around
 
@@ -94,11 +107,11 @@ Run the `python` line inside the `distress-ew` environment. `make policy` also n
 | [`docs/brief.md`](docs/brief.md) | The decision this supports, in one page. Written before there were results |
 | [`docs/models.md`](docs/models.md) | Models, experiments that did and did not help, and the final test |
 | [`docs/policy.md`](docs/policy.md) | Break-even costs, reasons for each name, and the resting rule |
+| [`docs/shock.md`](docs/shock.md) | Clients of BF Borgers after the ban |
 | [`docs/labels.md`](docs/labels.md), [`docs/panel.md`](docs/panel.md) | How failures and company data are built |
 | [`docs/method_sources.md`](docs/method_sources.md) | Published source for each method |
 | [`reports/validation/`](reports/validation) | Full result tables |
 
-Code is in `src/`, the data models in `dbt/`, early exploration in `notebooks/`. Still to come: what happened to clients of BF Borgers, the audit firm the SEC
-barred in May 2024, and a project website.
+Code is in `src/`, the data models in `dbt/`, early exploration in `notebooks/`. Still to come: a project website.
 
 Licensed under [Apache 2.0](LICENSE).
