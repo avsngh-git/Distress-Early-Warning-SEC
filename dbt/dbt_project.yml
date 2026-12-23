@@ -1,0 +1,30 @@
+name: distress_panel
+version: "1.0.0"
+config-version: 2
+profile: distress_panel
+
+# Run through `make panel` (src/panel/run.py), which passes the `panel` section of
+# config.yaml as vars. Nothing here hard-codes a date or threshold.
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets: ["target"]
+
+seeds:
+  distress_panel:
+    tag_map:
+      +column_types: {item: varchar, tag: varchar, rank: integer, period_type: varchar}
+    ff12_sic:
+      +column_types: {ff12: integer, ff12_name: varchar, sic_low: integer, sic_high: integer}
+
+models:
+  distress_panel:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: table
+    marts:
+      +materialized: external

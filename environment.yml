@@ -1,0 +1,10 @@
+# Conda environment for this project. Python packages are pinned in requirements.txt.
+# Create or update: make setup
+name: distress-ew
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14
+  - pip
+  - pip:
+      - -r requirements.txt

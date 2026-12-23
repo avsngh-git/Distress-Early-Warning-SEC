@@ -1,0 +1,29 @@
+version: 2
+
+sources:
+  - name: staged
+    description: Typed Parquet tables built by `make data`. See docs/data_dictionary.md.
+    meta:
+      external_location: "{{ env_var('PROJECT_ROOT') }}/data/staged/{name}.parquet"
+    tables:
+      - name: fsds_sub
+        meta:
+          external_location: "{{ env_var('PROJECT_ROOT') }}/data/staged/fsds_sub/*.parquet"
+      - name: fsds_num
+        meta:
+          external_location: "{{ env_var('PROJECT_ROOT') }}/data/staged/fsds_num/*.parquet"
+      - name: edgar_index
+      - name: submissions_filings
+
+  - name: labels
+    description: >
+      Tables built by `python -m src.labels.prepare` from the downloaded filing texts and the
+      readings in labels/. See docs/labels.md.
+    meta:
+      external_location: "{{ env_var('PROJECT_ROOT') }}/data/marts/labels/{name}.parquet"
+    tables:
+      - name: form25
+      - name: item401
+      - name: bankruptcy
+      - name: item204
+      - name: going_concern
