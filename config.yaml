@@ -103,6 +103,21 @@ policy:
   confirm: {first: 2025-04-07, last: 2026-08-21}
   rest_capacities: [0.01, 0.015, 0.02, 0.03, 0.05]
 
+shock:
+  # The year after 3 May: 2024 is the BF Borgers ban, the other two are ordinary years.
+  years: [2022, 2023, 2024]
+  cut_day: "05-03"
+  # The scoring date just before it.
+  before: "04-07"
+  # A small audit firm signs for at most this many issuers.
+  largest_firm: 300
+  # Comparison companies per client, closest in assets within the industry.
+  neighbours: 3
+  # A report this many days after its due date is late.
+  late_days: 30
+  # Pretend bans use comparison firms with at least this many clients.
+  fewest_clients: 5
+
 prices:
   # SEC fails-to-deliver files, half-months. The end stays before the vault's first scoring date.
   page: https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data
