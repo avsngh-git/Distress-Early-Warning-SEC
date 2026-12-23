@@ -1,6 +1,7 @@
 """Download the SEC fails-to-deliver files, which carry closing prices. Resumable.
 
-Usage: python -m src.prices.fetch [vault_last]   Output: data/raw/fails/*.zip, manifests/fails.csv
+Usage: python -m src.prices.fetch [vault_last | confirm_last]
+Output: data/raw/fails/*.zip, manifests/fails.csv
 """
 
 import re
