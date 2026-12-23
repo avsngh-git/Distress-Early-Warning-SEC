@@ -5,7 +5,8 @@ the issuer name is also alike. Failing that it is matched by issuer name (curren
 both sides abbreviated the same way). Every other security with the same six-character CUSIP issuer
 code follows it. A ticker or name that fits two companies is not used. Preferred shares, warrants,
 rights and notes are dropped.
-Usage: python -m src.prices.match [vault_last]   Output: data/marts/prices/prices[_vault].parquet
+Usage: python -m src.prices.match [vault_last | confirm_last]
+Output: data/marts/prices/prices[_vault | _confirm].parquet
 """
 
 import re
@@ -21,6 +22,7 @@ from src.ingest.common import RAW, ROOT, STAGED, load_config
 PANEL = ROOT / "data" / "marts" / "panel" / "panel.parquet"
 OUT = ROOT / "data" / "marts" / "prices" / "prices.parquet"
 VAULT = OUT.with_name("prices_vault.parquet")  # through 2024, for the final test only
+CONFIRM = OUT.with_name("prices_confirm.parquet")  # through August 2026, for the rest rule only
 LONGEST = 30  # descriptions are cut at this length
 NEAR = pd.Timedelta(days=400)  # a ticker counts this long before and after its filings
 MIN_PREFIX = 10  # letters a cut name needs before it may match by its beginning
@@ -197,7 +199,7 @@ def match(securities: pd.DataFrame, names: pd.DataFrame,
 def main(last: str = "last") -> None:
     con = duckdb.connect()
     d = read_files(load_config()["prices"][last])
-    out = OUT if last == "last" else VAULT
+    out = {"last": OUT, "vault_last": VAULT, "confirm_last": CONFIRM}[last]
     securities = d[["cusip", "description"]].drop_duplicates()
     bad = securities["description"].str.contains(NOT_COMMON)
     securities = securities[~securities["cusip"].isin(securities.loc[bad, "cusip"])]
