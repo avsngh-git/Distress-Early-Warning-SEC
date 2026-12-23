@@ -73,50 +73,50 @@ event within 12 months of being listed.
 
 ## The 20 largest misses
 
-| Company | Assets ($m) | Best rank | Type | Verdict |
+| No. | Assets ($m) | Best rank | Type | Verdict |
 | --- | ---: | ---: | ---: | ---: |
-| PG&E CORP | 71,385 | 36.6% | bankruptcy | own |
-| FIRSTENERGY CORP | 43,649 | 3.5% | bankruptcy | subsidiary only |
-| NRG ENERGY, INC. | 31,491 | 5.4% | bankruptcy | subsidiary only |
-| HERTZ GLOBAL HOLDINGS, INC | 25,541 | 47.4% | bankruptcy | own |
-| WINDSTREAM SERVICES, LLC | 12,904 | 26.1% | bankruptcy | own |
-| IHEARTCOMMUNICATIONS, INC. | 12,257 | 7.3% | bankruptcy | own |
-| IHEARTMEDIA CAPITAL I, LLC | 12,257 | 14.0% | bankruptcy | own |
-| IHEARTMEDIA, INC. | 12,257 | 14.0% | bankruptcy | own |
-| WINDSTREAM HOLDINGS, INC. | 10,710 | 3.4% | bankruptcy | own |
-| ALPHA NATURAL RESOURCES, INC. | 10,169 | 3.6% | bankruptcy | own |
-| RITE AID CORP | 8,367 | 2.6% | bankruptcy | own |
-| WHITING PETROLEUM CORP | 7,775 | 38.9% | bankruptcy | own |
-| OASIS PETROLEUM INC. | 7,646 | 16.8% | default |  |
-| CALIFORNIA RESOURCES CORP | 6,958 | 7.2% | bankruptcy | own |
-| AVAYA INC | 6,462 | 11.8% | bankruptcy | own |
-| AVAYA HOLDINGS CORP. | 5,985 | 7.5% | bankruptcy | own |
-| ARCH COAL INC | 5,848 | 2.3% | bankruptcy | own |
-| DIAMOND OFFSHORE DRILLING, INC. | 5,834 | 9.7% | bankruptcy | own |
-| BED BATH & BEYOND INC | 5,657 | 2.1% | default |  |
-| CLEAR CHANNEL OUTDOOR HOLDINGS, INC. | 5,580 | 39.0% | bankruptcy | parent or affiliate |
+| 1 | 71,385 | 36.6% | bankruptcy | own |
+| 2 | 43,649 | 3.5% | bankruptcy | subsidiary only |
+| 3 | 31,491 | 5.4% | bankruptcy | subsidiary only |
+| 4 | 25,541 | 47.4% | bankruptcy | own |
+| 5 | 12,904 | 26.1% | bankruptcy | own |
+| 6 | 12,257 | 7.3% | bankruptcy | own |
+| 7 | 12,257 | 14.0% | bankruptcy | own |
+| 8 | 12,257 | 14.0% | bankruptcy | own |
+| 9 | 10,710 | 3.4% | bankruptcy | own |
+| 10 | 10,169 | 3.6% | bankruptcy | own |
+| 11 | 8,367 | 2.6% | bankruptcy | own |
+| 12 | 7,775 | 38.9% | bankruptcy | own |
+| 13 | 7,646 | 16.8% | default |  |
+| 14 | 6,958 | 7.2% | bankruptcy | own |
+| 15 | 6,462 | 11.8% | bankruptcy | own |
+| 16 | 5,985 | 7.5% | bankruptcy | own |
+| 17 | 5,848 | 2.3% | bankruptcy | own |
+| 18 | 5,834 | 9.7% | bankruptcy | own |
+| 19 | 5,657 | 2.1% | default |  |
+| 20 | 5,580 | 39.0% | bankruptcy | parent or affiliate |
 
 ## The 20 highest-scored false alarms
 
-| Company | Date | Within three years |
+| No. | Date | Within three years |
 | --- | ---: | ---: |
-| US ENERGY CORP | 2016-11-21 | Still filing |
-| ERIN ENERGY CORP. | 2016-05-22 | Bankruptcy or default in years 2 to 3 |
-| BREF HR, LLC | 2015-04-07 | Went dark |
-| LRI HOLDINGS, INC. | 2016-04-07 | Went dark |
-| GASTAR EXPLORATION INC. | 2016-11-21 | Bankruptcy or default in years 2 to 3 |
-| EXCO RESOURCES INC | 2016-08-21 | Bankruptcy or default in years 2 to 3 |
-| NORTHERN OIL & GAS, INC. | 2017-04-07 | Still filing |
-| RESOLUTE ENERGY CORP | 2016-08-21 | Merged |
-| TRANSATLANTIC PETROLEUM LTD. | 2016-08-21 | Still filing |
-| BLUE DOLPHIN ENERGY CO | 2017-08-21 | Still filing |
-| SOUTHCROSS ENERGY PARTNERS, L.P. | 2019-08-21 | Went dark |
-| LATITUDE 360, INC. | 2016-04-07 | Went dark |
-| HARVEST NATURAL RESOURCES, INC. | 2016-11-21 | Went dark |
-| ENERJEX RESOURCES, INC. | 2017-08-21 | Still filing |
-| DENBURY RESOURCES INC | 2016-08-21 | Still filing |
-| ACCRETIVE HEALTH, INC. | 2015-11-21 | Still filing |
-| EP ENERGY CORP | 2016-11-21 | Bankruptcy or default in years 2 to 3 |
-| CHESAPEAKE ENERGY CORP | 2017-04-07 | Still filing |
-| WILLBROS GROUP, INC.NEW | 2018-05-22 | Merged |
-| ECO-STIM ENERGY SOLUTIONS, INC. | 2019-04-07 | Went dark |
+| 1 | 2016-11-21 | Still filing |
+| 2 | 2016-05-22 | Bankruptcy or default in years 2 to 3 |
+| 3 | 2015-04-07 | Went dark |
+| 4 | 2016-04-07 | Went dark |
+| 5 | 2016-11-21 | Bankruptcy or default in years 2 to 3 |
+| 6 | 2016-08-21 | Bankruptcy or default in years 2 to 3 |
+| 7 | 2017-04-07 | Still filing |
+| 8 | 2016-08-21 | Merged |
+| 9 | 2016-08-21 | Still filing |
+| 10 | 2017-08-21 | Still filing |
+| 11 | 2019-08-21 | Went dark |
+| 12 | 2016-04-07 | Went dark |
+| 13 | 2016-11-21 | Went dark |
+| 14 | 2017-08-21 | Still filing |
+| 15 | 2016-08-21 | Still filing |
+| 16 | 2015-11-21 | Still filing |
+| 17 | 2016-11-21 | Bankruptcy or default in years 2 to 3 |
+| 18 | 2017-04-07 | Still filing |
+| 19 | 2018-05-22 | Merged |
+| 20 | 2019-04-07 | Went dark |

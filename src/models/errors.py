@@ -135,15 +135,14 @@ event within 12 months of being listed.
 
 ## The 20 largest misses
 
-{table(["Company", "Assets ($m)", "Best rank", "Type"],
-       [(r.name_, f"{r.assets / 1e6:,.0f}", pct(r.rank_), r.first_main_type)
-        for r in big.rename(columns={"name": "name_", "rank": "rank_"}).itertuples()])}
+{table(["No.", "Assets ($m)", "Best rank", "Type"],
+       [(i, f"{r.assets / 1e6:,.0f}", pct(r.rank_), r.first_main_type)
+        for i, r in enumerate(big.rename(columns={"rank": "rank_"}).itertuples(), 1)])}
 
 ## The 20 highest-scored false alarms
 
-{table(["Company", "Date", "Within three years"],
-       [(r.name_, f"{r.scoring_date:%Y-%m-%d}", r.fate)
-        for r in top.rename(columns={"name": "name_"}).itertuples()])}
+{table(["No.", "Date", "Within three years"],
+       [(i, f"{r.scoring_date:%Y-%m-%d}", r.fate) for i, r in enumerate(top.itertuples(), 1)])}
 """
     OUT.write_text(text)
     print(text)
