@@ -54,50 +54,50 @@ event within 12 months of being listed.
 
 ## The 20 largest misses
 
-| Company | Assets ($m) | Best rank | Type |
+| No. | Assets ($m) | Best rank | Type |
 | --- | ---: | ---: | ---: |
-| PG&E CORP | 71,385 | 44.6% | bankruptcy |
-| HERTZ GLOBAL HOLDINGS, INC | 25,842 | 48.9% | bankruptcy |
-| WINDSTREAM SERVICES, LLC | 12,904 | 27.4% | bankruptcy |
-| IHEARTMEDIA CAPITAL I, LLC | 12,257 | 17.6% | bankruptcy |
-| IHEARTMEDIA, INC. | 12,257 | 17.7% | bankruptcy |
-| IHEARTCOMMUNICATIONS, INC. | 12,257 | 10.5% | bankruptcy |
-| WINDSTREAM HOLDINGS, INC. | 10,840 | 2.6% | bankruptcy |
-| ALPHA NATURAL RESOURCES, INC. | 10,736 | 5.8% | bankruptcy |
-| RITE AID CORP | 8,367 | 2.6% | bankruptcy |
-| J C PENNEY CO INC | 8,260 | 7.3% | bankruptcy |
-| WHITING PETROLEUM CORP | 7,775 | 31.3% | bankruptcy |
-| OASIS PETROLEUM INC. | 7,646 | 13.4% | default |
-| CALIFORNIA RESOURCES CORP | 6,958 | 9.3% | bankruptcy |
-| TOYS R US INC | 6,924 | 25.2% | bankruptcy |
-| AVAYA INC | 6,462 | 11.5% | bankruptcy |
-| AVAYA HOLDINGS CORP. | 5,985 | 11.2% | bankruptcy |
-| ARCH COAL INC | 5,848 | 2.2% | bankruptcy |
-| DIAMOND OFFSHORE DRILLING, INC. | 5,834 | 10.3% | bankruptcy |
-| LIBERTY TRIPADVISOR HOLDINGS, INC. | 5,224 | 53.6% | default |
-| WALTER ENERGY, INC. | 5,202 | 2.2% | bankruptcy |
+| 1 | 71,385 | 44.6% | bankruptcy |
+| 2 | 25,842 | 48.9% | bankruptcy |
+| 3 | 12,904 | 27.4% | bankruptcy |
+| 4 | 12,257 | 17.6% | bankruptcy |
+| 5 | 12,257 | 17.7% | bankruptcy |
+| 6 | 12,257 | 10.5% | bankruptcy |
+| 7 | 10,840 | 2.6% | bankruptcy |
+| 8 | 10,736 | 5.8% | bankruptcy |
+| 9 | 8,367 | 2.6% | bankruptcy |
+| 10 | 8,260 | 7.3% | bankruptcy |
+| 11 | 7,775 | 31.3% | bankruptcy |
+| 12 | 7,646 | 13.4% | default |
+| 13 | 6,958 | 9.3% | bankruptcy |
+| 14 | 6,924 | 25.2% | bankruptcy |
+| 15 | 6,462 | 11.5% | bankruptcy |
+| 16 | 5,985 | 11.2% | bankruptcy |
+| 17 | 5,848 | 2.2% | bankruptcy |
+| 18 | 5,834 | 10.3% | bankruptcy |
+| 19 | 5,224 | 53.6% | default |
+| 20 | 5,202 | 2.2% | bankruptcy |
 
 ## The 20 highest-scored false alarms
 
-| Company | Date | Within three years |
+| No. | Date | Within three years |
 | --- | ---: | ---: |
-| ERIN ENERGY CORP. | 2017-04-07 | Bankruptcy or default in years 2 to 3 |
-| ATLAS ENERGY GROUP, LLC | 2017-04-07 | Went dark |
-| GASTAR EXPLORATION INC. | 2016-11-21 | Bankruptcy or default in years 2 to 3 |
-| EXCO RESOURCES INC | 2016-11-21 | Bankruptcy or default in years 2 to 3 |
-| LRI HOLDINGS, INC. | 2016-04-07 | Went dark |
-| WILLBROS GROUP, INC.NEW | 2018-05-22 | Merged |
-| CHESAPEAKE ENERGY CORP | 2017-04-07 | Still filing |
-| BREF HR, LLC | 2015-04-07 | Went dark |
-| US ENERGY CORP | 2016-11-21 | Still filing |
-| LATITUDE 360, INC. | 2016-04-07 | Went dark |
-| BABCOCK & WILCOX ENTERPRISES, INC. | 2019-05-22 | Still filing |
-| PETROQUEST ENERGY INC | 2017-04-07 | Bankruptcy or default in years 2 to 3 |
-| TRANSATLANTIC PETROLEUM LTD. | 2016-08-21 | Still filing |
-| NORTHERN OIL & GAS, INC. | 2017-04-07 | Still filing |
-| DENBURY RESOURCES INC | 2016-11-21 | Still filing |
-| BLUE DOLPHIN ENERGY CO | 2017-08-21 | Still filing |
-| EP ENERGY CORP | 2016-11-21 | Bankruptcy or default in years 2 to 3 |
-| HARVEST NATURAL RESOURCES, INC. | 2016-11-21 | Went dark |
-| RESOLUTE ENERGY CORP | 2016-11-21 | Merged |
-| COMSTOCK RESOURCES INC | 2016-11-21 | Still filing |
+| 1 | 2017-04-07 | Bankruptcy or default in years 2 to 3 |
+| 2 | 2017-04-07 | Went dark |
+| 3 | 2016-11-21 | Bankruptcy or default in years 2 to 3 |
+| 4 | 2016-11-21 | Bankruptcy or default in years 2 to 3 |
+| 5 | 2016-04-07 | Went dark |
+| 6 | 2018-05-22 | Merged |
+| 7 | 2017-04-07 | Still filing |
+| 8 | 2015-04-07 | Went dark |
+| 9 | 2016-11-21 | Still filing |
+| 10 | 2016-04-07 | Went dark |
+| 11 | 2019-05-22 | Still filing |
+| 12 | 2017-04-07 | Bankruptcy or default in years 2 to 3 |
+| 13 | 2016-08-21 | Still filing |
+| 14 | 2017-04-07 | Still filing |
+| 15 | 2016-11-21 | Still filing |
+| 16 | 2017-08-21 | Still filing |
+| 17 | 2016-11-21 | Bankruptcy or default in years 2 to 3 |
+| 18 | 2016-11-21 | Went dark |
+| 19 | 2016-11-21 | Merged |
+| 20 | 2016-11-21 | Still filing |
