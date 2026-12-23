@@ -4,10 +4,12 @@ Writes to data/marts/labels/:
 - form25.parquet          every Form 25-NSE: issuer, security, rule paragraph
 - item401.parquet         every Item 4.01 8-K: resignation, dismissal, firm merger or unclear
 - going_concern.parquet   every original 10-K the full-text search found, with the rule's verdict
+- bankruptcy.parquet      every bankruptcy filing that was read, with its verdict
+- bankruptcy_queue.parquet  Item 1.03 filings still to be read (absent when none are left)
 - item204.parquet         every Item 2.04 8-K, with its reading (verdict, reason) if read
 - item204_queue.parquet   Item 2.04 filings still to be read, and reading files for them
 
-Usage: python -m src.labels.prepare [form25|item401|going_concern|item204 ...]  (default: all)
+Usage: python -m src.labels.prepare [form25|item401|going_concern|bankruptcy|item204 ...]
 """
 
 import sys
@@ -21,8 +23,11 @@ from src.ingest.common import RAW, ROOT, STAGED
 from src.labels import form25, item204, texts
 
 OUT = ROOT / "data" / "marts" / "labels"
+PANEL = ROOT / "data" / "marts" / "panel" / "panel.parquet"
 READINGS = ROOT / "labels" / "item204_readings.csv"
 REREADINGS = ROOT / "labels" / "item204_rereadings.csv"
+BANKRUPTCY_READINGS = ROOT / "labels" / "bankruptcy_readings.csv"
+CONFIRMED = ("own", "main")  # verdicts that make a filing the company's own bankruptcy
 BATCH = 40  # excerpts per reading file
 
 
@@ -100,6 +105,57 @@ def read_verdicts() -> pd.DataFrame:
             .reset_index(drop=True))
 
 
+def universe(c) -> pd.Series:
+    """Companies in the panel universe on at least one scoring date: only they need readings."""
+    return c.execute(f"SELECT DISTINCT cik FROM '{PANEL}' WHERE in_universe").df()["cik"]
+
+
+def unread_first(f: pd.DataFrame, stop: tuple[str, ...]) -> pd.DataFrame:
+    """The next filing to read for each company: its earliest unread one, unless an earlier
+    filing already has a verdict in `stop`. Later filings are read only when needed."""
+    queue = []
+    for _, g in f.sort_values(["cik", "filing_date", "accession"]).groupby("cik"):
+        for row in g.itertuples(index=False):
+            if row.verdict in stop:
+                break
+            if pd.isna(row.verdict):
+                queue.append(row)
+                break
+    return pd.DataFrame(queue, columns=f.columns)
+
+
+def build_bankruptcy(c) -> None:
+    """Join the readings to their filings, and list the Item 1.03 filings still unread.
+
+    An Item 1.03 can report the bankruptcy of a subsidiary, a parent or a sponsor, or none at
+    all, so only a filing read as the company's own (or its main operating business's)
+    bankruptcy becomes a distress event. The event is dated by its 8-K, filed within days. A
+    bankruptcy found by search may first appear in a much later report, so it is dated by the
+    petition instead.
+    """
+    read = pd.read_csv(BANKRUPTCY_READINGS, parse_dates=["petition_date"])
+    if read.duplicated(["cik", "accession"]).any():
+        raise ValueError(f"{BANKRUPTCY_READINGS.name}: a filing has two verdicts")
+    c.register("readings", read)
+    f = c.execute(f"""
+        SELECT DISTINCT f.cik, f.accession, f.form, f.filing_date, f.items,
+               r.verdict, r.found_by, coalesce(r.petition_date, f.filing_date) AS event_date
+        FROM '{STAGED}/submissions_filings.parquet' f JOIN readings r USING (cik, accession)
+    """).df()
+    if len(f) != len(read):
+        raise ValueError(f"{len(read) - len(f)} bankruptcy readings match no filing")
+    f.to_parquet(OUT / "bankruptcy.parquet", index=False)
+    downloaded = [p.stem for p in (RAW / "item103").iterdir()]
+    todo = filings(c, downloaded).merge(read, on=["cik", "accession"], how="left")
+    queue = unread_first(todo[todo["cik"].isin(universe(c))], CONFIRMED)
+    path = OUT / "bankruptcy_queue.parquet"
+    path.unlink(missing_ok=True)
+    if len(queue):
+        queue.to_parquet(path, index=False)
+    print(f"bankruptcy: {len(f)} filings read, {f['verdict'].isin(CONFIRMED).sum()} confirmed, "
+          f"{len(queue)} companies with an Item 1.03 still to read\n{f['verdict'].value_counts()}")
+
+
 def build_item204_reread(c) -> None:
     """Longer excerpts for first readings that saw no trigger in the 2.04 excerpt."""
     first = pd.read_csv(READINGS, dtype=str)
@@ -120,10 +176,9 @@ def build_item204_reread(c) -> None:
 def build_item204(c) -> None:
     """Queue the Item 2.04 filings whose reading can still change a label.
 
-    A filing filed with Item 1.03 is a bankruptcy and is not read. Otherwise a filing needs
-    a reading if it comes before the company's first bankruptcy or forced delisting and
-    before any Item 2.04 already read as distress. Reading goes in rounds: the earliest
-    unread filing of each company first, so later filings are read only when needed.
+    A filing needs a reading if it comes before the company's first confirmed bankruptcy
+    (`bankruptcy` step) or forced delisting and before any Item 2.04 already read as
+    distress. Reading goes in rounds, the earliest unread filing of each company first.
     """
     files = {p.stem: p for p in (RAW / "item204").iterdir()}
     f = filings(c, list(files))
@@ -131,11 +186,8 @@ def build_item204(c) -> None:
     f25 = pd.read_parquet(OUT / "form25.parquet")
     forced = (f25[(f25["rule"] == "(b)") & f25["is_common"]]
               .groupby("issuer_cik")["filed"].min())
-    bankrupt = c.execute(f"""
-        SELECT cik, min(filing_date) AS d FROM '{STAGED}/submissions_filings.parquet'
-        WHERE form = '8-K' AND items LIKE '%1.03%'
-          AND accession IN (SELECT accession FROM '{STAGED}/edgar_index.parquet')
-        GROUP BY cik""").df().set_index("cik")["d"]
+    own = pd.read_parquet(OUT / "bankruptcy.parquet")
+    bankrupt = own[own["verdict"].isin(CONFIRMED)].groupby("cik")["filing_date"].min()
     f["reading_id"] = f["accession"].map(item204.reading_id)
     # Every Item 2.04 8-K with its reading (if any), for the dbt label models.
     read = read_verdicts().set_index("reading_id")
@@ -143,25 +195,15 @@ def build_item204(c) -> None:
               reason=f["reading_id"].map(read["reason"]))
      [["cik", "accession", "filing_date", "items", "reading_id", "verdict", "reason"]]
      .to_parquet(OUT / "item204.parquet", index=False))
+    f = f[f["cik"].isin(universe(c))]
     f["first_known"] = pd.concat([pd.to_datetime(f["cik"].map(bankrupt)),
                                   pd.to_datetime(f["cik"].map(forced))], axis=1).min(axis=1)
-    f = f[~f["items"].str.contains("1.03", regex=False)]
     f = f[f["first_known"].isna() | (pd.to_datetime(f["filing_date"])
                                       < pd.to_datetime(f["first_known"]))]
 
     verdicts = read_verdicts().set_index("reading_id")["verdict"]
     f["verdict"] = f["reading_id"].map(verdicts)
-    f = f.sort_values(["cik", "filing_date", "accession"])
-    # Stop at the first filing read as distress; queue the first unread one after that.
-    queue = []
-    for _, g in f.groupby("cik"):
-        for row in g.itertuples():
-            if row.verdict == "distress":
-                break
-            if pd.isna(row.verdict):
-                queue.append(row)
-                break
-    q = pd.DataFrame(queue)
+    q = unread_first(f, ("distress",))
     if not q.empty:
         q = q.drop_duplicates("accession")
     print(f"item204: {len(f)} candidate filings, {f['verdict'].notna().sum()} read, "
@@ -198,13 +240,15 @@ def write_reading_files(q: pd.DataFrame, folder: Path | None = None,
 def main(steps: list[str]) -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     c = con()
-    steps = steps or ["form25", "item401", "going_concern", "item204"]
+    steps = steps or ["form25", "item401", "going_concern", "bankruptcy", "item204"]
     if "form25" in steps:
         build_form25()
     if "item401" in steps:
         build_item401(c)
     if "going_concern" in steps:
         build_going_concern(c)
+    if "bankruptcy" in steps:
+        build_bankruptcy(c)
     if "item204" in steps:
         build_item204(c)
     if "item204_reread" in steps:
