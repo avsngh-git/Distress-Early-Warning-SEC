@@ -10,7 +10,7 @@ disagree, say so and ask; don't silently pick one.
 
 ## Status
 
-Modules 1 to 7 are done (`docs/models.md`, `docs/policy.md`). Next: **8, BF Borgers shock**. Update this line when a module is done.
+Modules 1 to 8 are done (`docs/models.md`, `docs/policy.md`, `docs/shock.md`). Next: **9, README and Quarto site**. Update this line when a module is done.
 
 Nothing in modules 3-9 starts until modules 1 and 2 are done.
 
@@ -26,7 +26,7 @@ Nothing in modules 3-9 starts until modules 1 and 2 are done.
 | 8 | BF Borgers shock | `make shock` | `src/shock` |
 | 9 | README and Quarto site | `make report` | `site/` |
 
-Only the targets for modules 1, 2 and 4 to 7 exist so far. Each module reads the previous module's Parquet
+Only the targets for modules 1, 2 and 4 to 8 exist so far. Each module reads the previous module's Parquet
 and has its own tests. Dates, thresholds and dataset versions live in `config.yaml`,
 never in code.
 
