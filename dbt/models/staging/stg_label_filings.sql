@@ -1,6 +1,6 @@
 {{ config(tags=['labels']) }}
 -- Every filing in the submissions data whose accession is in the EDGAR index (only those are
--- real, CLAUDE.md). One row per company and accession; `items` lists the 8-K items.
+-- real, docs/data_dictionary.md). One row per company and accession; `items` lists the 8-K items.
 select distinct
     f.cik,
     f.accession,
