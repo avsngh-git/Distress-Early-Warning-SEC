@@ -133,9 +133,9 @@ five inputs: market value, debt, income and cash relative to it, and a simple di
 `make unpriced` writes `reports/validation/unpriced_and_size.md`. With prices alone, only 3.7% of events at
 companies without a price are caught, against 28.0% before. There are three causes:
 
-- Some were listed companies that name matching had missed (Quiksilver, Corinthian, Hertz). Ticker matching
+- Some were listed companies that name matching had missed. Ticker matching
   cut the events without a price from 134 to 107.
-- The rest are mostly private companies with public debt (Toys R Us, J Crew, iHeart subsidiaries), tiny
+- The rest are mostly private companies with public debt, tiny
   companies, and companies whose shares had no failed trade for 90 days.
 - For priced companies the model now has a clear signal, so the score needed to make the 2% list rose from
   about 9% to 13%. Few companies reach that on filings alone.
