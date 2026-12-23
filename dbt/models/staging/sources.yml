@@ -24,5 +24,6 @@ sources:
     tables:
       - name: form25
       - name: item401
+      - name: bankruptcy
       - name: item204
       - name: going_concern

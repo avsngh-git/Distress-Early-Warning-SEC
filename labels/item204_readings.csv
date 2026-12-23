@@ -1353,3 +1353,19 @@ da5e578a4e,not_distress,refinancing,The New Credit Agreement replaces in its ent
 3e326ae439,not_distress,redemption,called for redemption all of their outstanding $600.0 million ... 6.0% senior notes
 1d574afcbb,not_distress,refinancing,completed the sale of $600000000 aggregate principal amount of 4.250% senior notes
 36e2e3e3ad,not_distress,redemption,called for redemption all of their outstanding $600 million ... 5.0% senior notes
+4d15ac1439,distress,bankruptcy_related,results in automatic acceleration of the Company's obligations under such debt instruments
+d0153037e0,not_distress,redemption,amended the conditional notice of redemption
+0d7a555a6d,distress,covenant_breach,not in compliance with the borrowing formulas and certain reporting requirements
+3bb45eb22a,not_distress,nonrecourse_subsidiary,"the bankruptcy and the accelerated notes are a subsidiary group's, not the company's"
+899912f8b1,not_distress,nonrecourse_subsidiary,direct financial obligations of certain of the Debtor Entities
+de18254ccb,not_distress,nonrecourse_subsidiary,did not constitute an event of default that accelerated the payment
+3d763ead4c,not_distress,nonrecourse_subsidiary,direct financial obligations of ApplianceSmart
+cc3be93c5d,not_distress,merger,The completion of the APP Merger ... resulted in a default ... no amounts outstanding
+ff09b30268,distress,bankruptcy_related,an event of default that accelerated the Company's obligations under the following debt instruments
+e3851a1138,distress,notice_of_default,each agreed to forbear from exercising its rights against the Company under the applicable Note
+fa36f7fd49,distress,notice_of_default,received a Notice of Default and Declaration of Early Termination Date
+128f6ba6f1,not_distress,redemption,special mandatory redemption provision
+4044d6fb58,not_distress,refinancing,net proceeds ... will be used to ... redeem
+4501fd4529,not_distress,asset_sale,change of control payment due ... pursuant to the Residual Royalty Agreement
+b9c501076c,distress,covenant_breach,events of default relate to our failure to satisfy certain financial and nonfinancial covenants
+aa2c21ce09,not_distress,refinancing,net proceeds from the offering of the Notes will be used to cause ... to redeem

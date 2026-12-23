@@ -51,11 +51,52 @@ labels:
   merger_days: 90
   # Going dark: no 10-K or 10-Q in this many months after the last one was due.
   going_dark_months: 12
+  # A Form 25 under rule (b) this close to a merger is the merger, not a forced delisting.
+  merger_delisting_days: 14
   # Late filing: a notice more than this many days after the previous one starts a new run.
   late_streak_gap_days: 120
   # EDGAR full-text search pre-screen for going-concern language in 10-Ks.
   going_concern_query: '"substantial doubt"'
   going_concern_forms: ["10-K", "10-KT"]
+
+models:
+  # Rolling tests score these dates; each model trains only on windows closed by the test date.
+  test_first: 2015-04-07
+  test_last: 2022-11-21
+  # Rows from this date on are never loaded until the vault is opened.
+  vault_start: 2023-01-01
+  # The final test (src/models/vault.py) scores dates from vault_start up to this date, once.
+  vault_end: 2025-01-01
+  # Share of the at-risk set reviewed on each scoring date, and the curve around it.
+  capacity: 0.02
+  capacity_curve: [0.005, 0.01, 0.02, 0.03, 0.05, 0.1]
+  # Extra list: the riskiest share of companies below this many dollars of assets.
+  small_assets: 10000000
+  small_capacity: 0.02
+  # Ratios are clipped at these percentiles of the training rows.
+  clip: [0.01, 0.99]
+  bootstrap_draws: 2000
+  # Where XGBoost runs: cuda or cpu. Results differ slightly between the two.
+  device: cuda
+  # Exploratory tuning: settings in the first round, more per test year, how many of the best are
+  # carried to the next year and averaged, fewest validation dates for a choice, and tree counts.
+  tuning:
+    first: 32
+    per_year: 12
+    carry: 20
+    average: 5
+    fewest_dates: 4
+    trees: [50, 100, 150, 200, 300, 400, 500, 600]
+    jobs: 3
+  seed: 20261221
+
+prices:
+  # SEC fails-to-deliver files, half-months. The end stays before the vault's first scoring date.
+  page: https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data
+  first: "201204"
+  last: "202211"
+  # The files the final test needs, matched into a table of their own.
+  vault_last: "202411"
 
 http:
   max_requests_per_second: 5
