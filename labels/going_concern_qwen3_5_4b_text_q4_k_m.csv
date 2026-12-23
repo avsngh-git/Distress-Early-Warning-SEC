@@ -1,0 +1,151 @@
+reading_id,verdict,reason,seconds
+d5ffef61ef,going_concern,Auditor explicitly included an explanatory paragraph regarding doubt.,30.0
+ec8143f3ed,going_concern,Auditor explicitly states they raised substantial doubt.,3.4
+6b2cced414,going_concern,Auditor explicitly states substantial doubt exists.,2.4
+65e2056340,no_going_concern,Management states doubt is alleviated; no auditor opinion.,2.2
+81880c342c,no_going_concern,Describes accounting standard requirements only.,2.3
+d7c1eb8475,going_concern,Auditor report explicitly states substantial doubt.,2.8
+a9579838e2,no_going_concern,"Excerpt describes accounting standard, not auditor opinion.",1.3
+2ad4a5b902,going_concern,Auditor report explicitly includes going concern doubt.,1.8
+b8eb5062db,going_concern,Auditor explicitly states substantial doubt exists.,2.2
+817ee3b18e,no_going_concern,Describes auditor's standard responsibilities.,1.6
+e10e7ee3e2,no_going_concern,Management states doubt; no auditor opinion present.,1.3
+cf2fcbbeda,going_concern,Auditor explicitly states substantial doubt exists.,2.1
+850d954d5b,no_going_concern,Management states doubt; no auditor opinion present.,1.7
+097294dbdf,going_concern,Auditor explicitly states substantial doubt about ability to continue.,1.8
+daf596c24b,going_concern,Auditor explicitly expressed substantial doubt.,1.5
+fef3402b77,going_concern,Auditor explicitly states substantial doubt about ability to continue.,1.7
+8f3bb22c7a,going_concern,Auditors explicitly stated substantial doubt.,1.4
+69de806f1b,no_going_concern,Describes accounting standard requirements only.,1.3
+7a8b2ced0c,no_going_concern,Refers only to an accounting standard description.,1.2
+cb28c26be3,no_going_concern,Auditor explicitly states doubt is not probable.,1.2
+e601a9123b,going_concern,Auditor explicitly states doubt about ability to continue.,1.4
+81817d1100,going_concern,Auditor explicitly included a going concern explanatory paragraph.,2.4
+02b150f43d,going_concern,Auditor explicitly states doubt about ability to continue.,2.3
+b932f89242,going_concern,Auditor explicitly states doubt exists and opinion is not modified.,2.4
+18c74bef3b,going_concern,Auditor explicitly states substantial doubt exists.,12.3
+06b5f0da56,no_going_concern,Prior year only; current auditor report is clean.,3.6
+dd856a9c54,going_concern,Auditor explicitly states conditions raise substantial doubt.,1.4
+f7b63b43b3,no_going_concern,"Excerpt describes accounting standard, not auditor opinion.",1.2
+cba41c8533,no_going_concern,Phrase refers to accounting standard criteria.,1.2
+3732bf7fbc,going_concern,Auditor explicitly states substantial doubt exists.,2.1
+06bfd32650,no_going_concern,Doubt exists but auditor report does not mention it.,2.2
+87e3dd2aef,no_going_concern,Describes auditor's standard responsibilities.,1.4
+df7c969713,going_concern,Auditor explicitly states conditions raise substantial doubt.,1.9
+420d85353b,going_concern,Auditor explicitly states substantial doubt exists.,2.4
+6907291bd9,no_going_concern,Describes accounting standard requirements only.,1.5
+ce377fb94b,going_concern,Auditor report explicitly states substantial doubt.,1.3
+ed41c5f8be,going_concern,Auditor explicitly states substantial doubt exists.,1.7
+8797ccf595,no_going_concern,Excludes doubt; describes loan covenant terms.,1.6
+10641eb58e,going_concern,Auditor explicitly stated substantial doubt about ability to continue.,2.5
+97e209e008,no_going_concern,Describes accounting standard ASU No. [YEAR]-15.,1.6
+7fba0da23c,no_going_concern,Doubt exists but auditor did not express opinion.,1.4
+ccca457ffc,going_concern,Auditor report explicitly states substantial doubt.,1.7
+df84ec36ca,going_concern,Auditor explicitly raised doubts about ability to continue.,2.4
+6a448e4152,going_concern,Auditor explicitly states substantial doubt exists.,2.0
+90e25a1719,no_going_concern,Auditor explicitly stated doubt does not exist.,1.5
+8429258979,no_going_concern,Describes accounting standard requirements only.,1.5
+6658080e32,no_going_concern,Doubt is hypothetical regarding future liquidation.,1.3
+32d7ad3724,going_concern,Auditor explicitly states losses raise substantial doubt.,1.4
+f2ef42e13c,going_concern,Auditor explicitly stated doubt in report.,1.8
+aaa44fb704,no_going_concern,Describes accounting standard requirements only.,1.5
+6cba239fab,going_concern,Auditor explicitly states substantial doubt exists.,1.8
+e0b3fa8d9a,going_concern,Auditor explicitly states substantial doubt exists.,1.2
+bd393bda3a,going_concern,Auditor explicitly issued report with going concern doubt.,1.9
+d94bc82817,no_going_concern,"Describes accounting standard, not actual doubt.",1.4
+3754d990b5,going_concern,Auditor explicitly states substantial doubt exists.,1.2
+c37bf16c06,going_concern,Auditor explicitly expressed substantial doubt.,1.2
+896036dd8c,going_concern,Auditor explicitly states substantial doubt exists.,3.4
+89ad98603b,going_concern,Auditor report includes explanatory paragraph on doubt.,1.3
+e8610ff46d,going_concern,Auditor report explicitly states substantial doubt.,1.9
+74e395500d,going_concern,Auditor explicitly states substantial doubt exists.,1.5
+39b694e272,going_concern,Auditor explicitly states doubt about going concern.,1.6
+6aa7240b2f,no_going_concern,Describes accounting standard requirements only.,1.3
+0d2840943f,no_going_concern,Management concluded doubt does not exist.,1.4
+56acebddee,going_concern,Auditor explicitly states doubt exists and opinion is not modified.,1.8
+d6cb6e2c58,no_going_concern,Describes accounting standard ASU 2014-15 only.,3.3
+0eaa740271,no_going_concern,Auditor explicitly states no doubt exists.,3.0
+b22a31097e,going_concern,Auditor explicitly states substantial doubt about going concern.,2.3
+0981f41011,going_concern,Auditor explicitly states conditions raise substantial doubt.,2.8
+b8ed65c4ff,going_concern,Auditor explicitly states doubt about ability to continue.,3.7
+b132c8d897,no_going_concern,Management states doubt is alleviated.,2.6
+143709d869,going_concern,Auditor explicitly states doubt about ability to continue.,2.5
+41038ab722,no_going_concern,Doubt exists but auditor report not shown.,2.3
+aff1e91a00,going_concern,Auditor explicitly expressed substantial doubt.,5.0
+8997a9b111,going_concern,Auditor explicitly issued a going concern opinion.,2.9
+66b7eb033b,going_concern,Auditor explicitly states substantial doubt exists.,3.5
+a49d1899ae,going_concern,Auditor report explicitly states substantial doubt about going concern.,3.7
+110ff4fb93,going_concern,Auditor report explicitly states substantial doubt.,2.4
+a9ef6c162f,no_going_concern,"Doubt described as hypothetical risk, not an auditor opinion.",2.3
+327f8e994e,no_going_concern,Excerpt describes accounting standards only.,2.0
+babe9a2c67,no_going_concern,Doubt was alleviated by satisfying liquidity requirements.,2.1
+bffe0e334e,no_going_concern,"Mentions standard requirement, not actual doubt.",2.1
+30682933fe,no_going_concern,Management states doubt is alleviated; no auditor opinion.,2.6
+08a8e47613,no_going_concern,Doubt exists but is not an auditor's opinion.,3.0
+5ccdc1aadf,going_concern,Auditor explicitly states substantial doubt exists.,3.2
+ddd53b4e7b,going_concern,Auditor explicitly stated substantial doubt in report.,3.6
+49dfc84ee9,going_concern,Auditor report explicitly expresses substantial doubt.,3.4
+7d3a6e9814,going_concern,Auditor explicitly states substantial doubt exists.,3.1
+abfed5d857,no_going_concern,Doubt is hypothetical; no auditor opinion present.,2.2
+1782cda5be,going_concern,Auditor explicitly states substantial doubt exists.,3.2
+99521211cb,no_going_concern,Describes accounting standard requirements only.,2.1
+c42a305b01,going_concern,Auditor explicitly states substantial doubt exists.,2.8
+914ba6637b,no_going_concern,"Describes accounting standard, not actual doubt.",2.1
+624498a2eb,no_going_concern,Standard description of auditor responsibilities.,2.4
+0de0c21376,going_concern,Auditor explicitly evaluated substantial doubt about going concern.,4.0
+ed2f98541f,going_concern,Auditor explicitly issued opinion with substantial doubt.,3.3
+3843c19281,no_going_concern,Describes accounting standard requirements only.,2.6
+e3a847227e,no_going_concern,"Describes accounting standard, not actual doubt.",2.6
+4eab29220d,going_concern,Auditor explicitly states conditions raise substantial doubt.,3.6
+235a66f6f4,going_concern,Auditor explicitly states doubt exists regarding going concern.,3.4
+e202a9a3ed,no_going_concern,Describes accounting standard requirements only.,2.2
+dadfc9c95e,going_concern,Auditor explicitly states conditions raise substantial doubt.,3.3
+089f1a71e0,no_going_concern,Management confirmed no doubt exists.,2.4
+9b966a8a79,going_concern,Auditor explicitly states conditions raise substantial doubt.,4.2
+6a77d25449,no_going_concern,Describes accounting standard ASU 2014-15.,2.6
+c25689bd8d,going_concern,Auditor explicitly states report includes doubt.,3.2
+7b11fa04fd,no_going_concern,"Describes accounting standard, not auditor opinion.",2.4
+19d933e994,no_going_concern,Doubt exists but no auditor opinion is mentioned.,3.0
+ecafac0a7d,going_concern,Auditor explicitly states doubt about ability to continue.,2.7
+dcc93053c8,no_going_concern,Describes accounting standard requirements only.,2.5
+d30d50ea56,no_going_concern,"Management states doubt exists, but no auditor opinion is mentioned.",2.4
+41b720e145,going_concern,Auditor explicitly states doubt about ability to continue.,2.2
+ea7908e087,no_going_concern,"Refers to a new accounting standard, not actual doubt.",2.3
+1cd965fdc8,going_concern,Auditor explicitly states doubt about ability to continue.,3.2
+fc8751d0d7,no_going_concern,"Describes accounting standard requirements, not actual doubt.",3.6
+e2e2339e5c,going_concern,Auditors explicitly raised substantial doubt.,3.0
+7709975808,no_going_concern,"Excerpt describes accounting standards, not auditor opinion.",2.7
+3506dcab01,going_concern,Auditor explicitly states doubt exists.,2.6
+f5a36d0ce5,going_concern,Auditor explicitly states conditions raise substantial doubt.,2.4
+a4a3749b79,no_going_concern,Describes accounting standard requirements only.,2.1
+49df1d37ce,going_concern,Auditor explicitly states conditions raise substantial doubt.,3.2
+9d470a0332,no_going_concern,"Excerpt describes an accounting standard, not auditor's opinion.",2.9
+f6f3322011,going_concern,Auditor explicitly states substantial doubt exists.,2.8
+3e58c1b77d,no_going_concern,Mentions ASU guidance only; no auditor opinion.,2.8
+339e238741,no_going_concern,Doubt exists but management states it is alleviated.,3.0
+6251cb4977,going_concern,Auditor explicitly raised substantial doubt.,2.4
+a4d3659730,going_concern,Auditors explicitly raised substantial doubt.,2.5
+d298e26748,no_going_concern,Management states doubt is alleviated by IPO proceeds.,2.2
+5f3486f590,no_going_concern,"Describes accounting standard requirements, not actual doubt.",2.2
+9f25853600,going_concern,Auditor explicitly states doubt about ability to continue.,2.5
+712681f797,no_going_concern,Describes accounting standard requirements only.,3.2
+bfb989a615,going_concern,Auditor report explicitly states substantial doubt.,2.8
+cf40f08382,going_concern,Auditor explicitly states doubt about ability to continue.,2.6
+85b3af7d82,no_going_concern,Describes accounting standard requirements only.,2.0
+940deb0760,no_going_concern,"Phrase describes a contract requirement, not an actual audit opinion.",3.0
+b13782096c,no_going_concern,Risk factor title only; no auditor opinion present.,2.5
+240593893d,going_concern,Auditor explicitly expressed substantial doubt.,3.4
+acdb10a995,going_concern,Auditor explicitly states substantial doubt exists.,3.0
+8137dc88a6,no_going_concern,Doubt was alleviated by recent financings.,2.8
+a524a15fea,no_going_concern,Auditor report not present; only management's disclosure.,2.7
+3020cd9d5c,going_concern,Auditor explicitly states substantial doubt exists.,3.1
+cbf47c6e83,no_going_concern,"Excerpt describes accounting standard, not actual doubt.",2.7
+940adeecd1,no_going_concern,Management states doubt; no auditor opinion present.,2.1
+fb3f93df35,going_concern,Auditor explicitly states substantial doubt exists.,1.9
+318b79eb17,going_concern,Auditor explicitly states substantial doubt exists.,3.4
+531875aa82,going_concern,Auditor explicitly raised doubts about going concern.,4.0
+66c9b13b54,no_going_concern,Describes accounting standard requirements only.,2.7
+014185a9d2,going_concern,Auditor explicitly raised substantial doubts about ability to continue.,3.5
+4513413fdd,no_going_concern,Management concluded no substantial doubt exists.,2.2
+000dbb332d,no_going_concern,Describes accounting standard requirements only.,2.4
+0b51a107d9,going_concern,Auditor explicitly states substantial doubt exists.,3.1

@@ -1,0 +1,139 @@
+# Dates, thresholds and dataset versions. Code reads these; it never hard-codes them.
+sources:
+  fsds:
+    # Zip links are discovered on this page, so a moved path does not break the download.
+    page: https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets
+    documentation: https://www.sec.gov/files/financial-statement-data-sets.pdf
+    start: 2009q1
+    end: 2026q3
+  submissions:
+    url: https://www.sec.gov/Archives/edgar/daily-index/bulkdata/submissions.zip
+  edgar_index:
+    url: https://www.sec.gov/Archives/edgar/full-index/{year}/QTR{quarter}/master.gz
+    start: 2009q1
+    end: 2026q3
+  sic_codes:
+    url: https://www.sec.gov/search-filings/standard-industrial-classification-sic-code-list
+  form25nse:
+    url: https://www.sec.gov/Archives/{filename}
+  pcaob:
+    url: https://assets.pcaobus.org/firm-filings/FirmFilings.zip
+
+panel:
+  # Scoring dates: these calendar days every year, from first_date to last_date inclusive.
+  scoring_days: ["04-07", "05-22", "08-21", "11-21"]
+  first_date: 2013-04-07
+  # The last date whose previous quarter of filings is fully in the staged data (2026q3).
+  last_date: 2026-08-21
+  # In the universe: filed a 10-K or 10-Q this many months before the scoring date.
+  active_months: 15
+  # A line item may come from a filing accepted at most this many days before the scoring date.
+  carry_forward_days: 365
+  # DQC_0192: a large or accelerated filer with no balance sheet value above this has a scale error.
+  scale_error_threshold: 1000000
+  scale_error_filer_status: ["1-LAF", "2-ACC"]
+  # Smaller filers: a fall in assets by this factor from the previous filing is listed for review.
+  scale_review_fall: [300, 3000]
+
+labels:
+  # Filing texts read for labels and red flags, by filing date. Item 2.04 starts with the
+  # data, so earlier defaults remove a company from the at-risk set; the red flags need
+  # 365 days, and going concern the latest 10-K, before the first scoring date.
+  item204_start: 2009-01-01
+  text_start: 2011-01-01
+  # The last day of the last staged EDGAR index quarter (sources.edgar_index.end).
+  text_end: 2026-09-30
+  # Label: first distress event within this many days after the scoring date.
+  window_days: 365
+  # Red flags: filings in this many days before the scoring date.
+  red_flag_days: 365
+  # Merger: a merger signal within this many days of the exit.
+  merger_days: 90
+  # Going dark: no 10-K or 10-Q in this many months after the last one was due.
+  going_dark_months: 12
+  # A Form 25 under rule (b) this close to a merger is the merger, not a forced delisting.
+  merger_delisting_days: 14
+  # Late filing: a notice more than this many days after the previous one starts a new run.
+  late_streak_gap_days: 120
+  # EDGAR full-text search pre-screen for going-concern language in 10-Ks.
+  going_concern_query: '"substantial doubt"'
+  going_concern_forms: ["10-K", "10-KT"]
+
+models:
+  # Rolling tests score these dates; each model trains only on windows closed by the test date.
+  test_first: 2015-04-07
+  test_last: 2022-11-21
+  # Rows from this date on are never loaded until the vault is opened.
+  vault_start: 2023-01-01
+  # The final test (src/models/vault.py) scores dates from vault_start up to this date, once.
+  vault_end: 2025-01-01
+  # Share of the at-risk set reviewed on each scoring date, and the curve around it.
+  capacity: 0.02
+  capacity_curve: [0.005, 0.01, 0.02, 0.03, 0.05, 0.1]
+  # Extra list: the riskiest share of companies below this many dollars of assets.
+  small_assets: 10000000
+  small_capacity: 0.02
+  # Ratios are clipped at these percentiles of the training rows.
+  clip: [0.01, 0.99]
+  bootstrap_draws: 2000
+  # Where XGBoost runs: cuda or cpu. Results differ slightly between the two.
+  device: cuda
+  # Exploratory tuning: settings in the first round, more per test year, how many of the best are
+  # carried to the next year and averaged, fewest validation dates for a choice, and tree counts.
+  tuning:
+    first: 32
+    per_year: 12
+    carry: 20
+    average: 5
+    fewest_dates: 4
+    trees: [50, 100, 150, 200, 300, 400, 500, 600]
+    jobs: 3
+  seed: 20261221
+
+policy:
+  # The last reviews at capacity c are those ranked between these multiples of it.
+  band: [0.75, 1.25]
+  # Shares of a failure's cost that a review may avoid. Examples, not estimates.
+  avoided: [1, 0.5, 0.25, 0.1]
+  # Share of a loan lost when the borrower fails: Altman, Haldeman and Narayanan 1977, in Weiss 1996.
+  loss_given_failure: 0.70
+  # Exploratory rest after a review: a resting company returns early if its risk grew this much.
+  jump: 2
+  # The one test of the rest rule on unseen scoring dates (src/policy/confirm.py).
+  confirm: {first: 2025-04-07, last: 2026-08-21}
+  rest_capacities: [0.01, 0.015, 0.02, 0.03, 0.05]
+
+prices:
+  # SEC fails-to-deliver files, half-months. The end stays before the vault's first scoring date.
+  page: https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data
+  first: "201204"
+  last: "202211"
+  # The files the final test needs, matched into a table of their own.
+  vault_last: "202411"
+  # The files the test of the rest rule needs (src/policy/confirm.py), in a third table.
+  confirm_last: "202608"
+
+http:
+  max_requests_per_second: 5
+  timeout_seconds: 60
+  max_attempts: 5
+
+# Forms kept in the staged index and submissions tables. Raw files keep everything.
+# "/A" amendments of each form are kept too.
+forms:
+  - 8-K
+  - 10-K
+  - 10KSB
+  - 10-KT
+  - 10-Q
+  - 10-QT
+  - NT 10-K
+  - NT 10-Q
+  - NTN 10K
+  - NTN 10Q
+  - 15-12B
+  - 15-12G
+  - 15-15D
+  - "25"
+  - 25-NSE
+  - REVOKED

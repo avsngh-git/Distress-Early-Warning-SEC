@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data (raw and staged files are rebuilt by `make data`)
+/data/
+
+# Personal study notes, kept on this computer only
+notes/
+
+# dbt
+dbt/target/
+dbt/logs/
