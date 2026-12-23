@@ -90,6 +90,19 @@ models:
     jobs: 3
   seed: 20261221
 
+policy:
+  # The last reviews at capacity c are those ranked between these multiples of it.
+  band: [0.75, 1.25]
+  # Shares of a failure's cost that a review may avoid. Examples, not estimates.
+  avoided: [1, 0.5, 0.25, 0.1]
+  # Share of a loan lost when the borrower fails: Altman, Haldeman and Narayanan 1977, in Weiss 1996.
+  loss_given_failure: 0.70
+  # Exploratory rest after a review: a resting company returns early if its risk grew this much.
+  jump: 2
+  # The one test of the rest rule on unseen scoring dates (src/policy/confirm.py).
+  confirm: {first: 2025-04-07, last: 2026-08-21}
+  rest_capacities: [0.01, 0.015, 0.02, 0.03, 0.05]
+
 prices:
   # SEC fails-to-deliver files, half-months. The end stays before the vault's first scoring date.
   page: https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data
@@ -97,6 +110,8 @@ prices:
   last: "202211"
   # The files the final test needs, matched into a table of their own.
   vault_last: "202411"
+  # The files the test of the rest rule needs (src/policy/confirm.py), in a third table.
+  confirm_last: "202608"
 
 http:
   max_requests_per_second: 5

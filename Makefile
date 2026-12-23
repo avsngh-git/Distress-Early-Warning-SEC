@@ -2,7 +2,7 @@ CONDA ?= $(shell command -v conda || echo $(HOME)/miniconda3/bin/conda)
 ENV := distress-ew
 PY := $(CONDA) run --no-capture-output -n $(ENV) python
 
-.PHONY: setup data download stage eda panel labels models tune errors features prices price-test unpriced financing small-list wording market last-inputs survival test lint
+.PHONY: setup data download stage eda panel labels models tune errors features prices price-test unpriced financing small-list wording market last-inputs survival policy test lint
 
 setup:
 	$(CONDA) env create -f environment.yml -y || $(CONDA) env update -f environment.yml --prune
@@ -42,6 +42,12 @@ tune:
 # Survival curves by risk band, after make models.
 survival:
 	$(PY) -m src.models.survival
+
+# Review policy: break-even cost, other capacities, reasons for each name. After `models`.
+# It also reads the scores stored when the vault was opened; it scores nothing there.
+policy:
+	$(PY) -m src.policy.run
+	$(PY) -m src.policy.rest
 
 # Exploratory: does the market value of the shares help the main model? Needs `prices`.
 market:

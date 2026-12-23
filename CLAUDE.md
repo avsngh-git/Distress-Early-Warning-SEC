@@ -10,7 +10,7 @@ disagree, say so and ask; don't silently pick one.
 
 ## Status
 
-Modules 1 to 6 are done (`docs/models.md`). Next: **7, review policy**. Update this line when a module is done.
+Modules 1 to 7 are done (`docs/models.md`, `docs/policy.md`). Next: **8, BF Borgers shock**. Update this line when a module is done.
 
 Nothing in modules 3-9 starts until modules 1 and 2 are done.
 
@@ -26,7 +26,7 @@ Nothing in modules 3-9 starts until modules 1 and 2 are done.
 | 8 | BF Borgers shock | `make shock` | `src/shock` |
 | 9 | README and Quarto site | `make report` | `site/` |
 
-Only the targets for modules 1, 2 and 4 to 6 exist so far. Each module reads the previous module's Parquet
+Only the targets for modules 1, 2 and 4 to 7 exist so far. Each module reads the previous module's Parquet
 and has its own tests. Dates, thresholds and dataset versions live in `config.yaml`,
 never in code.
 
@@ -42,6 +42,8 @@ never in code.
 - `make models`: rolling 2015-2022 tests of every model; never reads the vault. See `docs/models.md`.
   The main model is XGBoost on the GPU (`models.device` in `config.yaml`; set `cpu` without one)
 - `make prices`: share prices from SEC fails-to-deliver files (`src/prices`); run before `make models`
+- `make policy`: break-even cost of the reviews and reasons for each name (about 5 minutes, after
+  `make models`); see `docs/policy.md`. Reads the stored vault scores, scores nothing there
 - `make survival`: distress over five years by risk band, with charts; run after `make models`
 - `make tune`, `make errors`, `make features`, `make price-test`, `make unpriced`,
   `make financing`, `make small-list`, `make wording`, `make market`, `make last-inputs`:
@@ -59,6 +61,8 @@ These protect the validity of the results. Don't relax one without asking.
   are fine.
 - The vault (scoring dates in 2023-2024) was opened once, on 22 December 2026 (`src/models/vault.py`,
   `reports/validation/vault.md`). Never rerun it, and never choose a model, input or setting by it.
+- The scoring dates from April 2025 to August 2026 were scored once, on 23 December 2026, to test the rest rule
+  (`src/policy/confirm.py`, `reports/policy/confirm.md`). Never rerun it, and never choose anything else by it.
 - Report results as they come out. Small or null effects are acceptable.
 
 **No future information**
