@@ -206,8 +206,8 @@ not fetched. This tests phrase counts added by a logit, not a language model tha
 
 ## Why it misses events (exploratory)
 
-The main model misses 268 of 521 events: 93 ranked in the top 2 to 5%, 62 had under $10m of assets, 57 showed a
-sign but ranked lower, 30 lacked accounting data and 26 showed no sign. Only 3.8% of events at companies with
+The main model misses 267 of 521 events: 89 ranked in the top 2 to 5%, 63 had under $10m of assets, 56 showed a
+sign but ranked lower, 30 lacked accounting data and 29 showed no sign. Only 4.9% of events at companies with
 under $10m of assets are caught. The rest of this section is about the
 model without prices (`error_analysis_without_prices.md`).
 

@@ -3,8 +3,8 @@
 **For:** the head of an early-warning team that watches US public companies for signs of
 bankruptcy or default. The team is hypothetical; the filings and companies are real.
 
-**Status, 20 December 2026:** the data and the analysis rules are ready. No model has been built,
-so there are no results yet.
+**Written on 20 December 2026, before any model was built.** It is kept as it was, apart from the notes in
+brackets. The results are in the [README](../README.md).
 
 ## The decision
 
@@ -51,12 +51,14 @@ counted in a second version.
 
 - **Prove small gains.** With about 199 failures in the final test, it can reliably detect an
   improvement of about 6 percentage points. A smaller one would probably be missed.
-- **See market signals.** It uses company filings, not share prices.
+- **See market signals.** It uses company filings, not share prices. [Share prices were added on 22 December 2026.]
 - **Cover banks, insurers or foreign companies.**
 - **Explain why a company fails**, or estimate how much money would be lost.
 - **Speak for a lender's own customers.** Public companies show that the method works, nothing more.
 
 ## Next
+
+[All of this is done.]
 
 Build the dataset of what was known on each date, then confirm the failure labels, then fit the models.
 The final test on 2023-2024 is run once. The exact rules are in [ANALYSIS_PLAN.md](../ANALYSIS_PLAN.md).
