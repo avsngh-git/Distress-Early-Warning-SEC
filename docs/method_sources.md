@@ -58,6 +58,17 @@ median gap of 24%.
 | Survival curves: cumulative incidence with competing exits, not one minus Kaplan-Meier | [Austin, Lee and Fine 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4741409) (abstract seen in a search): Kaplan-Meier incidence is biased upward when there are competing events |
 | Gradient-boosting settings and one-way effects | No source: fixed in advance as conservative values, never tuned |
 
+## Used for the review policy (module 7)
+
+| Choice | Source and what it says |
+|---|---|
+| Break-even 1/(f x p) | Elkan 2001, as above (secondary). Taking p from the last reviews on the list, and counting each failure once, are our steps; no source was looked for |
+| Reasons: Shapley values for trees, summed within groups of inputs | [Lundberg et al. 2020](https://arxiv.org/abs/1905.04610) (search summary only): exact values for tree models, which add up to the prediction. Our groups are our own choice |
+| Loan size: a missed failure costs 70% of the amount lent | Altman, Haldeman and Narayanan 1977, quoted in [Weiss 1996](https://flora.insead.edu/fichiersti_wp/inseadwp1996/96-27.pdf) (passage read; the original not). Their 35 to 1 compares it with a loan not made, not with a review |
+| Rest after a review | [Sun et al.](https://arxiv.org/pdf/2609.34473) (read in part): further warnings for the same machine are suppressed for a set time, and dropping that made all four of their tests worse. Another field; the length is ours |
+| Reasons against the other listed companies | [Merrick and Taly 2020](https://arxiv.org/abs/1909.08128) (read in part): choose the comparison group on purpose. Subtracting the list's average from tree Shapley values is our simpler version |
+| Second list: risk times total liabilities | No source looked for. Liabilities stand in for what creditors could lose |
+
 ## Changed because of the research (agreed)
 
 | Before | Now | Why |
